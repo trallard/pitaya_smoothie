@@ -7,7 +7,7 @@ Files in this folder:
 - `src/palette.json` in the root of the repository: the source of truth for every colour.
   `node build.mjs` generates the themes from it,
   and `palette.json` (the same colours as plain hex values) for other ports.
-- `COLOURS.md`: every colour in hex, RGB and OKLCH.
+- `docs/COLOURS.md` in the root of the repository: every colour in hex, RGB and OKLCH (generated).
 - `colour-system-decisions.md`: decisions log and remaining work.
 - `docs/style-guide.md`: style guide (which colour goes where).
 - `index.html` in the root of the repository: the new website.
@@ -445,9 +445,8 @@ Tania chose the new design over updating the old one.
     Space Mono is the monospace that Space Grotesk was derived from;
     there is no separate "Space Grotesk Mono".
 - The four editor mock-ups and palettes use the exact values in `palette.json`.
-  If any colour changes, update the CSS custom properties in the `.v-blend`,
-  `.v-vibrant`, `.v-light` and `.v-high-contrast` rules.
-  In those rules `--op` is the string colour (Topaz) and `--st` the operator colour (Medium Purple);
+  `node build.mjs` writes them between the `build:` comments in the page.
+  In the `.v-blend`, `.v-vibrant`, `.v-light` and `.v-high-contrast` rules `--op` is the string colour (Topaz) and `--st` the operator colour (Medium Purple);
   the names are historical.
 - The variant tabs support links such as `#blend`, `#light` and `#high-contrast`.
 - Each variant also shows a terminal mock-up and its 16 ANSI colours,

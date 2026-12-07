@@ -5,7 +5,7 @@
 
 This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port
 (an editor theme, a terminal theme or any other app).
-Exact values for every variant are in [`COLOURS.md`](../COLOURS.md) (hex,
+Exact values for every variant are in [`COLOURS.md`](../../docs/COLOURS.md) (hex,
 RGB and OKLCH) and [`palette.json`](../../palette.json).
 This guide says which colour goes where.
 

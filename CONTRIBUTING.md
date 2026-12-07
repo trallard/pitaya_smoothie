@@ -119,7 +119,8 @@ you're ready to make a change to the project repository! :tada::smiley:
    create [separate branches][link_branches] for different updates to make the next step much more manageable!
 
    If you change a colour, edit the files in `src/` and run `node build.mjs`.
-   The files in `themes/` are generated, so changes made there are lost.
+   That updates the themes, [the colour reference](./docs/COLOURS.md) and the colours on the website,
+   so do not edit those by hand.
    Then [retake the screenshots](./scripts/screenshots/README.md).
 
 4. Submit a [pull request][link_pullrequest].

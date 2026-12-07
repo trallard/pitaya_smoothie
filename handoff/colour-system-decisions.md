@@ -7,7 +7,8 @@ v0.6 on the `trallard/theme-overhaul-stash` branch).
 
 Handoff for Claude Code:
 this `handoff/` folder
-(HANDOFF.md, COLOURS.md, docs/style-guide.md) and the website (`index.html` in the root).
+(HANDOFF.md, docs/style-guide.md),
+the colour reference (`docs/COLOURS.md` in the root) and the website (`index.html` in the root).
 Terminal themes and their build script live in `trallard/pitaya-smoothie-iterm`.
 `src/palette.json` is the source of truth for every colour value;
 the style guide says which colour goes where;
@@ -213,6 +214,7 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
   Semantic highlighting stays off until the themes are built.
 - **One palette (7 Dec):** `src/palette.json` is the only place colours are written.
   `build.mjs` generates the themes from it and from the mapping in `src/theme.mjs`.
+  It also writes the colour reference and the colours on the website.
   The tokens JSON held the same colours, so it was deleted.
 - **Strings back to Topaz (7 Dec):** green strings were too big a change from the published theme.
   Topaz also stays the success, added-lines and active-marker colour.
