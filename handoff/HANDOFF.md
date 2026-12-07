@@ -104,8 +104,8 @@ line tints exist only for added and removed lines.
   Changed text has no extra tint, only a 65% border (`A6`).
 - High Contrast: no fills.
   Changed text has a 65% border, and the gutter bars mark the lines.
-- Light: 8% tint on lines, a further 10% on changed text,
-  with a 60% border (`98`).
+- Light: 8% tint on lines, a further 7% on changed text,
+  with a 70% border (`B3`).
 - Every syntax colour and comments reach 4.5:1 on these backgrounds (7:1 in High Contrast).
   In the dark variants the borders reach 3:1.
 - Keep the fully transparent values (`00`):
@@ -118,16 +118,16 @@ they are also in the tokens JSON under each variant's `diff.vscode` key.
 
 | Key | Blend | Vibrant | Light | High Contrast |
 |---|---|---|---|---|
-| `diffEditor.insertedLineBackground` | `#5EC9CB12` | `#21C4C712` | `#096B6C14` | `#21C4C700` |
+| `diffEditor.insertedLineBackground` | `#5EC9CB12` | `#21C4C712` | `#00636414` | `#21C4C700` |
 | `diffEditor.removedLineBackground` | `#FA798E12` | `#FD617F12` | `#B5134614` | `#FE6D8600` |
-| `diffEditor.insertedTextBackground` | `#5EC9CB00` | `#21C4C700` | `#096B6C1A` | `#21C4C700` |
-| `diffEditor.removedTextBackground` | `#FA798E00` | `#FD617F00` | `#B513461A` | `#FE6D8600` |
-| `diffEditor.insertedTextBorder` | `#5EC9CBA6` | `#21C4C7A6` | `#096B6C98` | `#21C4C7A6` |
-| `diffEditor.removedTextBorder` | `#FA798EA6` | `#FD617FA6` | `#B5134698` | `#FE6D86A6` |
-| `editorGutter.addedBackground` | `#5EC9CBA6` | `#21C4C7A6` | `#096B6CA6` | `#21C4C7A6` |
+| `diffEditor.insertedTextBackground` | `#5EC9CB00` | `#21C4C700` | `#00636412` | `#21C4C700` |
+| `diffEditor.removedTextBackground` | `#FA798E00` | `#FD617F00` | `#B5134612` | `#FE6D8600` |
+| `diffEditor.insertedTextBorder` | `#5EC9CBA6` | `#21C4C7A6` | `#006364B3` | `#21C4C7A6` |
+| `diffEditor.removedTextBorder` | `#FA798EA6` | `#FD617FA6` | `#B51346B3` | `#FE6D86A6` |
+| `editorGutter.addedBackground` | `#5EC9CBA6` | `#21C4C7A6` | `#006364A6` | `#21C4C7A6` |
 | `editorGutter.deletedBackground` | `#FA798E98` | `#FD617F98` | `#B5134698` | `#FE6D8698` |
 | `editorGutter.modifiedBackground` | `#FAA64E98` | `#FB960798` | `#854D0198` | `#FB960798` |
-| `minimapGutter.addedBackground` | `#5EC9CB98` | `#21C4C798` | `#096B6C98` | `#21C4C798` |
+| `minimapGutter.addedBackground` | `#5EC9CB98` | `#21C4C798` | `#00636498` | `#21C4C798` |
 | `minimapGutter.deletedBackground` | `#FA798E98` | `#FD617F98` | `#B5134698` | `#FE6D8698` |
 | `minimapGutter.modifiedBackground` | `#FAA64E98` | `#FB960798` | `#854D0198` | `#FB960798` |
 
@@ -232,7 +232,7 @@ Comments use Subtext 0, line numbers Overlay 2.
 | Accent | Orchid | `#9011A1` | 6.6:1 |
 | Semantic (error) | Crimson | `#B51346` | 5.9:1 |
 | Semantic (warning) | Marigold | `#854D01` | 6.0:1 |
-| Semantic (success) | Topaz | `#096B6C` | 5.5:1 |
+| Semantic (success) | Topaz | `#006364` | 6.2:1 |
 | Semantic (info) | Sapphire | `#1554AB` | 6.4:1 |
 | Editor | Comments | `#4D3C90` | 7.8:1 |
 | Editor | Line numbers | `#6E5EBD` | 4.6:1 |
@@ -330,8 +330,8 @@ blue (Periwinkle) and magenta (Medium Purple) are hard to tell apart with deuter
 | brightBlue | `#B1C7FE` 9.8:1 | `#A2BCFE` 9.6:1 | `#32458A` 7.8:1 | `#A2BCFE` 10.9:1 |
 | magenta | `#BD96FD` 7.1:1 | `#B585FE` 6.6:1 | `#6A3AA7` 6.6:1 | `#B585FE` 7.6:1 |
 | brightMagenta | `#CFB4FF` 9.2:1 | `#C6A5FF` 8.8:1 | `#592794` 8.6:1 | `#C6A5FF` 10.0:1 |
-| cyan | `#5EC9CB` 8.4:1 | `#21C4C7` 8.4:1 | `#096B6C` 5.5:1 | `#21C4C7` 9.5:1 |
-| brightCyan | `#76E0E2` 10.7:1 | `#47DBDE` 10.7:1 | `#00595A` 7.2:1 | `#47DBDE` 12.1:1 |
+| cyan | `#5EC9CB` 8.4:1 | `#21C4C7` 8.4:1 | `#006364` 6.2:1 | `#21C4C7` 9.5:1 |
+| brightCyan | `#76E0E2` 10.7:1 | `#47DBDE` 10.7:1 | `#015152` 8.0:1 | `#47DBDE` 12.1:1 |
 | white | `#CAC6F6` 10.2:1 | `#CFCCF6` 11.7:1 | `#352769` 11.2:1 | `#E9E8FB` 17.0:1 |
 | brightWhite | `#EBEBF3` 14.0:1 | `#F6F6FD` 16.7:1 | `#4D3C90` 7.8:1 | `#FFFFFF` 20.5:1 |
 | foreground | `#EBEBF3` | `#F6F6FD` | `#181036` | `#FFFFFF` |

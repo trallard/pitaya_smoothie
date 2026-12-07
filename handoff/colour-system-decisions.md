@@ -57,7 +57,7 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
 - Diffs: added Topaz, removed Crimson, edited Marigold (gutter only).
   Blend and Vibrant: 7% line tint, changed text outlined at 65%.
   High Contrast: outlines only.
-  Light: 8% and 10% with a 60% border.
+  Light: 8% and 7% with a 70% border.
 - Terminal: red Crimson, green Spring, yellow Marigold,
   blue Periwinkle, magenta Medium Purple, cyan Topaz;
   bright colours L+0.07 (Light −0.06).
@@ -217,20 +217,20 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
 - **Strings back to Topaz (7 Dec):** green strings were too big a change from the published theme.
   Topaz also stays the success, added-lines and active-marker colour.
   Spring keeps terminal green and the fourth rainbow bracket.
-  In Light, Topaz on selected text is 4.2:1; to fix when building that variant.
+- **Light adjustments (7 Dec):** found by the contrast check when building the theme.
+  Topaz darkens from #096B6C to #006364 (bright cyan #015152), so strings stay readable when selected.
+  Selection is Surface 0 at 85% (was 90%).
+  Changed text in diffs has a 7% tint and a 70% border (were 10% and 60%).
 
 No design decisions are open.
 
 ## Remaining work
 
-- Claude Code: rebuild the VS Code theme files from the tokens
-  and add the new variants with the `terminal.*` and diff keys.
 - Claude Code: replace the website with `site/index.html`,
   delete `stylesheet.css`, update screenshots, README and CHANGELOG.
 - Terminal themes: update the README
   and the root `pitaya-smoothie.itermcolors` in `pitaya-smoothie-iterm`, then publish.
 - Publish the style guide in the repository as `docs/style-guide.md`.
 - Later: update the JupyterLab theme and Pygments style with the new colours.
-- Claude Code: delete `themes/pitaya_milkshake.tmTheme`.
 - Terminal themes: rebuild in `pitaya-smoothie-iterm`,
   as file names come from the token labels.

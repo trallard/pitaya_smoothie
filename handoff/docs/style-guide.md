@@ -62,7 +62,7 @@ Every variant has the same named colours.
 | Tertiary surfaces (status bar, title bar, tab strip) | Crust |
 | Hover | Surface 0 |
 | Current line | Surface 0 at 50%, with a Surface 0 border (High Contrast: border only) |
-| Selection | Surface 1 at 80% (Light: Surface 0 at 90%; High Contrast: Surface 2 with Text) |
+| Selection | Surface 1 at 80% (Light: Surface 0 at 85%; High Contrast: Surface 2 with Text) |
 | Inputs and dropdowns | Mantle, with an Overlay 1 border |
 | Buttons | Surface 2 with Text; Surface 1 on hover |
 | Decorative borders and dividers | Surface 0 |
@@ -115,7 +115,7 @@ Every syntax colour still reaches 4.5:1.
 | color3 | yellow | `#FAA64E` | `#FB9607` | `#FB9607` | `#854D01` |
 | color4 | blue | `#94AFF8` | `#83A3FE` | `#83A3FE` | `#41569D` |
 | color5 | magenta | `#BD96FD` | `#B585FE` | `#B585FE` | `#6A3AA7` |
-| color6 | cyan | `#5EC9CB` | `#21C4C7` | `#21C4C7` | `#096B6C` |
+| color6 | cyan | `#5EC9CB` | `#21C4C7` | `#21C4C7` | `#006364` |
 | color7 | white | `#CAC6F6` | `#CFCCF6` | `#E9E8FB` | `#352769` |
 
 ### Bright colours
@@ -128,7 +128,7 @@ Every syntax colour still reaches 4.5:1.
 | color11 | brightYellow | `#FFC58E` | `#FEB772` | `#FEB772` | `#6E3F02` |
 | color12 | brightBlue | `#B1C7FE` | `#A2BCFE` | `#A2BCFE` | `#32458A` |
 | color13 | brightMagenta | `#CFB4FF` | `#C6A5FF` | `#C6A5FF` | `#592794` |
-| color14 | brightCyan | `#76E0E2` | `#47DBDE` | `#47DBDE` | `#00595A` |
+| color14 | brightCyan | `#76E0E2` | `#47DBDE` | `#47DBDE` | `#015152` |
 | color15 | brightWhite | `#EBEBF3` | `#F6F6FD` | `#FFFFFF` | `#4D3C90` |
 
 ### ANSI colour generation
@@ -244,7 +244,7 @@ Avoid the semantic colours so brackets never look like diagnostics.
 |---|---|
 | Added lines | Topaz, 7% tint (Light: 8%; High Contrast: none) |
 | Removed lines | Crimson, 7% tint (Light: 8%; High Contrast: none) |
-| Changed text on those lines | 65% border, no extra tint (Light: a further 10% tint with a 60% border) |
+| Changed text on those lines | 65% border, no extra tint (Light: a further 7% tint with a 70% border) |
 | Edited lines | Marigold gutter bar only (VS Code has no line tint for edited lines) |
 | Gutter bars | 65% alpha for added, 60% for removed and edited |
 | Diff headers and file paths | Periwinkle |

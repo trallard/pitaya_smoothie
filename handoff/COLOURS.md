@@ -345,7 +345,7 @@ VS Code values (hex with alpha):
 |---|---|---|---|
 | Crimson (error) | `#B51346` | `rgb(181 19 70)` | `oklch(49.97% 0.1904 11.72)` |
 | Marigold (warning) | `#854D01` | `rgb(133 77 1)` | `oklch(47.56% 0.1070 64.15)` |
-| Topaz (success) | `#096B6C` | `rgb(9 107 108)` | `oklch(47.93% 0.0795 195.99)` |
+| Topaz (success) | `#006364` | `rgb(0 99 100)` | `oklch(45.28% 0.0772 195.98)` |
 | Sapphire (info) | `#1554AB` | `rgb(21 84 171)` | `oklch(45.99% 0.1528 258.18)` |
 
 ### Editor
@@ -376,21 +376,21 @@ VS Code values (hex with alpha):
 ### Diff
 
 Added Topaz, removed Crimson, edited Marigold (gutter only).
-Line tint 8%, changed text 10% with a 60% border.
+Line tint 8%, changed text 7% with a 70% border.
 VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
-| `diffEditor.insertedLineBackground` | `#096B6C14` |
+| `diffEditor.insertedLineBackground` | `#00636414` |
 | `diffEditor.removedLineBackground` | `#B5134614` |
-| `diffEditor.insertedTextBackground` | `#096B6C1A` |
-| `diffEditor.removedTextBackground` | `#B513461A` |
-| `diffEditor.insertedTextBorder` | `#096B6C98` |
-| `diffEditor.removedTextBorder` | `#B5134698` |
-| `editorGutter.addedBackground` | `#096B6CA6` |
+| `diffEditor.insertedTextBackground` | `#00636412` |
+| `diffEditor.removedTextBackground` | `#B5134612` |
+| `diffEditor.insertedTextBorder` | `#006364B3` |
+| `diffEditor.removedTextBorder` | `#B51346B3` |
+| `editorGutter.addedBackground` | `#006364A6` |
 | `editorGutter.deletedBackground` | `#B5134698` |
 | `editorGutter.modifiedBackground` | `#854D0198` |
-| `minimapGutter.addedBackground` | `#096B6C98` |
+| `minimapGutter.addedBackground` | `#00636498` |
 | `minimapGutter.deletedBackground` | `#B5134698` |
 | `minimapGutter.modifiedBackground` | `#854D0198` |
 
@@ -410,8 +410,8 @@ VS Code values (hex with alpha):
 | brightBlue | `#32458A` | `rgb(50 69 138)` | `oklch(41.33% 0.1168 269.20)` |
 | magenta | `#6A3AA7` | `rgb(106 58 167)` | `oklch(46.51% 0.1677 300.17)` |
 | brightMagenta | `#592794` | `rgb(89 39 148)` | `oklch(40.52% 0.1678 299.74)` |
-| cyan | `#096B6C` | `rgb(9 107 108)` | `oklch(47.93% 0.0795 195.99)` |
-| brightCyan | `#00595A` | `rgb(0 89 90)` | `oklch(42.05% 0.0716 196.10)` |
+| cyan | `#006364` | `rgb(0 99 100)` | `oklch(45.28% 0.0772 195.98)` |
+| brightCyan | `#015152` | `rgb(1 81 82)` | `oklch(39.44% 0.0668 196.23)` |
 | white | `#352769` | `rgb(53 39 105)` | `oklch(32.88% 0.1104 288.58)` |
 | brightWhite | `#4D3C90` | `rgb(77 60 144)` | `oklch(42.08% 0.1331 288.66)` |
 | foreground | `#181036` | `rgb(24 16 54)` | `oklch(20.93% 0.0711 288.38)` |

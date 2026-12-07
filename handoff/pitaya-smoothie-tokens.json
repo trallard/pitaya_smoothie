@@ -290,7 +290,7 @@
       "semantic": {
         "error": "#B51346",
         "warning": "#854D01",
-        "success": "#096B6C",
+        "success": "#006364",
         "info": "#1554AB"
       },
       "editor": {
@@ -299,23 +299,23 @@
         "parameters": "#2D3E79"
       },
       "diff": {
-        "added": "#096B6C",
+        "added": "#006364",
         "removed": "#B51346",
         "modified": "#854D01",
         "lineAlpha": 0.08,
-        "changedTextAlpha": 0.1,
-        "borderAlpha": 0.596,
+        "changedTextAlpha": 0.07,
+        "borderAlpha": 0.7,
         "vscode": {
-          "diffEditor.insertedLineBackground": "#096B6C14",
+          "diffEditor.insertedLineBackground": "#00636414",
           "diffEditor.removedLineBackground": "#B5134614",
-          "diffEditor.insertedTextBackground": "#096B6C1A",
-          "diffEditor.removedTextBackground": "#B513461A",
-          "diffEditor.insertedTextBorder": "#096B6C98",
-          "diffEditor.removedTextBorder": "#B5134698",
-          "editorGutter.addedBackground": "#096B6CA6",
+          "diffEditor.insertedTextBackground": "#00636412",
+          "diffEditor.removedTextBackground": "#B5134612",
+          "diffEditor.insertedTextBorder": "#006364B3",
+          "diffEditor.removedTextBorder": "#B51346B3",
+          "editorGutter.addedBackground": "#006364A6",
           "editorGutter.deletedBackground": "#B5134698",
           "editorGutter.modifiedBackground": "#854D0198",
-          "minimapGutter.addedBackground": "#096B6C98",
+          "minimapGutter.addedBackground": "#00636498",
           "minimapGutter.deletedBackground": "#B5134698",
           "minimapGutter.modifiedBackground": "#854D0198"
         }
@@ -333,8 +333,8 @@
         "brightBlue": "#32458A",
         "magenta": "#6A3AA7",
         "brightMagenta": "#592794",
-        "cyan": "#096B6C",
-        "brightCyan": "#00595A",
+        "cyan": "#006364",
+        "brightCyan": "#015152",
         "white": "#352769",
         "brightWhite": "#4D3C90",
         "foreground": "#181036",
