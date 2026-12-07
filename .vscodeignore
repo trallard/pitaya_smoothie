@@ -6,3 +6,12 @@ handoff/**
 src/**
 build.mjs
 palette.json
+.github/**
+.pytest_cache/**
+demo-scripts/**
+index.html
+stylesheet.css
+MANIFEST.in
+# The README loads its images from GitHub; only the icon has to ship
+images/**
+!images/logos/logo_full.png
