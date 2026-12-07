@@ -9,7 +9,7 @@ Files in this folder:
 - `COLOURS.md`: every colour in hex, RGB and OKLCH.
 - `colour-system-decisions.md`: decisions log and remaining work.
 - `docs/style-guide.md`: style guide (which colour goes where).
-- `site/index.html`: the new website.
+- `index.html` in the root of the repository: the new website.
 - Terminal themes are not in this repository:
   they live in `trallard/pitaya-smoothie-iterm`
   (iTerm2, Windows Terminal, Ghostty and Alacritty, one per variant,
@@ -423,14 +423,14 @@ Map those to Subtext 0 `#ABA4E9`.
 4. Check every variant against the `demo-scripts/` samples,
    and update the screenshots in `images/demos/`.
 5. Add the terminal and diff colours to each theme file.
-6. Replace the website with the showcase page in `site/index.html` (see Website).
+6. Done: the website is now `index.html` in the root (see Website).
 7. Update `README.md` and `CHANGELOG.md`.
 
 ## Website
 
-`site/index.html` is the new GitHub Pages site
+`index.html` in the root of the repository is the GitHub Pages site
 (https://trallard.github.io/pitaya_smoothie/).
-It replaces the current `index.html` and `stylesheet.css`;
+It replaced the old `index.html` and `stylesheet.css`;
 Tania chose the new design over updating the old one.
 
 - Self-contained: styles and script are inline.
@@ -451,7 +451,6 @@ Tania chose the new design over updating the old one.
 - The variant tabs support links such as `#blend`, `#light` and `#high-contrast`.
 - Each variant also shows a terminal mock-up and its 16 ANSI colours,
   driven by the `--a0` to `--a15` custom properties.
-- Delete `stylesheet.css` once nothing references it.
 - A live preview is the "Pitaya Smoothie" artifact on claude.ai.
 
 ## Other places that use Pitaya Smoothie

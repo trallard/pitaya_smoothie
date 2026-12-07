@@ -8,7 +8,7 @@ v0.6 on the `trallard/theme-overhaul-stash` branch).
 Handoff for Claude Code:
 this `handoff/` folder
 (HANDOFF.md, pitaya-smoothie-tokens.json,
-COLOURS.md, docs/style-guide.md, site/index.html).
+COLOURS.md, docs/style-guide.md) and the website (`index.html` in the root).
 Terminal themes and their build script live in `trallard/pitaya-smoothie-iterm`..
 The tokens JSON and COLOURS.md are the source of truth for every colour value;
 the style guide says which colour goes where;
@@ -226,8 +226,8 @@ No design decisions are open.
 
 ## Remaining work
 
-- Claude Code: replace the website with `site/index.html`,
-  delete `stylesheet.css`, update screenshots, README and CHANGELOG.
+- Claude Code: update the README and screenshots.
+  The CHANGELOG comes last, when the release is ready.
 - Terminal themes: update the README
   and the root `pitaya-smoothie.itermcolors` in `pitaya-smoothie-iterm`, then publish.
 - Publish the style guide in the repository as `docs/style-guide.md`.
