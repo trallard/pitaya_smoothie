@@ -32,8 +32,7 @@ Edit `shots` in `take.mjs`.
 Each line has an image name, a theme, a file from `demo-scripts/`
 and, optionally, a type of colour blindness to simulate.
 
-The font is Fira Code.
-It has no italics of its own, so the browser slants the regular letters.
+The font is [JetBrains Mono](https://www.jetbrains.com/lp/mono/), because it has real italics.
 
 ## Updating the versions
 

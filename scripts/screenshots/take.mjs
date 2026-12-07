@@ -31,7 +31,7 @@ const settings = {
   "breadcrumbs.symbolPath": "off",
   "chat.commandCenter.enabled": false,
   "editor.cursorBlinking": "solid",
-  "editor.fontFamily": "Fira Code",
+  "editor.fontFamily": "JetBrains Mono",
   "editor.fontLigatures": true,
   "editor.fontSize": 14,
   "editor.occurrencesHighlight": "off",
