@@ -142,7 +142,7 @@ for (const variant of variants) {
 // The theme list in package.json
 const manifest = JSON.parse(readFileSync(new URL("package.json", import.meta.url), "utf8"));
 manifest.contributes.themes = contributed;
-files["package.json"] = JSON.stringify(manifest, null, 4) + "\n";
+files["package.json"] = JSON.stringify(manifest, null, 2) + "\n";
 
 // Colour reference and website
 files["docs/COLOURS.md"] = coloursPage(NOTE, variants, themes);
