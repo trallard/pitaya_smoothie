@@ -3,3 +3,6 @@
 .gitignore
 vsc-extension-quickstart.md
 handoff/**
+src/**
+build.mjs
+palette.json
