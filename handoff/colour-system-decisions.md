@@ -1,4 +1,4 @@
-# Pitaya Smoothie colour system: decisions and open questions
+# Pitaya Smoothie colour system: decisions and remaining work
 
 Last updated 7 December 2026.
 Current version: **v0.7**
@@ -11,8 +11,8 @@ this `handoff/` folder
 COLOURS.md, docs/style-guide.md, site/index.html).
 Terminal themes and their build script live in `trallard/pitaya-smoothie-iterm`..
 The tokens JSON and COLOURS.md are the source of truth for every colour value;
-the style guide (draft) says which colour goes where;
-this doc records decisions and what is still open.
+the style guide says which colour goes where;
+this doc records decisions and the remaining work.
 
 Working pages on claude.ai:
 Pitaya Colour Round (v0.7 experiments: Rose replacement,
@@ -194,39 +194,32 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
   Borders go from 60% to 65% in the dark variants so removed text reaches 3:1.
   Light is unchanged.
   Page: Pitaya Diff Tints.
+- **Selection (7 Dec):** Surface 1 at 80% in Blend and Vibrant, Surface 0 at 90% in Light,
+  Surface 2 with Text in High Contrast.
+  Solid Surface 1 put Medium Purple, Orchid and comments under 4.5:1.
+  Selected comments stay under it (3.6 to 3.8:1), accepted so the selection is easy to see.
+- **Current line (7 Dec):** Surface 0 at 50% with a Surface 0 border,
+  so comments on it reach 4.5:1.
+- **Active markers (7 Dec):** Topaz, as in the published theme; Spring stays for strings.
+- **Borders and raised elements (7 Dec):** Overlay 1 replaces Overlay 0 for 3:1 borders,
+  as Overlay 0 only reached 2.7:1.
+  Inputs use Mantle and buttons Surface 2, as in the published theme.
+- **Yellow, and the Periwinkle and Sapphire pair (7 Dec):** kept as they are.
+- **Rest of the interface (7 Dec):** search, word highlights, guides, scrollbar,
+  rainbow brackets, debugging and terminal borders defined in the style guide.
+  Headings keep one colour at every level.
 
-## Open decisions
+No design decisions are open.
 
-1. Constants: settled 7 December (see log).
-2. Variant names: settled 7 December (see log).
-   Every variant ships with and without italics.
-3. Line numbers: settled 7 December (see log).
-4. Close pair: Periwinkle and Sapphire (ΔE 0.039 to 0.046).
-   Accept or adjust.
-5. Balanced Yellow is a mustard (#DEC448 in Vibrant):
-   confirm it still reads as yellow in real code.
-6. Diff tints: settled 7 December (see log).
-7. Style guide TODOs: UI keys for raised elements and borders,
-   terminal border colours,
-   search and highlight colours, rainbow brackets and headings, debugging colours.
-
-Settled on 3 December:
-syntax mapping (except constants), diff tints,
-terminal mapping (blue and magenta kept,
-accepting that they are hard to tell apart with deuteranopia),
-Lime and Mint dropped.
-
-## Pending actions
+## Remaining work
 
 - Claude Code: rebuild the VS Code theme files from the tokens
-  and add the new variants (after decision 2),
-  including the `terminal.*` and diff keys.
+  and add the new variants with the `terminal.*` and diff keys.
 - Claude Code: replace the website with `site/index.html`,
   delete `stylesheet.css`, update screenshots, README and CHANGELOG.
 - Terminal themes: update the README
   and the root `pitaya-smoothie.itermcolors` in `pitaya-smoothie-iterm`, then publish.
-- Finish the style guide once the open decisions are settled;
-  publish it in the repository as `docs/style-guide.md`.
+- Publish the style guide in the repository as `docs/style-guide.md`.
 - Later: update the JupyterLab theme and Pygments style with the new colours.
 - Claude Code: delete `themes/pitaya_milkshake.tmTheme`.
 - Terminal themes: rebuild in `pitaya-smoothie-iterm`,

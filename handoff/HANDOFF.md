@@ -7,8 +7,8 @@ Files in this folder:
 - `pitaya-smoothie-tokens.json`:
   every colour, machine-readable, including terminal and diff colours.
 - `COLOURS.md`: every colour in hex, RGB and OKLCH.
-- `colour-system-decisions.md`: decisions log, open questions and pending actions.
-- `docs/style-guide.md`: draft style guide (which colour goes where).
+- `colour-system-decisions.md`: decisions log and remaining work.
+- `docs/style-guide.md`: style guide (which colour goes where).
 - `site/index.html`: the new website.
 - Terminal themes are not in this repository:
   they live in `trallard/pitaya-smoothie-iterm`
@@ -47,30 +47,21 @@ OKLCH palettes - WIP, Pitaya Hue Map (claude.ai artifacts).
   Blush, Lavender (`#A599E9`), Rose, Lime, Mint, Scarlet and Amber.
   Where the current theme uses them, map by role (see migration hints).
 
-## Before you start: decisions still open
+## Settled decisions
 
-Do not guess these.
-Ask Tania, or leave a clearly marked TODO.
+All design decisions are settled as of 7 December 2026.
 
-1. **Constants:** settled 7 December 2026.
-   They share Salmon with numbers.
-2. **Variant names:** settled 7 December 2026.
-   Labels: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
+1. **Constants** share Salmon with numbers.
+2. **Variant names:** Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
    Pitaya milkshake (Light), Pitaya neon (High contrast).
    Keep the existing theme label exactly as published.
    Every variant ships with and without italics (8 theme files).
-3. **Line numbers:** settled 7 December 2026.
-   They use the comment colour in Blend, Vibrant and High Contrast.
+3. **Line numbers** use the comment colour in Blend, Vibrant and High Contrast.
    Light keeps Overlay 2 (4.6:1).
-4. **Close pairs** (OKLab ΔE under 0.06, hard to tell apart side by side).
-   Only one is left, in every variant,
-   and it is between a syntax colour and the info colour:
-   - Blend: Periwinkle and Sapphire (0.039)
-   - Vibrant: Periwinkle and Sapphire (0.044)
-   - Light: Periwinkle and Sapphire (0.046)
-   - High Contrast: Periwinkle and Sapphire (0.044)
-5. **Balanced Yellow** is a mustard (`#DEC448` in Vibrant);
-   confirm it still reads as yellow in real code.
+4. **Periwinkle and Sapphire** stay close (ΔE 0.039 to 0.046); accepted.
+5. **Yellow** stays as it is (`#DEC448` in Vibrant).
+6. **Editor and interface colours** (selection, search, borders, brackets, debugging)
+   are in `docs/style-guide.md`.
 
 ## Syntax roles
 
@@ -420,20 +411,19 @@ Lavender `#A599E9` is used in UI keys
 (input placeholder, merge and overview ruler, ignored git files).
 Map those to Subtext 0 `#ABA4E9`.
 
-## Suggested order of work
+## Order of work
 
-1. Settle the open decisions with Tania (see above).
-2. Rebuild the Vibrant theme from the tokens,
+1. Rebuild the Vibrant theme from the tokens,
    keeping the file's structure and comments.
-3. Generate Blend, Light and High Contrast from the same structure,
+2. Generate Blend, Light and High Contrast from the same structure,
    switching only the token values
    (plus the High Contrast border keys).
-4. Add the new themes to `contributes.themes` in `package.json`.
-5. Check every variant against the `demo-scripts/` samples,
+3. Add the new themes to `contributes.themes` in `package.json`.
+4. Check every variant against the `demo-scripts/` samples,
    and update the screenshots in `images/demos/`.
-6. Add the terminal and diff colours to each theme file.
-7. Replace the website with the showcase page in `site/index.html` (see Website).
-8. Update `README.md` and `CHANGELOG.md`.
+5. Add the terminal and diff colours to each theme file.
+6. Replace the website with the showcase page in `site/index.html` (see Website).
+7. Update `README.md` and `CHANGELOG.md`.
 
 ## Website
 

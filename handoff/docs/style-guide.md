@@ -1,8 +1,6 @@
 # Pitaya Smoothie style guide
 
-> **Status: draft, v0.7 (3 December 2026).**
-> Scaffolded on 30 November 2026 from the decisions so far.
-> Sections marked **TODO** or **Pending** depend on open decisions in `colour-system-decisions.md`.
+> **v0.7**, last updated 7 December 2026.
 > The structure follows the [Catppuccin style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md).
 
 This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port
@@ -38,7 +36,6 @@ This guide says which colour goes where.
 | High Contrast | Dark (VS Code `hc-black`) | `#050214` | Everything at 7:1 or more, with borders around every region |
 | Light | Light | `#F0EFFC` | Deep inks on a pale lilac page |
 
-Blend replaced the earlier Pastel variant on 3 December 2026.
 Published names: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
 Pitaya milkshake (Light), Pitaya neon (High contrast).
 
@@ -63,14 +60,20 @@ Every variant has the same named colours.
 | Main background (editor, document) | Base |
 | Secondary panes (sidebars, panels, inactive tabs) | Mantle |
 | Tertiary surfaces (status bar, title bar, tab strip) | Crust |
-| Hover, current line | Surface 0 |
-| Selection | Surface 1 (Light: Surface 0) |
-| Raised elements (buttons, inputs, dropdowns) | Surface 0 |
-| Borders and dividers | Surface 0, or Overlay 0 where a border must reach 3:1 |
+| Hover | Surface 0 |
+| Current line | Surface 0 at 50%, with a Surface 0 border (High Contrast: border only) |
+| Selection | Surface 1 at 80% (Light: Surface 0 at 90%; High Contrast: Surface 2 with Text) |
+| Inputs and dropdowns | Mantle, with an Overlay 1 border |
+| Buttons | Surface 2 with Text; Surface 1 on hover |
+| Decorative borders and dividers | Surface 0 |
+| Borders that must reach 3:1 | Overlay 1 (High Contrast: `contrastBorder`) |
+| Active tab, active panel and other active markers | Topaz (High Contrast: Hot Pink) |
 | Cursor | Hot Pink |
-| Selection in High Contrast | Outline only, with `contrastActiveBorder` (Hot Pink) |
 
-**TODO:** confirm the raised-element and border rows against the current theme's UI keys.
+Selected comments are the one exception to the contrast rule:
+they drop to 3.6:1 in Blend and 3.8:1 in Vibrant while selected,
+in exchange for a selection that is easy to see.
+Every syntax colour still reaches 4.5:1.
 
 ### Typography
 
@@ -84,7 +87,7 @@ Every variant has the same named colours.
 | Warning | Marigold |
 | Error | Crimson |
 | Info | Sapphire |
-| Tags and pills | Medium Purple (suggested) |
+| Tags and pills | Medium Purple |
 
 ## Terminals
 
@@ -98,8 +101,9 @@ Every variant has the same named colours.
 | Cursor text | Base |
 | Selection background | Surface 1 (Light: Surface 0) |
 | Selection text | Text |
-
-**TODO:** active, inactive and bell border colours for terminals that have them.
+| Active border | Topaz (High Contrast: Hot Pink) |
+| Inactive border | Surface 1 (High Contrast: `contrastBorder`) |
+| Bell border | Marigold |
 
 ### Regular colours
 
@@ -184,7 +188,7 @@ Comment colour by variant:
 
 | Element | Colour |
 |---|---|
-| Headings | Periwinkle |
+| Headings | Periwinkle, bold, at every level |
 | Bold | Yellow |
 | Italic | Medium Purple |
 | List markers | Hot Pink |
@@ -193,28 +197,35 @@ Comment colour by variant:
 | Links | Medium Purple |
 | HTML and XML tags | Medium Purple |
 
-**TODO:** rainbow headings (h1 to h6), if wanted.
-
 ### General editor UI
 
 | Element | Colour |
 |---|---|
 | Cursor | Hot Pink |
-| Current line | Surface 0 (High Contrast: outline, no fill) |
-| Selection | Surface 1 |
+| Current line, selection | See Background colours |
 | Line numbers | Comment colour (Light: Overlay 2) |
 | Active line number | Topaz |
 | Errors, warnings, info | Crimson, Marigold, Sapphire |
-| Hints | Subtext 0 (suggested) |
+| Hints | Subtext 0 |
 | Links | Medium Purple |
+| Current search match | Hot Pink border, 7% Hot Pink tint |
+| Other search matches | Medium Purple border, 7% Medium Purple tint |
+| Same word, same text as the selection | Overlay 1 border, no fill |
+| Same word where it is written to | Overlay 2 border, no fill |
+| Matching bracket | Hot Pink border at 65%, no fill |
+| Indent guides | Surface 1; active guide Topaz |
+| Rulers and whitespace marks | Surface 1 |
+| Minimap | Search Medium Purple, selection Overlay 2, errors Crimson and warnings Marigold at 60% |
+| Scrollbar | Overlay 2 at 80%; solid on hover; Hot Pink while dragging |
 
-**TODO:** search matches, word highlights,
-indent guides, rulers, minimap and scrollbar.
+High Contrast drops the search tints and keeps the borders.
 
 ### Rainbow brackets
 
-**TODO:** proposed order Medium Purple,
-Periwinkle, Spring, Yellow, Salmon, Orchid.
+In order: Medium Purple, Yellow, Orchid, Spring, Periwinkle, Salmon.
+This order keeps neighbouring levels as far apart as possible
+(ΔE 0.17 or more in every variant).
+Unmatched brackets use Crimson.
 Avoid the semantic colours so brackets never look like diagnostics.
 
 ### Diff and merge
@@ -226,21 +237,27 @@ Avoid the semantic colours so brackets never look like diagnostics.
 | Changed text on those lines | 65% border, no extra tint (Light: a further 10% tint with a 60% border) |
 | Edited lines | Marigold gutter bar only (VS Code has no line tint for edited lines) |
 | Gutter bars | 65% alpha for added, 60% for removed and edited |
-| Diff headers and file paths | Periwinkle (suggested) |
+| Diff headers and file paths | Periwinkle |
 
 Tints are chosen so every syntax colour and comments reach their contrast target on changed text;
 the exact VS Code values are in the tokens JSON under each variant's `diff.vscode` key.
 
 ### Debugging
 
-**TODO:** breakpoint icon (suggested Crimson), breakpoint line tint,
-and the highlight for the line being executed (suggested Marigold tint).
+| Element | Colour |
+|---|---|
+| Breakpoint icon | Crimson |
+| Line being executed | Marigold, 7% tint |
+| Selected stack frame | Topaz, 7% tint |
+
+High Contrast has no tints here: the gutter arrow marks the line.
 
 ## Variant notes
 
 - **High Contrast:** separate regions with borders, not fills.
   Borders use `#887CD4` (`contrastBorder`);
-  the active tab, focus and selection use Hot Pink (`contrastActiveBorder`).
+  the active tab and focus use Hot Pink (`contrastActiveBorder`).
+  Selected text is Text on Surface 2 (8.9:1), as VS Code cannot outline a selection.
   Orchid and Crimson are lightened so they reach 7.5:1.
 - **Light:** comments use Subtext 0 and line numbers Overlay 2.
   Yellow is a dark olive and Marigold an ochre brown here;
@@ -250,10 +267,9 @@ and the highlight for the line being executed (suggested Marigold tint).
   with a little more chroma than Vibrant.
   Its accents and semantic colours are halfway between the two.
 
-## Open decisions
+## Accepted limits
 
-See `colour-system-decisions.md` for the full list.
-The ones that change this guide:
-
-1. Periwinkle and Sapphire are the one close pair left
-   (ΔE about 0.04 in every variant).
+- Periwinkle (functions) and Sapphire (info) are close in every variant (ΔE about 0.04).
+  Info always comes with an icon or a squiggle, so colour is never the only signal.
+- Terminal blue and magenta are hard to tell apart with deuteranopia.
+- Yellow leans mustard in Vibrant (`#DEC448`), to stay in the balanced lightness band.
