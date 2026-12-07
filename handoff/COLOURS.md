@@ -61,16 +61,16 @@ The same values, machine-readable, are in `pitaya-smoothie-tokens.json`.
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 15%, changed text 16% with a 60% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 7%; changed text has no extra tint, only a 65% border. VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
-| `diffEditor.insertedLineBackground` | `#5EC9CB26` |
-| `diffEditor.removedLineBackground` | `#FA798E26` |
-| `diffEditor.insertedTextBackground` | `#5EC9CB2A` |
-| `diffEditor.removedTextBackground` | `#FA798E2A` |
-| `diffEditor.insertedTextBorder` | `#5EC9CB98` |
-| `diffEditor.removedTextBorder` | `#FA798E98` |
+| `diffEditor.insertedLineBackground` | `#5EC9CB12` |
+| `diffEditor.removedLineBackground` | `#FA798E12` |
+| `diffEditor.insertedTextBackground` | `#5EC9CB00` |
+| `diffEditor.removedTextBackground` | `#FA798E00` |
+| `diffEditor.insertedTextBorder` | `#5EC9CBA6` |
+| `diffEditor.removedTextBorder` | `#FA798EA6` |
 | `editorGutter.addedBackground` | `#5EC9CBA6` |
 | `editorGutter.deletedBackground` | `#FA798E98` |
 | `editorGutter.modifiedBackground` | `#FAA64E98` |
@@ -158,16 +158,16 @@ Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 15%, chan
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 15%, changed text 16% with a 60% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 7%; changed text has no extra tint, only a 65% border. VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
-| `diffEditor.insertedLineBackground` | `#21C4C726` |
-| `diffEditor.removedLineBackground` | `#FD617F26` |
-| `diffEditor.insertedTextBackground` | `#21C4C72A` |
-| `diffEditor.removedTextBackground` | `#FD617F2A` |
-| `diffEditor.insertedTextBorder` | `#21C4C798` |
-| `diffEditor.removedTextBorder` | `#FD617F98` |
+| `diffEditor.insertedLineBackground` | `#21C4C712` |
+| `diffEditor.removedLineBackground` | `#FD617F12` |
+| `diffEditor.insertedTextBackground` | `#21C4C700` |
+| `diffEditor.removedTextBackground` | `#FD617F00` |
+| `diffEditor.insertedTextBorder` | `#21C4C7A6` |
+| `diffEditor.removedTextBorder` | `#FD617FA6` |
 | `editorGutter.addedBackground` | `#21C4C7A6` |
 | `editorGutter.deletedBackground` | `#FD617F98` |
 | `editorGutter.modifiedBackground` | `#FB960798` |
@@ -257,16 +257,16 @@ Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 15%, chan
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 15%, changed text 16% with a 60% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only). No fills; changed text has a 65% border. VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
-| `diffEditor.insertedLineBackground` | `#21C4C726` |
-| `diffEditor.removedLineBackground` | `#FE6D8626` |
-| `diffEditor.insertedTextBackground` | `#21C4C72A` |
-| `diffEditor.removedTextBackground` | `#FE6D862A` |
-| `diffEditor.insertedTextBorder` | `#21C4C798` |
-| `diffEditor.removedTextBorder` | `#FE6D8698` |
+| `diffEditor.insertedLineBackground` | `#21C4C700` |
+| `diffEditor.removedLineBackground` | `#FE6D8600` |
+| `diffEditor.insertedTextBackground` | `#21C4C700` |
+| `diffEditor.removedTextBackground` | `#FE6D8600` |
+| `diffEditor.insertedTextBorder` | `#21C4C7A6` |
+| `diffEditor.removedTextBorder` | `#FE6D86A6` |
 | `editorGutter.addedBackground` | `#21C4C7A6` |
 | `editorGutter.deletedBackground` | `#FE6D8698` |
 | `editorGutter.modifiedBackground` | `#FB960798` |

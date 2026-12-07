@@ -15,7 +15,7 @@ Working pages on claude.ai: Pitaya Colour Round (v0.7 experiments: Rose replacem
 - Midnight neutrals (hue 288°); vibrant Base stays #181036. Blend Base #201744.
 - Vibrant comments Slate 300 #8786AC (the current theme's comment colour).
 - Syntax: control keywords Hot Pink italic; declarations and operators Medium Purple; strings Spring; functions Periwinkle (definitions italic); built-ins Periwinkle (never italic); types and classes Yellow; numbers Salmon; constants Salmon; attributes and properties Lilac Lavender; parameters a lighter Periwinkle, italic; decorators Orchid; comments italic; invalid code Crimson. Markdown: headings Periwinkle (bold), bold Yellow, italic Medium Purple, list markers Hot Pink, quotes Subtext 0 italic, inline code and link URLs Subtext 0, link text Medium Purple.
-- Diffs: added Topaz, removed Crimson, edited Marigold (gutter only). Lines 15% tint, changed text a further 16% with a 60% border; Light 8% and 10%.
+- Diffs: added Topaz, removed Crimson, edited Marigold (gutter only). Blend and Vibrant: 7% line tint, changed text outlined at 65%. High Contrast: outlines only. Light: 8% and 10% with a 60% border.
 - Terminal: red Crimson, green Spring, yellow Marigold, blue Periwinkle, magenta Medium Purple, cyan Topaz; bright colours L+0.07 (Light −0.06). Ready-made themes for iTerm2, Windows Terminal, Ghostty and Alacritty.
 - Only close pair left: Periwinkle and Sapphire (ΔE about 0.04, every variant).
 - Website typefaces ("Arcade"): Audiowide for the title and headings, Space Grotesk for body text, Press Start 2P for small labels, Space Mono for code and figures. All SIL Open Font License, on Google Fonts.
@@ -60,6 +60,7 @@ Working pages on claude.ai: Pitaya Colour Round (v0.7 experiments: Rose replacem
 - **Italics (7 Dec):** every variant ships with and without italics, 8 theme files.
 - **`pitaya_milkshake.tmTheme` retired (7 Dec):** it was an experiment; its name goes to Light.
 - **Diff tints reopened (7 Dec)** for the dark variants: at 15% / 16% several syntax colours and comments fall under 4.5:1 on changed text (under 7:1 in High Contrast).
+- **Diff tints settled (7 Dec):** 7% on lines and border only on changed text in Blend and Vibrant; no fills in High Contrast. Borders go from 60% to 65% in the dark variants so removed text reaches 3:1. Light is unchanged. Page: Pitaya Diff Tints.
 
 ## Open decisions
 
@@ -68,7 +69,7 @@ Working pages on claude.ai: Pitaya Colour Round (v0.7 experiments: Rose replacem
 3. Line numbers: settled 7 December (see log).
 4. Close pair: Periwinkle and Sapphire (ΔE 0.039 to 0.046). Accept or adjust.
 5. Balanced Yellow is a mustard (#DEC448 in Vibrant): confirm it still reads as yellow in real code.
-6. Diff tints in Blend, Vibrant and High Contrast: lighter values being tested.
+6. Diff tints: settled 7 December (see log).
 7. Style guide TODOs: UI keys for raised elements and borders, terminal border colours, search and highlight colours, rainbow brackets and headings, debugging colours.
 
 Settled on 3 December: syntax mapping (except constants), diff tints, terminal mapping (blue and magenta kept, accepting that they are hard to tell apart with deuteranopia), Lime and Mint dropped.

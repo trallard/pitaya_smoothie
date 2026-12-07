@@ -66,21 +66,23 @@ Semantic colours go to `editorError.foreground`, `editorWarning.foreground`, `ed
 
 Added lines use Topaz (success), removed lines Crimson (error), and edited lines Marigold (warning). In VS Code an edited line only gets a gutter bar; line tints exist only for added and removed lines.
 
-- Added and removed lines: 15% tint (Light: 8%).
-- The changed text on those lines: a further 16% tint, `2A` in hex, with a 60% border, `98` (Light: 10%, `1A`, same border). This is the published theme's treatment of changed text.
+- Blend and Vibrant: 7% tint on added and removed lines. Changed text has no extra tint, only a 65% border (`A6`).
+- High Contrast: no fills. Changed text has a 65% border, and the gutter bars mark the lines.
+- Light: 8% tint on lines, a further 10% on changed text, with a 60% border (`98`).
+- Every syntax colour and comments reach 4.5:1 on these backgrounds (7:1 in High Contrast). In the dark variants the borders reach 3:1.
+- Keep the fully transparent values (`00`): if a key is missing, VS Code uses its own default tint.
 - Gutter bars use the published theme's alpha: 65% (`A6`) for added, 60% (`98`) for removed and edited.
-- Light is lighter because at 15% nine of the twelve text colours fell under 4.5:1 on changed text; at 8% and 10% all of them pass.
 
 The values below are ready to paste; they are also in the tokens JSON under each variant's `diff.vscode` key.
 
 | Key | Blend | Vibrant | Light | High Contrast |
 |---|---|---|---|---|
-| `diffEditor.insertedLineBackground` | `#5EC9CB26` | `#21C4C726` | `#096B6C14` | `#21C4C726` |
-| `diffEditor.removedLineBackground` | `#FA798E26` | `#FD617F26` | `#B5134614` | `#FE6D8626` |
-| `diffEditor.insertedTextBackground` | `#5EC9CB2A` | `#21C4C72A` | `#096B6C1A` | `#21C4C72A` |
-| `diffEditor.removedTextBackground` | `#FA798E2A` | `#FD617F2A` | `#B513461A` | `#FE6D862A` |
-| `diffEditor.insertedTextBorder` | `#5EC9CB98` | `#21C4C798` | `#096B6C98` | `#21C4C798` |
-| `diffEditor.removedTextBorder` | `#FA798E98` | `#FD617F98` | `#B5134698` | `#FE6D8698` |
+| `diffEditor.insertedLineBackground` | `#5EC9CB12` | `#21C4C712` | `#096B6C14` | `#21C4C700` |
+| `diffEditor.removedLineBackground` | `#FA798E12` | `#FD617F12` | `#B5134614` | `#FE6D8600` |
+| `diffEditor.insertedTextBackground` | `#5EC9CB00` | `#21C4C700` | `#096B6C1A` | `#21C4C700` |
+| `diffEditor.removedTextBackground` | `#FA798E00` | `#FD617F00` | `#B513461A` | `#FE6D8600` |
+| `diffEditor.insertedTextBorder` | `#5EC9CBA6` | `#21C4C7A6` | `#096B6C98` | `#21C4C7A6` |
+| `diffEditor.removedTextBorder` | `#FA798EA6` | `#FD617FA6` | `#B5134698` | `#FE6D86A6` |
 | `editorGutter.addedBackground` | `#5EC9CBA6` | `#21C4C7A6` | `#096B6CA6` | `#21C4C7A6` |
 | `editorGutter.deletedBackground` | `#FA798E98` | `#FD617F98` | `#B5134698` | `#FE6D8698` |
 | `editorGutter.modifiedBackground` | `#FAA64E98` | `#FB960798` | `#854D0198` | `#FB960798` |

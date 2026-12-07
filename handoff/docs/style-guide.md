@@ -181,14 +181,14 @@ Comment colour by variant:
 
 | Element | Colour |
 |---|---|
-| Added lines | Topaz, 15% tint (Light: 8%) |
-| Removed lines | Crimson, 15% tint (Light: 8%) |
-| Changed text on those lines | A further 16% tint (Light: 10%) with a 60% border |
+| Added lines | Topaz, 7% tint (Light: 8%; High Contrast: none) |
+| Removed lines | Crimson, 7% tint (Light: 8%; High Contrast: none) |
+| Changed text on those lines | 65% border, no extra tint (Light: a further 10% tint with a 60% border) |
 | Edited lines | Marigold gutter bar only (VS Code has no line tint for edited lines) |
 | Gutter bars | 65% alpha for added, 60% for removed and edited |
 | Diff headers and file paths | Periwinkle (suggested) |
 
-Tints are chosen so every text colour stays readable on changed text; the exact VS Code values are in the tokens JSON under each variant's `diff.vscode` key.
+Tints are chosen so every syntax colour and comments reach their contrast target on changed text; the exact VS Code values are in the tokens JSON under each variant's `diff.vscode` key.
 
 ### Debugging
 
@@ -197,12 +197,11 @@ Tints are chosen so every text colour stays readable on changed text; the exact 
 ## Variant notes
 
 - **High Contrast:** separate regions with borders, not fills. Borders use `#887CD4` (`contrastBorder`); the active tab, focus and selection use Hot Pink (`contrastActiveBorder`). Orchid and Crimson are lightened so they reach 7.5:1.
-- **Light:** comments use Subtext 0 and line numbers Overlay 2. Yellow is a dark olive and Marigold an ochre brown here; they are far enough apart (ΔE 0.065). Diff tints are lighter than in the dark variants.
+- **Light:** comments use Subtext 0 and line numbers Overlay 2. Yellow is a dark olive and Marigold an ochre brown here; they are far enough apart (ΔE 0.065). Changed text in diffs keeps a tint here, unlike the dark variants.
 - **Blend:** neutrals sit between Vibrant and the old Pastel, with a little more chroma than Vibrant. Its accents and semantic colours are halfway between the two.
 
 ## Open decisions
 
 See `colour-system-decisions.md` for the full list. The ones that change this guide:
 
-1. Diff tints in the dark variants (being tested).
-2. Periwinkle and Sapphire are the one close pair left (ΔE about 0.04 in every variant).
+1. Periwinkle and Sapphire are the one close pair left (ΔE about 0.04 in every variant).
