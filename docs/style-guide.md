@@ -249,6 +249,23 @@ High Contrast has no tints here: the gutter arrow marks the line.
   with a little more chroma than Vibrant.
   Its accents and semantic colours are halfway between the two.
 
+## Why these colours
+
+The palette started from the original Pitaya Smoothie theme, which used about 60 colours.
+These are the main choices behind the current set, so they do not have to be worked out again.
+
+- **Strings are Topaz,** a calmer version of the bright teal in the original theme.
+  We tried green (Spring), but it changed the look of the theme too much.
+- **Operators are Medium Purple,** close to the purple most of them had in the original.
+  Lilac Lavender was too easy to confuse with the attributes next to them, as in `self.scoops > 2`.
+- **Success and added lines are Topaz, not green,**
+  because it is easier to tell apart from Crimson with deuteranopia.
+- **Lilac Lavender replaced Rose** for attributes, because Rose was too close to the error colour.
+- **Lime was dropped** because it looked out of place on built-in functions.
+- **Mint was dropped** because it sat too close to both Spring and Topaz.
+- **Terminal green is Spring and cyan is Topaz.**
+  With Topaz as green, no cyan was different enough from the colours around it.
+
 ## Accepted limits
 
 - Periwinkle (functions) and Sapphire (info) are close in every variant (ΔE about 0.04).
