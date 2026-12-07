@@ -4,6 +4,7 @@
 vsc-extension-quickstart.md
 handoff/**
 src/**
+scripts/**
 build.mjs
 palette.json
 .github/**
