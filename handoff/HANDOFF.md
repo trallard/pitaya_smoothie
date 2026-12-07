@@ -1,46 +1,82 @@
 # Handoff: Pitaya Smoothie balanced colour system
 
-For Claude Code, working in `trallard/pitaya_smoothie`. Version 0.7, 3 December 2026 (first agreed 28 November 2026).
+For Claude Code, working in `trallard/pitaya_smoothie`.
+Version 0.7, 3 December 2026 (first agreed 28 November 2026).
 Files in this folder:
 
-- `pitaya-smoothie-tokens.json`: every colour, machine-readable, including terminal and diff colours.
+- `pitaya-smoothie-tokens.json`:
+  every colour, machine-readable, including terminal and diff colours.
 - `COLOURS.md`: every colour in hex, RGB and OKLCH.
 - `colour-system-decisions.md`: decisions log, open questions and pending actions.
 - `docs/style-guide.md`: draft style guide (which colour goes where).
 - `site/index.html`: the new website.
-- Terminal themes are not in this repository: they live in `trallard/pitaya-smoothie-iterm` (iTerm2, Windows Terminal, Ghostty and Alacritty, one per variant, plus `build_terminal_themes.py` to rebuild them from this folder's tokens JSON).
-- `snapshots/`: frozen copy of v0.7, for reference only. v0.6 is on the `trallard/theme-overhaul-stash` branch.
+- Terminal themes are not in this repository:
+  they live in `trallard/pitaya-smoothie-iterm`
+  (iTerm2, Windows Terminal, Ghostty and Alacritty, one per variant,
+  plus `build_terminal_themes.py` to rebuild them from this folder's tokens JSON).
+- `snapshots/`: frozen copy of v0.7, for reference only.
+  v0.6 is on the `trallard/theme-overhaul-stash` branch.
 
-Reference pages: Pitaya Colour Round (v0.7 decisions), Pitaya Syntax Mapping, OKLCH palettes - WIP, Pitaya Hue Map (claude.ai artifacts).
+Reference pages: Pitaya Colour Round (v0.7 decisions), Pitaya Syntax Mapping,
+OKLCH palettes - WIP, Pitaya Hue Map (claude.ai artifacts).
 
 ## What changed and why
 
-- The theme moves from one dark theme to **four variants**: Vibrant (the existing dark theme), Blend, Light and High Contrast. Blend replaced the earlier Pastel variant on 3 December 2026.
-- All variants use **balanced lightness**: accents and semantic colours sit in a narrow lightness band so no colour jumps out. Vibrant uses OKLCH lightness 0.70 to 0.82.
-- Semantic colours (error, warning, success, info) have **their own hues**, separate from the accents.
-- Neutrals use the **Midnight** hue (288°). The vibrant Base is unchanged, `#181036`.
-- **8 accents:** Medium Purple, Periwinkle, Spring, Yellow, Hot Pink, Lilac Lavender, Salmon, Orchid.
-- **4 semantic colours:** Crimson (error), Marigold (warning), Topaz (success), Sapphire (info).
-- Changes in v0.7 (3 December): Lilac Lavender replaces Rose; Lime and Mint are dropped; Topaz (the published theme's teal) moves from strings to success and added lines; Spring `#60DC7A` moves from success to strings; operators go back to Medium Purple, as in the published theme; new terminal mapping; diff colours defined.
-- Dropped from the old set: Blush, Lavender (`#A599E9`), Rose, Lime, Mint, Scarlet and Amber. Where the current theme uses them, map by role (see migration hints).
+- The theme moves from one dark theme to **four variants**:
+  Vibrant (the existing dark theme), Blend, Light and High Contrast.
+  Blend replaced the earlier Pastel variant on 3 December 2026.
+- All variants use **balanced lightness**:
+  accents and semantic colours sit in a narrow lightness band so no colour jumps out.
+  Vibrant uses OKLCH lightness 0.70 to 0.82.
+- Semantic colours (error, warning, success, info) have **their own hues**,
+  separate from the accents.
+- Neutrals use the **Midnight** hue (288°).
+  The vibrant Base is unchanged, `#181036`.
+- **8 accents:** Medium Purple, Periwinkle, Spring,
+  Yellow, Hot Pink, Lilac Lavender, Salmon, Orchid.
+- **4 semantic colours:**
+  Crimson (error), Marigold (warning), Topaz (success), Sapphire (info).
+- Changes in v0.7 (3 December): Lilac Lavender replaces Rose;
+  Lime and Mint are dropped;
+  Topaz (the published theme's teal) moves from strings to success and added lines;
+  Spring `#60DC7A` moves from success to strings;
+  operators go back to Medium Purple, as in the published theme;
+  new terminal mapping;
+  diff colours defined.
+- Dropped from the old set:
+  Blush, Lavender (`#A599E9`), Rose, Lime, Mint, Scarlet and Amber.
+  Where the current theme uses them, map by role (see migration hints).
 
 ## Before you start: decisions still open
 
-Do not guess these. Ask Tania, or leave a clearly marked TODO.
+Do not guess these.
+Ask Tania, or leave a clearly marked TODO.
 
-1. **Constants:** settled 7 December 2026. They share Salmon with numbers.
-2. **Variant names:** settled 7 December 2026. Labels: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark), Pitaya milkshake (Light), Pitaya neon (High contrast). Keep the existing theme label exactly as published. Every variant ships with and without italics (8 theme files).
-3. **Line numbers:** settled 7 December 2026. They use the comment colour in Blend, Vibrant and High Contrast. Light keeps Overlay 2 (4.6:1).
-4. **Close pairs** (OKLab ΔE under 0.06, hard to tell apart side by side). Only one is left, in every variant, and it is between a syntax colour and the info colour:
+1. **Constants:** settled 7 December 2026.
+   They share Salmon with numbers.
+2. **Variant names:** settled 7 December 2026.
+   Labels: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
+   Pitaya milkshake (Light), Pitaya neon (High contrast).
+   Keep the existing theme label exactly as published.
+   Every variant ships with and without italics (8 theme files).
+3. **Line numbers:** settled 7 December 2026.
+   They use the comment colour in Blend, Vibrant and High Contrast.
+   Light keeps Overlay 2 (4.6:1).
+4. **Close pairs** (OKLab ΔE under 0.06, hard to tell apart side by side).
+   Only one is left, in every variant,
+   and it is between a syntax colour and the info colour:
    - Blend: Periwinkle and Sapphire (0.039)
    - Vibrant: Periwinkle and Sapphire (0.044)
    - Light: Periwinkle and Sapphire (0.046)
    - High Contrast: Periwinkle and Sapphire (0.044)
-5. **Balanced Yellow** is a mustard (`#DEC448` in Vibrant); confirm it still reads as yellow in real code.
+5. **Balanced Yellow** is a mustard (`#DEC448` in Vibrant);
+   confirm it still reads as yellow in real code.
 
 ## Syntax roles
 
-Agreed in v0.7; constants confirmed 7 December 2026. The Pitaya Syntax Mapping page shows them in eight languages; the website already uses them.
+Agreed in v0.7; constants confirmed 7 December 2026.
+The Pitaya Syntax Mapping page shows them in eight languages;
+the website already uses them.
 
 | Role | Colour | Style | Example TextMate scopes |
 |---|---|---|---|
@@ -60,20 +96,33 @@ Agreed in v0.7; constants confirmed 7 December 2026. The Pitaya Syntax Mapping p
 | Invalid code | Crimson (error) | | `invalid` |
 | Markdown | Headings Periwinkle (bold), bold Yellow, italic Medium Purple, list markers Hot Pink, quotes Subtext 0 (italic), inline code Subtext 0, link text Medium Purple, link URLs Subtext 0 | | `markup.*` |
 
-Semantic colours go to `editorError.foreground`, `editorWarning.foreground`, `editorInfo.foreground`, the matching `editorOverviewRuler.*`, `minimap*` and `problemsErrorIcon` keys, and the git and test decorations (success uses Topaz).
+Semantic colours go to `editorError.foreground`,
+`editorWarning.foreground`, `editorInfo.foreground`,
+the matching `editorOverviewRuler.*`, `minimap*` and `problemsErrorIcon` keys,
+and the git and test decorations (success uses Topaz).
 
 ## Diff colours
 
-Added lines use Topaz (success), removed lines Crimson (error), and edited lines Marigold (warning). In VS Code an edited line only gets a gutter bar; line tints exist only for added and removed lines.
+Added lines use Topaz (success), removed lines Crimson (error),
+and edited lines Marigold (warning).
+In VS Code an edited line only gets a gutter bar;
+line tints exist only for added and removed lines.
 
-- Blend and Vibrant: 7% tint on added and removed lines. Changed text has no extra tint, only a 65% border (`A6`).
-- High Contrast: no fills. Changed text has a 65% border, and the gutter bars mark the lines.
-- Light: 8% tint on lines, a further 10% on changed text, with a 60% border (`98`).
-- Every syntax colour and comments reach 4.5:1 on these backgrounds (7:1 in High Contrast). In the dark variants the borders reach 3:1.
-- Keep the fully transparent values (`00`): if a key is missing, VS Code uses its own default tint.
-- Gutter bars use the published theme's alpha: 65% (`A6`) for added, 60% (`98`) for removed and edited.
+- Blend and Vibrant: 7% tint on added and removed lines.
+  Changed text has no extra tint, only a 65% border (`A6`).
+- High Contrast: no fills.
+  Changed text has a 65% border, and the gutter bars mark the lines.
+- Light: 8% tint on lines, a further 10% on changed text,
+  with a 60% border (`98`).
+- Every syntax colour and comments reach 4.5:1 on these backgrounds (7:1 in High Contrast).
+  In the dark variants the borders reach 3:1.
+- Keep the fully transparent values (`00`):
+  if a key is missing, VS Code uses its own default tint.
+- Gutter bars use the published theme's alpha:
+  65% (`A6`) for added, 60% (`98`) for removed and edited.
 
-The values below are ready to paste; they are also in the tokens JSON under each variant's `diff.vscode` key.
+The values below are ready to paste;
+they are also in the tokens JSON under each variant's `diff.vscode` key.
 
 | Key | Blend | Vibrant | Light | High Contrast |
 |---|---|---|---|---|
@@ -90,15 +139,20 @@ The values below are ready to paste; they are also in the tokens JSON under each
 | `minimapGutter.deletedBackground` | `#FA798E98` | `#FD617F98` | `#B5134698` | `#FE6D8698` |
 | `minimapGutter.modifiedBackground` | `#FAA64E98` | `#FB960798` | `#854D0198` | `#FB960798` |
 
-Also set the matching `gitDecoration.*` keys (added Topaz, modified Marigold, deleted Crimson) and keep `diffEditor.diagonalFill` a neutral (Surface 0).
+Also set the matching `gitDecoration.*` keys
+(added Topaz, modified Marigold,
+deleted Crimson) and keep `diffEditor.diagonalFill` a neutral (Surface 0).
 
 ## Variants
 
-Contrast is WCAG 2.x against that variant's Base. Every accent and semantic colour reaches at least 4.5:1 in every variant, and at least 7:1 in High Contrast.
+Contrast is WCAG 2.x against that variant's Base.
+Every accent and semantic colour reaches at least 4.5:1 in every variant,
+and at least 7:1 in High Contrast.
 
 ### Vibrant: Pitaya smoothie (`uiTheme: vs-dark`)
 
-Replaces the current theme. Comments are Slate 300, the current comment colour.
+Replaces the current theme.
+Comments are Slate 300, the current comment colour.
 
 | Group | Name | Hex | Contrast on Base |
 |---|---|---|---|
@@ -132,7 +186,12 @@ Replaces the current theme. Comments are Slate 300, the current comment colour.
 
 ### Blend: Pitaya sorbet (Soft dark) (`uiTheme: vs-dark`)
 
-Replaces the earlier Pastel variant. Accents and semantic colours sit halfway between Pastel and Vibrant (OKLCH lightness and chroma mixed 50/50, hue kept). The neutrals move 30% of the way from Vibrant towards Pastel in lightness, with 15% more chroma than Vibrant, so the background is a slightly lighter, rich ultraviolet.
+Replaces the earlier Pastel variant.
+Accents and semantic colours sit halfway between Pastel and Vibrant
+(OKLCH lightness and chroma mixed 50/50, hue kept).
+The neutrals move 30% of the way from Vibrant towards Pastel in lightness,
+with 15% more chroma than Vibrant,
+so the background is a slightly lighter, rich ultraviolet.
 
 | Group | Name | Hex | Contrast on Base |
 |---|---|---|---|
@@ -166,7 +225,8 @@ Replaces the earlier Pastel variant. Accents and semantic colours sit halfway be
 
 ### Light: Pitaya milkshake (Light) (`uiTheme: vs`)
 
-Text is the vibrant Base. Comments use Subtext 0, line numbers Overlay 2.
+Text is the vibrant Base.
+Comments use Subtext 0, line numbers Overlay 2.
 
 | Group | Name | Hex | Contrast on Base |
 |---|---|---|---|
@@ -200,7 +260,10 @@ Text is the vibrant Base. Comments use Subtext 0, line numbers Overlay 2.
 
 ### High Contrast: Pitaya neon (High contrast) (`uiTheme: hc-black`)
 
-The vibrant colours on Crust, with Orchid and Crimson lightened to reach 7.5:1. Separate panels, tabs and the current line with borders, not fills: set `contrastBorder` and `contrastActiveBorder`, and use `editor.lineHighlightBorder` with no `editor.lineHighlightBackground`.
+The vibrant colours on Crust, with Orchid and Crimson lightened to reach 7.5:1.
+Separate panels, tabs and the current line with borders, not fills:
+set `contrastBorder` and `contrastActiveBorder`,
+and use `editor.lineHighlightBorder` with no `editor.lineHighlightBackground`.
 
 | Group | Name | Hex | Contrast on Base |
 |---|---|---|---|
@@ -236,7 +299,12 @@ The vibrant colours on Crust, with Orchid and Crimson lightened to reach 7.5:1. 
 
 ## Terminal (ANSI) colours
 
-Same mapping for every variant, chosen to keep the published theme's Outrun look (teal cyan, purple magenta). Bright colours are the same hue and chroma made slightly lighter (OKLCH L +0.07; in Light, 0.06 darker, so they keep contrast on the pale background). Contrast is against the terminal background, which is the variant's Base.
+Same mapping for every variant,
+chosen to keep the published theme's Outrun look (teal cyan, purple magenta).
+Bright colours are the same hue and chroma made slightly lighter
+(OKLCH L +0.07; in Light, 0.06 darker,
+so they keep contrast on the pale background).
+Contrast is against the terminal background, which is the variant's Base.
 
 | ANSI | Source |
 |---|---|
@@ -253,7 +321,8 @@ Same mapping for every variant, chosen to keep the published theme's Outrun look
 | cursor | Hot Pink, with Base for the text under it |
 | selection | Surface 1 (Light: Surface 0) with Text |
 
-Known limitation, accepted by Tania: blue (Periwinkle) and magenta (Medium Purple) are hard to tell apart with deuteranopia.
+Known limitation, accepted by Tania:
+blue (Periwinkle) and magenta (Medium Purple) are hard to tell apart with deuteranopia.
 
 | Colour | Blend | Vibrant | Light | High Contrast |
 |---|---|---|---|---|
@@ -280,7 +349,11 @@ Known limitation, accepted by Tania: blue (Periwinkle) and magenta (Medium Purpl
 | selectionBackground | `#423183` | `#392B70` | `#CECBF5` | `#2A1F5C` |
 | selectionForeground | `#EBEBF3` | `#F6F6FD` | `#181036` | `#FFFFFF` |
 
-In VS Code these go in `terminal.ansiBlack` … `terminal.ansiBrightWhite`, `terminal.foreground`, `terminal.background`, `terminalCursor.foreground`, `terminalCursor.background` and `terminal.selectionBackground`. The same values are in the tokens JSON under each variant's `ansi` key.
+In VS Code these go in `terminal.ansiBlack` … `terminal.ansiBrightWhite`,
+`terminal.foreground`,
+`terminal.background`, `terminalCursor.foreground`,
+`terminalCursor.background` and `terminal.selectionBackground`.
+The same values are in the tokens JSON under each variant's `ansi` key.
 
 Ready-made themes are in the `trallard/pitaya-smoothie-iterm` repository:
 
@@ -291,11 +364,18 @@ Ready-made themes are in the `trallard/pitaya-smoothie-iterm` repository:
 | Ghostty | `ghostty/Pitaya Smoothie*` | Copy to `~/.config/ghostty/themes/`, then `theme = Pitaya Smoothie` |
 | Alacritty | `alacritty/*.toml` | Add the file to `general.import` in `alacritty.toml` |
 
-Rebuild them after any colour change, from the `pitaya-smoothie-iterm` repository: `python build_terminal_themes.py ../pitaya_smoothie/handoff/pitaya-smoothie-tokens.json .`
+Rebuild them after any colour change,
+from the `pitaya-smoothie-iterm` repository:
+`python build_terminal_themes.py ../pitaya_smoothie/handoff/pitaya-smoothie-tokens.json .`
 
 ## Migration hints for the current theme
 
-The current theme file uses about 60 different colours. The table maps the ones used four or more times to the nearest v0.7 Vibrant token by OKLab distance. Treat it as a starting point: choose by role, not just by distance (for example `#7998F2` is used for strings, functions, links and info). Distances over about 0.08 are a real change in colour.
+The current theme file uses about 60 different colours.
+The table maps the ones used four or more times to the nearest v0.7 Vibrant token by OKLab distance.
+Treat it as a starting point:
+choose by role, not just by distance
+(for example `#7998F2` is used for strings, functions, links and info).
+Distances over about 0.08 are a real change in colour.
 
 | Current | Uses | Nearest new token | ΔE |
 |---|---|---|---|
@@ -333,42 +413,68 @@ The current theme file uses about 60 different colours. The table maps the ones 
 | `#F3CA7E` | 4 | Yellow `#DEC448` | 0.063 |
 | `#8786AC` | 4 | Comments `#8786AC` | 0.000 |
 
-Alpha suffixes in the current file (for example `#261B4D62`) carry over: keep the alpha, swap the base colour.
+Alpha suffixes in the current file (for example `#261B4D62`) carry over:
+keep the alpha, swap the base colour.
 
-Lavender `#A599E9` is used in UI keys (input placeholder, merge and overview ruler, ignored git files). Map those to Subtext 0 `#ABA4E9`.
+Lavender `#A599E9` is used in UI keys
+(input placeholder, merge and overview ruler, ignored git files).
+Map those to Subtext 0 `#ABA4E9`.
 
 ## Suggested order of work
 
 1. Settle the open decisions with Tania (see above).
-2. Rebuild the Vibrant theme from the tokens, keeping the file's structure and comments.
-3. Generate Blend, Light and High Contrast from the same structure, switching only the token values (plus the High Contrast border keys).
+2. Rebuild the Vibrant theme from the tokens,
+   keeping the file's structure and comments.
+3. Generate Blend, Light and High Contrast from the same structure,
+   switching only the token values
+   (plus the High Contrast border keys).
 4. Add the new themes to `contributes.themes` in `package.json`.
-5. Check every variant against the `demo-scripts/` samples, and update the screenshots in `images/demos/`.
+5. Check every variant against the `demo-scripts/` samples,
+   and update the screenshots in `images/demos/`.
 6. Add the terminal and diff colours to each theme file.
 7. Replace the website with the showcase page in `site/index.html` (see Website).
 8. Update `README.md` and `CHANGELOG.md`.
 
 ## Website
 
-`site/index.html` is the new GitHub Pages site (https://trallard.github.io/pitaya_smoothie/). It replaces the current `index.html` and `stylesheet.css`; Tania chose the new design over updating the old one.
+`site/index.html` is the new GitHub Pages site
+(https://trallard.github.io/pitaya_smoothie/).
+It replaces the current `index.html` and `stylesheet.css`;
+Tania chose the new design over updating the old one.
 
-- Self-contained: styles and script are inline. It uses `images/logos/logo.svg` and the existing favicons from the repo.
-- Typefaces (decided 28 Nov, the "Arcade" combination), all SIL Open Font License, loaded from Google Fonts:
+- Self-contained: styles and script are inline.
+  It uses `images/logos/logo.svg` and the existing favicons from the repo.
+- Typefaces (decided 28 Nov, the "Arcade" combination),
+  all SIL Open Font License, loaded from Google Fonts:
   - Audiowide: site title and headings (`--display`).
   - Space Grotesk: body text, buttons and tabs (`--body`).
   - Press Start 2P: small uppercase labels such as eyebrows and table headers (`--label`).
-  - Space Mono: code in the mock-ups, hex values and figures (`--mono`). Space Mono is the monospace that Space Grotesk was derived from; there is no separate "Space Grotesk Mono".
-- The four editor mock-ups and palettes use the exact values in the tokens JSON (v0.7). If any colour changes, update the CSS custom properties in the `.v-blend`, `.v-vibrant`, `.v-light` and `.v-high-contrast` rules. In those rules `--op` is the string colour (Spring) and `--st` the operator colour (Medium Purple); the names are historical.
+  - Space Mono: code in the mock-ups, hex values and figures (`--mono`).
+    Space Mono is the monospace that Space Grotesk was derived from;
+    there is no separate "Space Grotesk Mono".
+- The four editor mock-ups and palettes use the exact values in the tokens JSON (v0.7).
+  If any colour changes, update the CSS custom properties in the `.v-blend`,
+  `.v-vibrant`, `.v-light` and `.v-high-contrast` rules.
+  In those rules `--op` is the string colour (Spring) and `--st` the operator colour (Medium Purple);
+  the names are historical.
 - The variant tabs support links such as `#blend`, `#light` and `#high-contrast`.
-- Each variant also shows a terminal mock-up and its 16 ANSI colours, driven by the `--a0` to `--a15` custom properties.
+- Each variant also shows a terminal mock-up and its 16 ANSI colours,
+  driven by the `--a0` to `--a15` custom properties.
 - Delete `stylesheet.css` once nothing references it.
 - A live preview is the "Pitaya Smoothie" artifact on claude.ai.
 
 ## Other places that use Pitaya Smoothie
 
-Not part of this task, but they will need the new colours once the VS Code theme is done. Tania to decide the order:
+Not part of this task,
+but they will need the new colours once the VS Code theme is done.
+Tania to decide the order:
 
-- Terminal themes (`trallard/pitaya-smoothie-iterm`): v0.7 files added on the `trallard/theme-overhaul` branch; the old root `pitaya-smoothie.itermcolors` and the README still need updating.
-- JupyterLab theme (`trallard/jupyterlab-pitaya-smoothie`, also in `Quansight-Labs/jupyterlab-accessible-themes`).
+- Terminal themes (`trallard/pitaya-smoothie-iterm`):
+  v0.7 files added on the `trallard/theme-overhaul` branch;
+  the old root `pitaya-smoothie.itermcolors` and the README still need updating.
+- JupyterLab theme (`trallard/jupyterlab-pitaya-smoothie`,
+  also in `Quansight-Labs/jupyterlab-accessible-themes`).
 - Pygments style (`trallard/pitaya_smoothie_pygments`).
-- `pitaya_milkshake.tmTheme` in this repository was an experiment and is being retired: delete it, do not update it. Its name now belongs to the Light variant.
+- `pitaya_milkshake.tmTheme` in this repository was an experiment and is being retired:
+  delete it, do not update it.
+  Its name now belongs to the Light variant.

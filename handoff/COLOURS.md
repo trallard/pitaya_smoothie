@@ -1,10 +1,22 @@
 # Pitaya Smoothie colour reference
 
-Version 0.7, 3 December 2026. Every colour in the four variants of the balanced palette, in hex, RGB and OKLCH. Changes from 0.6: Lilac Lavender replaces Rose; Lime, Mint and Rose dropped; Spring is now an accent (strings); semantic colours are Crimson, Marigold, Topaz and Sapphire; new terminal mapping; diff colours added.
+Version 0.7, 3 December 2026.
+Every colour in the four variants of the balanced palette,
+in hex, RGB and OKLCH.
+Changes from 0.6: Lilac Lavender replaces Rose;
+Lime, Mint and Rose dropped;
+Spring is now an accent (strings);
+semantic colours are Crimson, Marigold, Topaz and Sapphire;
+new terminal mapping;
+diff colours added.
 
 - **Hex** works almost everywhere (VS Code, terminals, design tools).
-- **RGB** is written in the modern CSS form, `rgb(R G B)`; the three numbers also work in tools that ask for 0 to 255 values.
-- **OKLCH** is lightness in percent, chroma and hue in degrees, rounded, for CSS `oklch()`. Rounding means converting back can be one step off in a channel; treat hex as the source of truth.
+- **RGB** is written in the modern CSS form, `rgb(R G B)`;
+  the three numbers also work in tools that ask for 0 to 255 values.
+- **OKLCH** is lightness in percent,
+  chroma and hue in degrees, rounded, for CSS `oklch()`.
+  Rounding means converting back can be one step off in a channel;
+  treat hex as the source of truth.
 
 The same values, machine-readable, are in `pitaya-smoothie-tokens.json`.
 
@@ -61,7 +73,10 @@ The same values, machine-readable, are in `pitaya-smoothie-tokens.json`.
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 7%; changed text has no extra tint, only a 65% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only).
+Line tint 7%;
+changed text has no extra tint, only a 65% border.
+VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
@@ -158,7 +173,10 @@ Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 7%; chang
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 7%; changed text has no extra tint, only a 65% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only).
+Line tint 7%;
+changed text has no extra tint, only a 65% border.
+VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
@@ -257,7 +275,9 @@ Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 7%; chang
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). No fills; changed text has a 65% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only).
+No fills; changed text has a 65% border.
+VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|
@@ -354,7 +374,9 @@ Added Topaz, removed Crimson, edited Marigold (gutter only). No fills; changed t
 
 ### Diff
 
-Added Topaz, removed Crimson, edited Marigold (gutter only). Line tint 8%, changed text 10% with a 60% border. VS Code values (hex with alpha):
+Added Topaz, removed Crimson, edited Marigold (gutter only).
+Line tint 8%, changed text 10% with a 60% border.
+VS Code values (hex with alpha):
 
 | Key | Value |
 |---|---|

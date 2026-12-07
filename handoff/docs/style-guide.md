@@ -1,15 +1,33 @@
 # Pitaya Smoothie style guide
 
-> **Status: draft, v0.7 (3 December 2026).** Scaffolded on 30 November 2026 from the decisions so far. Sections marked **TODO** or **Pending** depend on open decisions in `colour-system-decisions.md`. The structure follows the [Catppuccin style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md).
+> **Status: draft, v0.7 (3 December 2026).**
+> Scaffolded on 30 November 2026 from the decisions so far.
+> Sections marked **TODO** or **Pending** depend on open decisions in `colour-system-decisions.md`.
+> The structure follows the [Catppuccin style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md).
 
-This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port (an editor theme, a terminal theme or any other app). Exact values for every variant are in [`COLOURS.md`](../COLOURS.md) (hex, RGB and OKLCH) and [`pitaya-smoothie-tokens.json`](../pitaya-smoothie-tokens.json). This guide says which colour goes where.
+This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port
+(an editor theme, a terminal theme or any other app).
+Exact values for every variant are in [`COLOURS.md`](../COLOURS.md) (hex,
+RGB and OKLCH) and [`pitaya-smoothie-tokens.json`](../pitaya-smoothie-tokens.json).
+This guide says which colour goes where.
 
 ## Principles
 
-- **Synthwave, not shouty.** The palette comes from Ultraviolet and the neon of Outrun, but every accent sits in a narrow band of perceptual lightness (OKLCH), so no colour jumps out of the page.
-- **Accessible by default.** Text, including syntax colours, comments and line numbers, must reach at least 4.5:1 against the background it sits on. Non-text elements (borders, icons, indicators) must reach at least 3:1. In High Contrast, syntax and UI text reach at least 7:1.
-- **Meaning has its own hues.** Error, warning, success and info use colours that no syntax role uses, so a problem never looks like code.
-- **Legibility wins.** If following this guide makes something hard to read in a specific app, change it and note why.
+- **Synthwave, not shouty.**
+  The palette comes from Ultraviolet and the neon of Outrun,
+  but every accent sits in a narrow band of perceptual lightness (OKLCH),
+  so no colour jumps out of the page.
+- **Accessible by default.**
+  Text, including syntax colours, comments and line numbers,
+  must reach at least 4.5:1 against the background it sits on.
+  Non-text elements (borders, icons, indicators) must reach at least 3:1.
+  In High Contrast, syntax and UI text reach at least 7:1.
+- **Meaning has its own hues.**
+  Error, warning, success and info use colours that no syntax role uses,
+  so a problem never looks like code.
+- **Legibility wins.**
+  If following this guide makes something hard to read in a specific app,
+  change it and note why.
 
 ## Variants
 
@@ -20,15 +38,21 @@ This guide explains how to apply the Pitaya Smoothie palette consistently when y
 | High Contrast | Dark (VS Code `hc-black`) | `#050214` | Everything at 7:1 or more, with borders around every region |
 | Light | Light | `#F0EFFC` | Deep inks on a pale lilac page |
 
-Blend replaced the earlier Pastel variant on 3 December 2026. Published names: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark), Pitaya milkshake (Light), Pitaya neon (High contrast).
+Blend replaced the earlier Pastel variant on 3 December 2026.
+Published names: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
+Pitaya milkshake (Light), Pitaya neon (High contrast).
 
 ## Palette
 
 Every variant has the same named colours.
 
-- **Accents (8):** Medium Purple, Periwinkle, Spring, Yellow, Hot Pink, Lilac Lavender, Salmon, Orchid.
-- **Semantic (4):** Crimson (error), Marigold (warning), Topaz (success), Sapphire (info).
-- **Neutrals (12):** Text, Subtext 1, Subtext 0, Overlay 2, Overlay 1, Overlay 0, Surface 2, Surface 1, Surface 0, Base, Mantle, Crust. All neutrals use the Midnight hue (288°).
+- **Accents (8):** Medium Purple, Periwinkle, Spring,
+  Yellow, Hot Pink, Lilac Lavender, Salmon, Orchid.
+- **Semantic (4):** Crimson (error),
+  Marigold (warning), Topaz (success), Sapphire (info).
+- **Neutrals (12):** Text, Subtext 1, Subtext 0, Overlay 2, Overlay 1,
+  Overlay 0, Surface 2, Surface 1, Surface 0, Base, Mantle, Crust.
+  All neutrals use the Midnight hue (288°).
 
 ## General usage
 
@@ -105,19 +129,32 @@ Every variant has the same named colours.
 
 ### ANSI colour generation
 
-- Normal colours keep the published theme's Outrun look: red is Crimson (error), green Spring, yellow Marigold (warning), blue Periwinkle, magenta Medium Purple and cyan Topaz (success). Blue and magenta are hard to tell apart with deuteranopia; accepted.
-- Bright colours keep the same hue and chroma and raise OKLCH lightness by 0.07. In Light they are 0.06 darker, so they keep their contrast on the pale background.
-- Black is Surface 1; it is for backgrounds and inverse text, not for reading on Base.
-- Bright black is the comment colour (Light: Overlay 2), so dim text such as shell suggestions stays readable.
-- White is Subtext 1 and bright white is Text. In Light, white and bright white are dark (Subtext 1 and Subtext 0), as is usual for light terminal themes.
+- Normal colours keep the published theme's Outrun look:
+  red is Crimson (error), green Spring, yellow Marigold (warning),
+  blue Periwinkle, magenta Medium Purple and cyan Topaz (success).
+  Blue and magenta are hard to tell apart with deuteranopia;
+  accepted.
+- Bright colours keep the same hue and chroma and raise OKLCH lightness by 0.07.
+  In Light they are 0.06 darker,
+  so they keep their contrast on the pale background.
+- Black is Surface 1;
+  it is for backgrounds and inverse text, not for reading on Base.
+- Bright black is the comment colour (Light: Overlay 2),
+  so dim text such as shell suggestions stays readable.
+- White is Subtext 1 and bright white is Text.
+  In Light, white and bright white are dark (Subtext 1 and Subtext 0),
+  as is usual for light terminal themes.
 
-Ready-made themes for iTerm2, Windows Terminal, Ghostty and Alacritty are generated from the tokens JSON with `build_terminal_themes.py` and live in the `trallard/pitaya-smoothie-iterm` repository.
+Ready-made themes for iTerm2, Windows Terminal,
+Ghostty and Alacritty are generated from the tokens JSON with `build_terminal_themes.py`
+and live in the `trallard/pitaya-smoothie-iterm` repository.
 
 ## Code editors
 
 ### Language defaults
 
-Agreed in v0.7; constants confirmed 7 December 2026. The Pitaya Syntax Mapping page shows it in eight languages.
+Agreed in v0.7; constants confirmed 7 December 2026.
+The Pitaya Syntax Mapping page shows it in eight languages.
 
 | Role | Examples | Colour | Style |
 |---|---|---|---|
@@ -171,11 +208,14 @@ Comment colour by variant:
 | Hints | Subtext 0 (suggested) |
 | Links | Medium Purple |
 
-**TODO:** search matches, word highlights, indent guides, rulers, minimap and scrollbar.
+**TODO:** search matches, word highlights,
+indent guides, rulers, minimap and scrollbar.
 
 ### Rainbow brackets
 
-**TODO:** proposed order Medium Purple, Periwinkle, Spring, Yellow, Salmon, Orchid. Avoid the semantic colours so brackets never look like diagnostics.
+**TODO:** proposed order Medium Purple,
+Periwinkle, Spring, Yellow, Salmon, Orchid.
+Avoid the semantic colours so brackets never look like diagnostics.
 
 ### Diff and merge
 
@@ -188,20 +228,32 @@ Comment colour by variant:
 | Gutter bars | 65% alpha for added, 60% for removed and edited |
 | Diff headers and file paths | Periwinkle (suggested) |
 
-Tints are chosen so every syntax colour and comments reach their contrast target on changed text; the exact VS Code values are in the tokens JSON under each variant's `diff.vscode` key.
+Tints are chosen so every syntax colour and comments reach their contrast target on changed text;
+the exact VS Code values are in the tokens JSON under each variant's `diff.vscode` key.
 
 ### Debugging
 
-**TODO:** breakpoint icon (suggested Crimson), breakpoint line tint, and the highlight for the line being executed (suggested Marigold tint).
+**TODO:** breakpoint icon (suggested Crimson), breakpoint line tint,
+and the highlight for the line being executed (suggested Marigold tint).
 
 ## Variant notes
 
-- **High Contrast:** separate regions with borders, not fills. Borders use `#887CD4` (`contrastBorder`); the active tab, focus and selection use Hot Pink (`contrastActiveBorder`). Orchid and Crimson are lightened so they reach 7.5:1.
-- **Light:** comments use Subtext 0 and line numbers Overlay 2. Yellow is a dark olive and Marigold an ochre brown here; they are far enough apart (ΔE 0.065). Changed text in diffs keeps a tint here, unlike the dark variants.
-- **Blend:** neutrals sit between Vibrant and the old Pastel, with a little more chroma than Vibrant. Its accents and semantic colours are halfway between the two.
+- **High Contrast:** separate regions with borders, not fills.
+  Borders use `#887CD4` (`contrastBorder`);
+  the active tab, focus and selection use Hot Pink (`contrastActiveBorder`).
+  Orchid and Crimson are lightened so they reach 7.5:1.
+- **Light:** comments use Subtext 0 and line numbers Overlay 2.
+  Yellow is a dark olive and Marigold an ochre brown here;
+  they are far enough apart (ΔE 0.065).
+  Changed text in diffs keeps a tint here, unlike the dark variants.
+- **Blend:** neutrals sit between Vibrant and the old Pastel,
+  with a little more chroma than Vibrant.
+  Its accents and semantic colours are halfway between the two.
 
 ## Open decisions
 
-See `colour-system-decisions.md` for the full list. The ones that change this guide:
+See `colour-system-decisions.md` for the full list.
+The ones that change this guide:
 
-1. Periwinkle and Sapphire are the one close pair left (ΔE about 0.04 in every variant).
+1. Periwinkle and Sapphire are the one close pair left
+   (ΔE about 0.04 in every variant).
