@@ -208,6 +208,12 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
 - **Rest of the interface (7 Dec):** search, word highlights, guides, scrollbar,
   rainbow brackets, debugging and terminal borders defined in the style guide.
   Headings keep one colour at every level.
+- **Syntax scopes (7 Dec):** general rules first, then a short list of language exceptions.
+  Punctuation Subtext 1, `self` and `this` as parameters, user-defined constants Text,
+  CSS selectors Yellow and pseudo-classes Orchid, config keys Lilac Lavender.
+  Semantic highlighting stays off until the themes are built.
+- **One palette (7 Dec):** `src/palette.json` is the only place colours are written.
+  `build.mjs` generates the themes from it and from the mapping in `src/theme.mjs`.
 
 No design decisions are open.
 

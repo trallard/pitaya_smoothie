@@ -177,6 +177,16 @@ The Pitaya Syntax Mapping page shows it in eight languages.
 | Comments | `# …`, `// …` | Comment colour | Italic |
 | Escape sequences | `\n`, `\t` | Salmon | |
 | Invalid code | | Crimson | |
+| Punctuation | `( ) { } , ;` | Subtext 1 | |
+| `self` and `this` | `self`, `this`, `super` | Same as parameters | Italic |
+| Variables and user-defined constants | `const user` | Text | |
+| CSS class and ID selectors | `.theme`, `#app` | Yellow | |
+| CSS pseudo-classes | `:hover` | Orchid | |
+| Keys in JSON, YAML and INI | `"name":` | Lilac Lavender | |
+
+Map general scopes first (`string`, `keyword`, `entity.name.type`).
+Add a language-specific scope only when a grammar does not fit the general rule.
+Semantic highlighting is off for now.
 
 Comment colour by variant:
 
