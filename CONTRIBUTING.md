@@ -118,6 +118,10 @@ you're ready to make a change to the project repository! :tada::smiley:
    If you feel tempted to branch out then please *literally* branch out:
    create [separate branches][link_branches] for different updates to make the next step much more manageable!
 
+   If you change a colour, edit the files in `src/` and run `node build.mjs`.
+   The files in `themes/` are generated, so changes made there are lost.
+   Then [retake the screenshots](./scripts/screenshots/README.md).
+
 4. Submit a [pull request][link_pullrequest].
    The maintainer will review your changes,
    have a bit of discussion and hopefully merge them in!
