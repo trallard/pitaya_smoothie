@@ -466,6 +466,5 @@ Tania to decide the order:
 - JupyterLab theme (`trallard/jupyterlab-pitaya-smoothie`,
   also in `Quansight-Labs/jupyterlab-accessible-themes`).
 - Pygments style (`trallard/pitaya_smoothie_pygments`).
-- `pitaya_milkshake.tmTheme` in this repository was an experiment and is being retired:
-  delete it, do not update it.
+- `pitaya_milkshake.tmTheme` was an experiment and has been deleted.
   Its name now belongs to the Light variant.
