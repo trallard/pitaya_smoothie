@@ -8,6 +8,27 @@
 
 All notable changes to the "pitaya-smoothie" extension will be documented in this file.
 
+## Release 3.0.0
+
+![NEW](https://img.shields.io/badge/-NEW-gray.svg?colorB=12CBC4)
+
+- 🍧 Three new themes, each one comes in _italics_ and `no_italics` variants:
+  - **Pitaya sorbet** (Soft dark): a lighter background and softer colours
+  - **Pitaya milkshake** (Light)
+  - **Pitaya neon** (High contrast)
+- 📝 A [colour reference](./docs/COLOURS.md) and a [style guide](./docs/style-guide.md), for making your own port
+- 💻 A [new website](https://trallard.github.io/pitaya_smoothie/) with previews of every theme
+
+![CHANGED](https://img.shields.io/badge/-CHANGED-gray.svg?colorB=7A76C2)
+
+- 🎨 **Pitaya smoothie has new colours.**
+  It keeps its background and its name, so you do not need to change your settings.
+  The new palette is smaller and more balanced, so no colour stands out more than the rest,
+  and each colour means the same thing in every language.
+- ♿️ Code and comments have a contrast of at least 4.5:1 in every theme, and 7:1 in Pitaya neon.
+  The only exception is comments inside selected text.
+- ♿️ Added and removed lines in diffs have lighter backgrounds, so the code on them is easier to read.
+
 ## Release 2.0.2
 
 ![FIX](https://img.shields.io/badge/-FIX-gray.svg?colorB=FC427B)
