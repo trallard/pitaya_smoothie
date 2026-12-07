@@ -80,7 +80,8 @@ const PAGE = {
   sun1: "hotPink", sun2: "salmon", sun3: "yellow",
 };
 
-// The short names used by the editor mock-ups
+// The short names used by the editor mock-ups.
+// Two are historical: "op" is the string colour and "st" the operator colour.
 const MOCKUP = {
   kw: "mediumPurple", fn: "periwinkle", op: "success", st: "mediumPurple", ty: "yellow",
   pa: "hotPink", at: "lilacLavender", nu: "salmon", de: "orchid", err: "error", warn: "warning",
