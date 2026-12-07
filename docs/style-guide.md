@@ -1,6 +1,5 @@
 # Pitaya Smoothie style guide
 
-> **v0.7**, last updated 7 December 2026.
 > The structure follows the [Catppuccin style guide](https://github.com/catppuccin/catppuccin/blob/main/docs/style-guide.md).
 
 This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port
@@ -21,20 +20,21 @@ This guide says which colour goes where.
   Non-text elements (borders, icons, indicators) must reach at least 3:1.
   In High Contrast, syntax and UI text reach at least 7:1.
 - **Meaning has its own hues.**
-  Error, warning, success and info use colours that no syntax role uses,
+  Error, warning and info use colours that no valid code uses,
   so a problem never looks like code.
+  Success is the exception: it shares Topaz with strings.
 - **Legibility wins.**
   If following this guide makes something hard to read in a specific app,
   change it and note why.
 
 ## Variants
 
-| Variant | Type | Base | Character |
-|---|---|---|---|
-| Blend | Dark | `#201744` | Softer neon, halfway to pastel, on a slightly lighter ultraviolet |
-| Vibrant | Dark | `#181036` | The original theme: neon on deep ultraviolet |
-| High Contrast | Dark (VS Code `hc-black`) | `#050214` | Everything at 7:1 or more, with borders around every region |
-| Light | Light | `#F0EFFC` | Deep inks on a pale lilac page |
+| Variant | Type | Character |
+|---|---|---|
+| Blend | Dark | Softer neon, halfway to pastel, on a slightly lighter ultraviolet |
+| Vibrant | Dark | The original theme: neon on deep ultraviolet |
+| High Contrast | Dark (VS Code `hc-black`) | Everything at 7:1 or more, with borders around every region |
+| Light | Light | Deep inks on a pale lilac page |
 
 Published names: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
 Pitaya milkshake (Light), Pitaya neon (High contrast).
@@ -105,48 +105,27 @@ Every syntax colour still reaches 4.5:1.
 | Inactive border | Surface 1 (High Contrast: `contrastBorder`) |
 | Bell border | Marigold |
 
-### Regular colours
+### ANSI colours
 
-| Index | Name | Blend | Vibrant | High Contrast | Light |
-|---|---|---|---|---|---|
-| color0 | black | `#423183` | `#392B70` | `#2A1F5C` | `#BEB9F0` |
-| color1 | red | `#FA798E` | `#FD617F` | `#FE6D86` | `#B51346` |
-| color2 | green | `#80E190` | `#60DC7A` | `#60DC7A` | `#016325` |
-| color3 | yellow | `#FAA64E` | `#FB9607` | `#FB9607` | `#854D01` |
-| color4 | blue | `#94AFF8` | `#83A3FE` | `#83A3FE` | `#41569D` |
-| color5 | magenta | `#BD96FD` | `#B585FE` | `#B585FE` | `#6A3AA7` |
-| color6 | cyan | `#5EC9CB` | `#21C4C7` | `#21C4C7` | `#006364` |
-| color7 | white | `#CAC6F6` | `#CFCCF6` | `#E9E8FB` | `#352769` |
+| Name | Regular | Bright |
+|---|---|---|
+| black | Surface 1 | Comment colour (Light: Overlay 2) |
+| red | Crimson | Lighter Crimson |
+| green | Spring | Lighter Spring |
+| yellow | Marigold | Lighter Marigold |
+| blue | Periwinkle | Lighter Periwinkle |
+| magenta | Medium Purple | Lighter Medium Purple |
+| cyan | Topaz | Lighter Topaz |
+| white | Subtext 1 | Text (Light: Subtext 0) |
 
-### Bright colours
+The exact values for each variant are in [`COLOURS.md`](./COLOURS.md), under "Terminal (ANSI)".
 
-| Index | Name | Blend | Vibrant | High Contrast | Light |
-|---|---|---|---|---|---|
-| color8 | brightBlack | `#8C8BB7` | `#8786AC` | `#9594BA` | `#6E5EBD` |
-| color9 | brightRed | `#FF9EAB` | `#FE8E9D` | `#FE98A5` | `#9B0239` |
-| color10 | brightGreen | `#97F8A6` | `#79F490` | `#79F490` | `#02501D` |
-| color11 | brightYellow | `#FFC58E` | `#FEB772` | `#FEB772` | `#6E3F02` |
-| color12 | brightBlue | `#B1C7FE` | `#A2BCFE` | `#A2BCFE` | `#32458A` |
-| color13 | brightMagenta | `#CFB4FF` | `#C6A5FF` | `#C6A5FF` | `#592794` |
-| color14 | brightCyan | `#76E0E2` | `#47DBDE` | `#47DBDE` | `#015152` |
-| color15 | brightWhite | `#EBEBF3` | `#F6F6FD` | `#FFFFFF` | `#4D3C90` |
-
-### ANSI colour generation
-
-- Normal colours keep the published theme's Outrun look:
-  red is Crimson (error), green Spring, yellow Marigold (warning),
-  blue Periwinkle, magenta Medium Purple and cyan Topaz (success).
-  Blue and magenta are hard to tell apart with deuteranopia;
-  accepted.
-- Bright colours keep the same hue and chroma and raise OKLCH lightness by 0.07.
-  In Light they are 0.06 darker,
+- The lighter colours keep the same hue and chroma and raise OKLCH lightness by 0.07.
+  In Light they are 0.06 darker instead,
   so they keep their contrast on the pale background.
-- Black is Surface 1;
-  it is for backgrounds and inverse text, not for reading on Base.
-- Bright black is the comment colour (Light: Overlay 2),
-  so dim text such as shell suggestions stays readable.
-- White is Subtext 1 and bright white is Text.
-  In Light, white and bright white are dark (Subtext 1 and Subtext 0),
+- Black is for backgrounds and inverse text, not for reading on Base.
+- Bright black is readable, for dim text such as shell suggestions.
+- In Light, white and bright white are dark,
   as is usual for light terminal themes.
 
 Ready-made themes for iTerm2, Windows Terminal,
@@ -156,9 +135,6 @@ and live in the `trallard/pitaya-smoothie-iterm` repository.
 ## Code editors
 
 ### Language defaults
-
-Agreed in v0.7; constants confirmed and strings changed to Topaz 7 December 2026.
-The Pitaya Syntax Mapping page shows it in eight languages.
 
 | Role | Examples | Colour | Style |
 |---|---|---|---|
@@ -172,7 +148,7 @@ The Pitaya Syntax Mapping page shows it in eight languages.
 | Numbers | `0.7`, `3` | Salmon | |
 | Constants | `None`, `True`, `nil`, `null` | Salmon | |
 | Attributes and properties | `fruit.sweetness`, `self.base`, CSS properties | Lilac Lavender | |
-| Parameters | `fruit`, `ice`, `path` | A lighter Periwinkle (Vibrant `#ACC3FF`) | Italic |
+| Parameters | `fruit`, `ice`, `path` | A lighter Periwinkle | Italic |
 | Decorators and Rust attributes | `@dataclass`, `#[derive]` | Orchid | |
 | Comments | `# …`, `// …` | Comment colour | Italic |
 | Escape sequences | `\n`, `\t` | Salmon | |
@@ -188,11 +164,7 @@ Map general scopes first (`string`, `keyword`, `entity.name.type`).
 Add a language-specific scope only when a grammar does not fit the general rule.
 Semantic highlighting is off for now.
 
-Comment colour by variant:
-
-| | Blend | Vibrant | High Contrast | Light |
-|---|---|---|---|---|
-| Comments | `#8C8BB7` | `#8786AC` | `#9594BA` | `#4D3C90` |
+The comment and parameter colours are in [`COLOURS.md`](./COLOURS.md), under "Editor".
 
 ### Markup and Markdown
 
@@ -265,7 +237,7 @@ High Contrast has no tints here: the gutter arrow marks the line.
 ## Variant notes
 
 - **High Contrast:** separate regions with borders, not fills.
-  Borders use `#887CD4` (`contrastBorder`);
+  Borders use Overlay 0 (`contrastBorder`);
   the active tab and focus use Hot Pink (`contrastActiveBorder`).
   Selected text is Text on Surface 2 (8.9:1), as VS Code cannot outline a selection.
   Orchid and Crimson are lightened so they reach 7.5:1.
@@ -282,4 +254,4 @@ High Contrast has no tints here: the gutter arrow marks the line.
 - Periwinkle (functions) and Sapphire (info) are close in every variant (ΔE about 0.04).
   Info always comes with an icon or a squiggle, so colour is never the only signal.
 - Terminal blue and magenta are hard to tell apart with deuteranopia.
-- Yellow leans mustard in Vibrant (`#DEC448`), to stay in the balanced lightness band.
+- Yellow leans mustard in Vibrant, to stay in the balanced lightness band.
