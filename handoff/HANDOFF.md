@@ -4,8 +4,9 @@ For Claude Code, working in `trallard/pitaya_smoothie`.
 Version 0.7, 3 December 2026 (first agreed 28 November 2026).
 Files in this folder:
 
-- `pitaya-smoothie-tokens.json`:
-  every colour, machine-readable, including terminal and diff colours.
+- `src/palette.json` in the root of the repository: the source of truth for every colour.
+  `node build.mjs` generates the themes from it,
+  and `palette.json` (the same colours as plain hex values) for other ports.
 - `COLOURS.md`: every colour in hex, RGB and OKLCH.
 - `colour-system-decisions.md`: decisions log and remaining work.
 - `docs/style-guide.md`: style guide (which colour goes where).
@@ -13,7 +14,7 @@ Files in this folder:
 - Terminal themes are not in this repository:
   they live in `trallard/pitaya-smoothie-iterm`
   (iTerm2, Windows Terminal, Ghostty and Alacritty, one per variant,
-  plus `build_terminal_themes.py` to rebuild them from this folder's tokens JSON).
+  plus `build_terminal_themes.py` to rebuild them from `palette.json`).
 - `snapshots/`: frozen copy of v0.7, for reference only.
   v0.6 is on the `trallard/theme-overhaul-stash` branch.
 
@@ -114,7 +115,7 @@ line tints exist only for added and removed lines.
   65% (`A6`) for added, 60% (`98`) for removed and edited.
 
 The values below are ready to paste;
-they are also in the tokens JSON under each variant's `diff.vscode` key.
+the theme files are generated with them.
 
 | Key | Blend | Vibrant | Light | High Contrast |
 |---|---|---|---|---|
@@ -345,7 +346,7 @@ In VS Code these go in `terminal.ansiBlack` … `terminal.ansiBrightWhite`,
 `terminal.foreground`,
 `terminal.background`, `terminalCursor.foreground`,
 `terminalCursor.background` and `terminal.selectionBackground`.
-The same values are in the tokens JSON under each variant's `ansi` key.
+The same values are in `palette.json` under each variant's `ansi` key.
 
 Ready-made themes are in the `trallard/pitaya-smoothie-iterm` repository:
 
@@ -358,7 +359,7 @@ Ready-made themes are in the `trallard/pitaya-smoothie-iterm` repository:
 
 Rebuild them after any colour change,
 from the `pitaya-smoothie-iterm` repository:
-`python build_terminal_themes.py ../pitaya_smoothie/handoff/pitaya-smoothie-tokens.json .`
+`python build_terminal_themes.py ../pitaya_smoothie/palette.json .`
 
 ## Migration hints for the current theme
 
@@ -443,7 +444,7 @@ Tania chose the new design over updating the old one.
   - Space Mono: code in the mock-ups, hex values and figures (`--mono`).
     Space Mono is the monospace that Space Grotesk was derived from;
     there is no separate "Space Grotesk Mono".
-- The four editor mock-ups and palettes use the exact values in the tokens JSON (v0.7).
+- The four editor mock-ups and palettes use the exact values in `palette.json`.
   If any colour changes, update the CSS custom properties in the `.v-blend`,
   `.v-vibrant`, `.v-light` and `.v-high-contrast` rules.
   In those rules `--op` is the string colour (Topaz) and `--st` the operator colour (Medium Purple);

@@ -6,7 +6,7 @@
 This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port
 (an editor theme, a terminal theme or any other app).
 Exact values for every variant are in [`COLOURS.md`](../COLOURS.md) (hex,
-RGB and OKLCH) and [`pitaya-smoothie-tokens.json`](../pitaya-smoothie-tokens.json).
+RGB and OKLCH) and [`palette.json`](../../palette.json).
 This guide says which colour goes where.
 
 ## Principles
@@ -150,7 +150,7 @@ Every syntax colour still reaches 4.5:1.
   as is usual for light terminal themes.
 
 Ready-made themes for iTerm2, Windows Terminal,
-Ghostty and Alacritty are generated from the tokens JSON with `build_terminal_themes.py`
+Ghostty and Alacritty are generated from `palette.json` with `build_terminal_themes.py`
 and live in the `trallard/pitaya-smoothie-iterm` repository.
 
 ## Code editors
@@ -250,7 +250,7 @@ Avoid the semantic colours so brackets never look like diagnostics.
 | Diff headers and file paths | Periwinkle |
 
 Tints are chosen so every syntax colour and comments reach their contrast target on changed text;
-the exact VS Code values are in the tokens JSON under each variant's `diff.vscode` key.
+the exact values are in the theme files, under the `diffEditor.*` keys.
 
 ### Debugging
 
