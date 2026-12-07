@@ -1,18 +1,9 @@
-.vscode/**
-.vscode-test/**
-.gitignore
-vsc-extension-quickstart.md
-handoff/**
-docs/**
-src/**
-scripts/**
-build.mjs
-palette.generated.json
-.github/**
-.pytest_cache/**
-demo-scripts/**
-index.html
-MANIFEST.in
-# The README loads its images from GitHub; only the icon has to ship
-images/**
+# Leave everything out of the extension, except the files listed here.
+# The README loads its images from GitHub, so only the icon has to ship.
+**
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
+!themes/*.json
 !images/logos/logo_full.png
