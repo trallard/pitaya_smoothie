@@ -10,7 +10,7 @@
 - [Share your thoughts, bugs, requests and the such](#share-your-thoughts-bugs-requests-and-the-such)
   - [Issue labels](#issue-labels)
 - [Make a change](#make-a-change)
-- [Thank you!](#thank-you)
+- [Thank you!](#thank-you-pray)
 
 Welcome to this project and thanks for thinking about contributing to it 🙏🏼.
 
@@ -19,7 +19,7 @@ To get started, you will need a [GitHub account](https://github.com/) and sign-i
 You'll use [Markdown](https://daringfireball.net/projects/markdown) to chat in issues and pull requests on GitHub.
 You can think of Markdown as a few little symbols around your text that will allow GitHub to render the text with formatting.
 For example, you could write words as bold (**bold**),
-or in italics (*italics*), or as a link ([link](https://https://youtu.be/dQw4w9WgXcQ)) to another webpage.
+or in italics (*italics*), or as a link ([link](https://youtu.be/dQw4w9WgXcQ)) to another webpage.
 
 GitHub has a helpful page on [getting started with writing and formatting Markdown on GitHub](https://help.github.com/articles/getting-started-with-writing-and-formatting-on-github)
 
@@ -140,7 +140,7 @@ you could consider submitting your very first pull request to fix them.
 [link_pushpullblog]: https://www.igvita.com/2011/12/19/dont-push-your-pull-requests/
 [link_fork]: https://help.github.com/articles/fork-a-repo/
 [link_branches]: https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/
-[link_pullrequest]: https://help.github.com/articles/proposing-changes-to-a-project-with-pull-requests/
+[link_pullrequest]: https://docs.github.com/en/pull-requests/how-tos/create-pull-requests
 [labels]: https://github.com/trallard/pitaya_smoothie/labels
 [repository]: https://github.com/trallard/pitaya_smoothie
 [issues]: https://github.com/trallard/pitaya_smoothie/issues
