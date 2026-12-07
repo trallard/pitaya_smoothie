@@ -303,6 +303,58 @@ export const ui = {
   "terminal.tab.activeBorder": "success",
 };
 
+// Where a variant differs from "ui" above
+const all = (value, keys) => Object.fromEntries(keys.map((key) => [key, value]));
+
+export const exceptions = {
+  light: {
+    "widget.shadow": "surface2 50%",
+    "scrollbar.shadow": "surface2 50%",
+    "editor.selectionBackground": "surface0 85%",
+    "editor.inactiveSelectionBackground": "surface0 60%",
+    "diffEditor.insertedLineBackground": "success 8%",
+    "diffEditor.removedLineBackground": "error 8%",
+    "diffEditor.insertedTextBackground": "success 7%",
+    "diffEditor.removedTextBackground": "error 7%",
+    "diffEditor.insertedTextBorder": "success 70%",
+    "diffEditor.removedTextBorder": "error 70%",
+    "gitDecoration.ignoredResourceForeground": "subtext0",
+  },
+
+  // High contrast separates regions with borders, not fills.
+  hc: {
+    contrastBorder: "contrastBorder",
+    contrastActiveBorder: "contrastActiveBorder",
+    ...all("contrastBorder", [
+      "checkbox.border", "debugToolBar.border", "dropdown.border", "editorGroup.border",
+      "editorHoverWidget.border", "editorSuggestWidget.border", "editorWidget.border",
+      "input.border", "merge.border", "notificationCenter.border", "notifications.border",
+      "notificationToast.border", "panel.border", "settings.checkboxBorder",
+      "settings.dropdownBorder", "settings.numberInputBorder", "settings.textInputBorder",
+      "sideBarSectionHeader.border", "statusBar.border", "tab.border",
+    ]),
+    ...all("hotPink", [
+      "activityBar.activeBorder", "inputOption.activeBorder", "notebook.focusedCellBorder",
+      "notebook.selectedCellBorder", "panelTitle.activeBorder", "tab.activeBorderTop",
+      "terminal.tab.activeBorder",
+    ]),
+    ...all(NONE, [
+      "diffEditor.insertedLineBackground", "diffEditor.removedLineBackground",
+      "editor.findMatchBackground", "editor.findMatchHighlightBackground",
+      "editor.findRangeHighlightBackground", "editor.focusedStackFrameHighlightBackground",
+      "editor.foldBackground", "editor.hoverHighlightBackground", "editor.lineHighlightBackground",
+      "editor.rangeHighlightBackground", "editor.snippetFinalTabstopHighlightBackground",
+      "editor.snippetTabstopHighlightBackground", "editor.stackFrameHighlightBackground",
+      "list.hoverBackground", "merge.commonContentBackground", "merge.currentContentBackground",
+      "merge.incomingContentBackground", "notebook.cellHoverBackground",
+    ]),
+    "editor.lineHighlightBorder": "surface2",
+    "editor.selectionBackground": "surface2",
+    "editor.selectionForeground": "text",
+    "editor.inactiveSelectionBackground": "surface1",
+  },
+};
+
 // Syntax: general rules first. Later rules win when two are equally specific.
 // [name, colour, font style, scopes]
 export const syntax = [
@@ -437,7 +489,7 @@ export const readable = [
   ["titleBar.inactiveForeground", "titleBar.inactiveBackground"],
 ];
 
-// Selection is left out on purpose: selected comments are an accepted exception.
+// Backgrounds behind code. Layers are listed from top to bottom.
 export const codeBackgrounds = [
   "editor.background",
   "editor.lineHighlightBackground",
@@ -447,6 +499,8 @@ export const codeBackgrounds = [
   "editor.focusedStackFrameHighlightBackground",
   "diffEditor.insertedLineBackground",
   "diffEditor.removedLineBackground",
+  ["diffEditor.insertedTextBackground", "diffEditor.insertedLineBackground"],
+  ["diffEditor.removedTextBackground", "diffEditor.removedLineBackground"],
 ];
 
 // Borders that carry meaning and must reach 3:1 against the editor.

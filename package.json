@@ -46,6 +46,36 @@
                 "label": "Pitaya smoothie (No italics)",
                 "uiTheme": "vs-dark",
                 "path": "./themes/Pitaya-smoothie-color-theme-noitalic.json"
+            },
+            {
+                "label": "Pitaya sorbet (Soft dark)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Pitaya-sorbet-color-theme.json"
+            },
+            {
+                "label": "Pitaya sorbet (Soft dark, no italics)",
+                "uiTheme": "vs-dark",
+                "path": "./themes/Pitaya-sorbet-color-theme-noitalic.json"
+            },
+            {
+                "label": "Pitaya milkshake (Light)",
+                "uiTheme": "vs",
+                "path": "./themes/Pitaya-milkshake-color-theme.json"
+            },
+            {
+                "label": "Pitaya milkshake (Light, no italics)",
+                "uiTheme": "vs",
+                "path": "./themes/Pitaya-milkshake-color-theme-noitalic.json"
+            },
+            {
+                "label": "Pitaya neon (High contrast)",
+                "uiTheme": "hc-black",
+                "path": "./themes/Pitaya-neon-color-theme.json"
+            },
+            {
+                "label": "Pitaya neon (High contrast, no italics)",
+                "uiTheme": "hc-black",
+                "path": "./themes/Pitaya-neon-color-theme-noitalic.json"
             }
         ]
     }

@@ -288,6 +288,7 @@
 		"terminal.background": "#181036",
 		"terminal.foreground": "#F6F6FD",
 		"terminal.selectionBackground": "#392B70",
+		"terminal.selectionForeground": "#F6F6FD",
 		"terminalCursor.foreground": "#F770BB",
 		"terminalCursor.background": "#181036"
 	},
