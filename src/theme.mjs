@@ -314,7 +314,8 @@ export const syntax = [
     "punctuation", "meta.brace", "meta.delimiter", "keyword.accessor", "keyword.operator.accessor",
   ]],
   ["Comments", "comments", "italic", ["comment", "punctuation.definition.comment"]],
-  ["Strings", "spring", "", ["string", "punctuation.definition.string"]],
+  // Topaz, in the same teal family as the published theme's strings
+  ["Strings", "success", "", ["string", "punctuation.definition.string"]],
   ["Numbers, constants and escapes", "salmon", "", [
     "constant", "support.constant", "keyword.other.unit", "variable.other.enummember",
   ]],
@@ -385,7 +386,7 @@ export const syntax = [
   ]],
   ["Rust calls", "periwinkle", "", ["meta.function.call.rust entity.name.function"]],
   ["Rust attributes", "orchid", "", ["meta.attribute.rust"]],
-  ["Python string prefixes", "spring", "", ["storage.type.string.python"]],
+  ["Python string prefixes", "success", "", ["storage.type.string.python"]],
   ["Brackets in Julia and F#", "subtext1", "", ["meta.bracket.julia", "keyword.symbol.fsharp"]],
   ["F# modules", "yellow", "", ["entity.name.section.fsharp"]],
   ["Python attributes", "lilacLavender", "", ["meta.attribute.python"]],

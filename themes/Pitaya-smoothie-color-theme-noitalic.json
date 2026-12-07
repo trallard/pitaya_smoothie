@@ -339,7 +339,7 @@
 				"punctuation.definition.string"
 			],
 			"settings": {
-				"foreground": "#60DC7A",
+				"foreground": "#21C4C7",
 				"fontStyle": ""
 			}
 		},
@@ -672,7 +672,7 @@
 				"storage.type.string.python"
 			],
 			"settings": {
-				"foreground": "#60DC7A",
+				"foreground": "#21C4C7",
 				"fontStyle": ""
 			}
 		},
