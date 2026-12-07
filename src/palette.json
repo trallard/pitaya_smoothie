@@ -151,7 +151,7 @@
       "semantic": {
         "error": "#B51346",
         "warning": "#854D01",
-        "success": "#096B6C",
+        "success": "#006364",
         "info": "#1554AB"
       },
       "editor": {
@@ -165,7 +165,7 @@
         "brightYellow": "#6E3F02",
         "brightBlue": "#32458A",
         "brightMagenta": "#592794",
-        "brightCyan": "#00595A"
+        "brightCyan": "#015152"
       },
       "terminal": {
         "brightBlack": "overlay2",

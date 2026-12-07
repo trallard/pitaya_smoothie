@@ -173,7 +173,7 @@
       "semantic": {
         "error": "#B51346",
         "warning": "#854D01",
-        "success": "#096B6C",
+        "success": "#006364",
         "info": "#1554AB"
       },
       "editor": {
@@ -187,7 +187,7 @@
         "brightYellow": "#6E3F02",
         "brightBlue": "#32458A",
         "brightMagenta": "#592794",
-        "brightCyan": "#00595A"
+        "brightCyan": "#015152"
       },
       "ansi": {
         "black": "#BEB9F0",
@@ -196,7 +196,7 @@
         "yellow": "#854D01",
         "blue": "#41569D",
         "magenta": "#6A3AA7",
-        "cyan": "#096B6C",
+        "cyan": "#006364",
         "white": "#352769",
         "brightBlack": "#6E5EBD",
         "brightRed": "#9B0239",
@@ -204,7 +204,7 @@
         "brightYellow": "#6E3F02",
         "brightBlue": "#32458A",
         "brightMagenta": "#592794",
-        "brightCyan": "#00595A",
+        "brightCyan": "#015152",
         "brightWhite": "#4D3C90",
         "foreground": "#181036",
         "background": "#F0EFFC",
