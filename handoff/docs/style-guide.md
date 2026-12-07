@@ -6,7 +6,7 @@
 This guide explains how to apply the Pitaya Smoothie palette consistently when you build a port
 (an editor theme, a terminal theme or any other app).
 Exact values for every variant are in [`COLOURS.md`](../../docs/COLOURS.md) (hex,
-RGB and OKLCH) and [`palette.json`](../../palette.json).
+RGB and OKLCH) and [`palette.generated.json`](../../palette.generated.json).
 This guide says which colour goes where.
 
 ## Principles
@@ -150,7 +150,7 @@ Every syntax colour still reaches 4.5:1.
   as is usual for light terminal themes.
 
 Ready-made themes for iTerm2, Windows Terminal,
-Ghostty and Alacritty are generated from `palette.json` with `build_terminal_themes.py`
+Ghostty and Alacritty are generated from `palette.generated.json` with `build_terminal_themes.py`
 and live in the `trallard/pitaya-smoothie-iterm` repository.
 
 ## Code editors

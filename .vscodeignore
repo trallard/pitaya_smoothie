@@ -7,7 +7,7 @@ docs/**
 src/**
 scripts/**
 build.mjs
-palette.json
+palette.generated.json
 .github/**
 .pytest_cache/**
 demo-scripts/**

@@ -1,5 +1,5 @@
 // Builds the themes from src/palette.json (colours) and src/theme.mjs (where they go),
-// then writes the same colours into docs/COLOURS.md, the website and palette.json.
+// then writes the same colours into docs/COLOURS.md, the website and palette.generated.json.
 //
 //   node build.mjs          write the generated files
 //   node build.mjs --check  fail if a generated file is out of date or a contrast target is missed
@@ -122,7 +122,7 @@ const themes = {};
 const problems = [];
 
 // Plain palette for other ports (terminals, JupyterLab, Pygments)
-files["palette.json"] =
+files["palette.generated.json"] =
   JSON.stringify({ $comment: NOTE, variants: Object.fromEntries(variants.map((v) => [v.id, v])) },
     (key, value) => (key === "id" || key === "file" ? undefined : value), 2) + "\n";
 

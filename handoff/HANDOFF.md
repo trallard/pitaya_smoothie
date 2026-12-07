@@ -6,7 +6,7 @@ Files in this folder:
 
 - `src/palette.json` in the root of the repository: the source of truth for every colour.
   `node build.mjs` generates the themes from it,
-  and `palette.json` (the same colours as plain hex values) for other ports.
+  and `palette.generated.json` (the same colours as plain hex values) for other ports.
 - `docs/COLOURS.md` in the root of the repository: every colour in hex, RGB and OKLCH (generated).
 - `colour-system-decisions.md`: decisions log and remaining work.
 - `docs/style-guide.md`: style guide (which colour goes where).
@@ -14,7 +14,7 @@ Files in this folder:
 - Terminal themes are not in this repository:
   they live in `trallard/pitaya-smoothie-iterm`
   (iTerm2, Windows Terminal, Ghostty and Alacritty, one per variant,
-  plus `build_terminal_themes.py` to rebuild them from `palette.json`).
+  plus `build_terminal_themes.py` to rebuild them from `palette.generated.json`).
 - `snapshots/`: frozen copy of v0.7, for reference only.
   v0.6 is on the `trallard/theme-overhaul-stash` branch.
 
@@ -346,7 +346,7 @@ In VS Code these go in `terminal.ansiBlack` … `terminal.ansiBrightWhite`,
 `terminal.foreground`,
 `terminal.background`, `terminalCursor.foreground`,
 `terminalCursor.background` and `terminal.selectionBackground`.
-The same values are in `palette.json` under each variant's `ansi` key.
+The same values are in `palette.generated.json` under each variant's `ansi` key.
 
 Ready-made themes are in the `trallard/pitaya-smoothie-iterm` repository:
 
@@ -359,7 +359,7 @@ Ready-made themes are in the `trallard/pitaya-smoothie-iterm` repository:
 
 Rebuild them after any colour change,
 from the `pitaya-smoothie-iterm` repository:
-`python build_terminal_themes.py ../pitaya_smoothie/palette.json .`
+`python build_terminal_themes.py ../pitaya_smoothie/palette.generated.json .`
 
 ## Migration hints for the current theme
 
@@ -444,7 +444,7 @@ Tania chose the new design over updating the old one.
   - Space Mono: code in the mock-ups, hex values and figures (`--mono`).
     Space Mono is the monospace that Space Grotesk was derived from;
     there is no separate "Space Grotesk Mono".
-- The four editor mock-ups and palettes use the exact values in `palette.json`.
+- The four editor mock-ups and palettes use the exact values in `palette.generated.json`.
   `node build.mjs` writes them between the `build:` comments in the page.
   In the `.v-blend`, `.v-vibrant`, `.v-light` and `.v-high-contrast` rules `--op` is the string colour (Topaz) and `--st` the operator colour (Medium Purple);
   the names are historical.

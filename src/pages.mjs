@@ -25,7 +25,7 @@ The [style guide](../handoff/docs/style-guide.md) says which colour goes where.
   Rounding means converting back can be one step off in a channel;
   treat hex as the source of truth.
 
-The same values, machine-readable, are in [\`palette.json\`](../palette.json).
+The same values, machine-readable, are in [\`palette.generated.json\`](../palette.generated.json).
 `;
 
 function colourTable(group, name) {
