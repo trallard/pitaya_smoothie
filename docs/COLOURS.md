@@ -3,7 +3,7 @@
 # Pitaya Smoothie colour reference
 
 Every colour in the four variants, in hex, RGB and OKLCH.
-The [style guide](../handoff/docs/style-guide.md) says which colour goes where.
+The [style guide](./style-guide.md) says which colour goes where.
 
 - **Hex** works almost everywhere (VS Code, terminals, design tools).
 - **RGB** is written in the modern CSS form, `rgb(R G B)`;

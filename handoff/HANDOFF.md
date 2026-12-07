@@ -9,7 +9,7 @@ Files in this folder:
   and `palette.generated.json` (the same colours as plain hex values) for other ports.
 - `docs/COLOURS.md` in the root of the repository: every colour in hex, RGB and OKLCH (generated).
 - `colour-system-decisions.md`: decisions log and remaining work.
-- `docs/style-guide.md`: style guide (which colour goes where).
+- `docs/style-guide.md` in the root of the repository: style guide (which colour goes where).
 - `index.html` in the root of the repository: the new website.
 - Terminal themes are not in this repository:
   they live in `trallard/pitaya-smoothie-iterm`
