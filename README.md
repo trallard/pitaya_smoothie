@@ -9,9 +9,9 @@
 <br>
 
 ![License badge - BSD-3 clause](https://img.shields.io/badge/License-BSD%203--Clause-gray.svg?colorA=2D2A56&colorB=7A76C2&style=flat.svg)
-[![Version](https://vsmarketplacebadge.apphb.com/version/trallard.pitaya-smoothie.svg?subject=Pitaya%20Smoothie&colorA=2D2A56&colorB=7A76C2&style=flat.svg)](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
+[![Version on Open VSX](https://img.shields.io/open-vsx/v/trallard/pitaya-smoothie?labelColor=2D2A56&color=7A76C2)](https://open-vsx.org/extension/trallard/pitaya-smoothie)
 
-![Publish release badge](https://github.com/trallard/pitaya_smoothie/workflows/Publish%20release/badge.svg?branch=main)
+![Publish release badge](https://github.com/trallard/pitaya_smoothie/actions/workflows/publish-extension.yml/badge.svg)
 
 ![NEW](https://img.shields.io/badge/-NEW-gray.svg?colorB=12CBC4) ✨ Comments and editor selection colours have been updated to meet WCAG AA standards.
 
