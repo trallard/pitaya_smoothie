@@ -38,6 +38,9 @@ export const ui = {
   "activityBar.foreground": "text",
   "activityBar.inactiveForeground": "overlay2",
   "activityBar.activeBorder": "success",
+  // VS Code's new look has a filled icon instead of the active border
+  "modernActivityBarItem.activeBackground": "surface0",
+  "modernActivityBarItem.activeForeground": "success",
   "activityBarBadge.background": "success",
   "activityBarBadge.foreground": "base",
   "sideBar.background": "mantle",
@@ -334,7 +337,8 @@ export const exceptions = {
       "sideBarSectionHeader.border", "statusBar.border", "tab.border",
     ]),
     ...all("hotPink", [
-      "activityBar.activeBorder", "inputOption.activeBorder", "notebook.focusedCellBorder",
+      "activityBar.activeBorder", "inputOption.activeBorder",
+      "modernActivityBarItem.activeForeground", "notebook.focusedCellBorder",
       "notebook.selectedCellBorder", "panelTitle.activeBorder", "tab.activeBorderTop",
       "terminal.tab.activeBorder",
     ]),
@@ -346,7 +350,8 @@ export const exceptions = {
       "editor.rangeHighlightBackground", "editor.snippetFinalTabstopHighlightBackground",
       "editor.snippetTabstopHighlightBackground", "editor.stackFrameHighlightBackground",
       "list.hoverBackground", "merge.commonContentBackground", "merge.currentContentBackground",
-      "merge.incomingContentBackground", "notebook.cellHoverBackground",
+      "merge.incomingContentBackground", "modernActivityBarItem.activeBackground",
+      "notebook.cellHoverBackground",
     ]),
     "editor.lineHighlightBorder": "surface2",
     "editor.selectionBackground": "surface2",
@@ -459,6 +464,7 @@ export const syntax = [
 export const readable = [
   ["activityBar.foreground", "activityBar.background"],
   ["activityBar.inactiveForeground", "activityBar.background"],
+  ["modernActivityBarItem.activeForeground", "modernActivityBarItem.activeBackground"],
   ["badge.foreground", "badge.background"],
   ["breadcrumb.foreground", "breadcrumb.background"],
   ["button.foreground", "button.background"],

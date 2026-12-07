@@ -30,6 +30,8 @@
 		"activityBar.foreground": "#181036",
 		"activityBar.inactiveForeground": "#6E5EBD",
 		"activityBar.activeBorder": "#006364",
+		"modernActivityBarItem.activeBackground": "#CECBF5",
+		"modernActivityBarItem.activeForeground": "#006364",
 		"activityBarBadge.background": "#006364",
 		"activityBarBadge.foreground": "#F0EFFC",
 		"sideBar.background": "#E8E7FC",
