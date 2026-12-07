@@ -72,7 +72,7 @@ There are four themes, and each one also comes without italics.
 
 ## 📸 More languages
 
-All of these use Pitaya smoothie.
+More Pitaya smoothie screenshots for your language of choice.
 
 <details>
 <summary>React</summary>
@@ -99,6 +99,20 @@ All of these use Pitaya smoothie.
 <summary>HTML</summary>
 
 ![HTML code in Pitaya smoothie](./images/demos/html.png)
+
+</details>
+
+<details>
+<summary>Rust</summary>
+
+![Rust code in Pitaya smoothie](./images/demos/rust.png)
+
+</details>
+
+<details>
+<summary>Markdown</summary>
+
+![Markdown in Pitaya smoothie](./images/demos/markdown.png)
 
 </details>
 

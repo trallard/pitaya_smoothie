@@ -22,6 +22,8 @@ const shots = [
   ["R", "smoothie", "R.R"],
   ["cpp", "smoothie", "Cpp.cpp"],
   ["html", "smoothie", "html.html"],
+  ["rust", "smoothie", "rust.rs"],
+  ["markdown", "smoothie", "markdown.test.md"],
   ["python-protanopia", "smoothie", "python.py", "protanopia"],
   ["python-deuteranopia", "smoothie", "python.py", "deuteranopia"],
   ["python-tritanopia", "smoothie", "python.py", "tritanopia"],
