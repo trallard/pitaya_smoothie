@@ -157,7 +157,7 @@ and live in the `trallard/pitaya-smoothie-iterm` repository.
 
 ### Language defaults
 
-Agreed in v0.7; constants confirmed 7 December 2026.
+Agreed in v0.7; constants confirmed and strings changed to Topaz 7 December 2026.
 The Pitaya Syntax Mapping page shows it in eight languages.
 
 | Role | Examples | Colour | Style |
@@ -165,7 +165,7 @@ The Pitaya Syntax Mapping page shows it in eight languages.
 | Control keywords | `import`, `if`, `return`, `for` | Hot Pink | Italic |
 | Declarations | `def`, `class`, `fn`, `func`, `const`, `struct` | Medium Purple | |
 | Operators | `=`, `>`, `->`, `&&`, `??` | Medium Purple | |
-| Strings | `"pitaya"`, template strings | Spring | |
+| Strings | `"pitaya"`, template strings | Topaz | |
 | Functions | definitions and calls | Periwinkle | Italic for definitions |
 | Built-in functions and macros | `print`, `len`, `echo`, `format!` | Periwinkle | Never italic |
 | Types and classes | `str`, `float`, `Smoothie`, `Option` | Yellow | |

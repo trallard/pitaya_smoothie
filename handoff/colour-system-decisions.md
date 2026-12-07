@@ -39,7 +39,7 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
 - Vibrant comments Slate 300 #8786AC (the current theme's comment colour).
 - Syntax: control keywords Hot Pink italic;
   declarations and operators Medium Purple;
-  strings Spring;
+  strings Topaz;
   functions Periwinkle (definitions italic);
   built-ins Periwinkle (never italic);
   types and classes Yellow;
@@ -200,7 +200,7 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
   Selected comments stay under it (3.6 to 3.8:1), accepted so the selection is easy to see.
 - **Current line (7 Dec):** Surface 0 at 50% with a Surface 0 border,
   so comments on it reach 4.5:1.
-- **Active markers (7 Dec):** Topaz, as in the published theme; Spring stays for strings.
+- **Active markers (7 Dec):** Topaz, as in the published theme.
 - **Borders and raised elements (7 Dec):** Overlay 1 replaces Overlay 0 for 3:1 borders,
   as Overlay 0 only reached 2.7:1.
   Inputs use Mantle and buttons Surface 2, as in the published theme.
@@ -214,6 +214,10 @@ Pitaya Heading Faces and Pitaya Type Lab (typeface exploration), Pitaya Syntax M
   Semantic highlighting stays off until the themes are built.
 - **One palette (7 Dec):** `src/palette.json` is the only place colours are written.
   `build.mjs` generates the themes from it and from the mapping in `src/theme.mjs`.
+- **Strings back to Topaz (7 Dec):** green strings were too big a change from the published theme.
+  Topaz also stays the success, added-lines and active-marker colour.
+  Spring keeps terminal green and the fourth rainbow bracket.
+  In Light, Topaz on selected text is 4.2:1; to fix when building that variant.
 
 No design decisions are open.
 

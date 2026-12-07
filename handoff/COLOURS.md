@@ -5,7 +5,8 @@ Every colour in the four variants of the balanced palette,
 in hex, RGB and OKLCH.
 Changes from 0.6: Lilac Lavender replaces Rose;
 Lime, Mint and Rose dropped;
-Spring is now an accent (strings);
+Spring is now an accent (terminal green and rainbow brackets);
+strings use Topaz (7 December);
 semantic colours are Crimson, Marigold, Topaz and Sapphire;
 new terminal mapping;
 diff colours added.

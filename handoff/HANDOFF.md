@@ -38,8 +38,9 @@ OKLCH palettes - WIP, Pitaya Hue Map (claude.ai artifacts).
   Crimson (error), Marigold (warning), Topaz (success), Sapphire (info).
 - Changes in v0.7 (3 December): Lilac Lavender replaces Rose;
   Lime and Mint are dropped;
-  Topaz (the published theme's teal) moves from strings to success and added lines;
-  Spring `#60DC7A` moves from success to strings;
+  Topaz (the published theme's teal) becomes the success and added-lines colour,
+  and stays the string colour (confirmed 7 December);
+  Spring `#60DC7A` moves from success to terminal green and rainbow brackets;
   operators go back to Medium Purple, as in the published theme;
   new terminal mapping;
   diff colours defined.
@@ -74,7 +75,7 @@ the website already uses them.
 | Control keywords | Hot Pink | Italic | `keyword.control`, `keyword.other.import`, `storage.modifier` |
 | Declarations | Medium Purple | | `storage.type` (`def`, `class`, `fn`, `func`, `const`, `struct`) |
 | Operators | Medium Purple | | `keyword.operator` |
-| Strings | Spring | | `string` |
+| Strings | Topaz | | `string` |
 | Functions | Periwinkle | Italic for definitions | `entity.name.function`, `meta.function-call` |
 | Built-in functions and macros | Periwinkle | Never italic | `support.function`, `entity.name.function.macro` |
 | Types and classes | Yellow | | `entity.name.type`, `entity.name.class`, `support.type`, `support.class` |
@@ -445,7 +446,7 @@ Tania chose the new design over updating the old one.
 - The four editor mock-ups and palettes use the exact values in the tokens JSON (v0.7).
   If any colour changes, update the CSS custom properties in the `.v-blend`,
   `.v-vibrant`, `.v-light` and `.v-high-contrast` rules.
-  In those rules `--op` is the string colour (Spring) and `--st` the operator colour (Medium Purple);
+  In those rules `--op` is the string colour (Topaz) and `--st` the operator colour (Medium Purple);
   the names are historical.
 - The variant tabs support links such as `#blend`, `#light` and `#high-contrast`.
 - Each variant also shows a terminal mock-up and its 16 ANSI colours,
