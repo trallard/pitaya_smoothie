@@ -18,7 +18,8 @@
 <table width='100%' align="center">
  <tr>
  <td align='left' width='100%' colspan='2'>
- A professional theme with hand-picked & bold colours for your <a href="https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard" target="_blank"> VS Code </a> editor and terminal. The theme is heavily inspired by the <a href="https://www.pantone.com/color-intelligence/color-of-the-year/color-of-the-year-2018">Pantone colour of the year 2018</a> and the Outrun aesthetics.
+ A professional theme with hand-picked & bold colours for your <a href="https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard" target="_blank"> VS Code </a> editor and terminal.
+ The theme is heavily inspired by the <a href="https://www.pantone.com/color-intelligence/color-of-the-year/color-of-the-year-2018">Pantone colour of the year 2018</a> and the Outrun aesthetics.
  However, colours are on the pastel side to help provide contrast and highlight what is essential.
  Color choices have taken into consideration what is accessible to people with colorblindness and in low-light circumstances.
  </td>
@@ -36,7 +37,9 @@
  <tr><td><sup> Follow Tania's #FOSS work on GitHub <a href='https://github.com/trallard'>@trallard</a> — Say Hi on Twitter <a href="https://twitter.com/ixek/">@ixek</a></sup></td><td align='center'> <a target="_blank" href='https://bitsandchips.me/'>👋 </a></td></tr>
 </table>
 
-✨ If you wish to disable italics, there is now a no-italic theme available. You will have access to both; select **Pitaya Smoothie No Italics** as your colour theme.
+✨ If you wish to disable italics, there is now a no-italic theme available.
+You will have access to both;
+select **Pitaya Smoothie No Italics** as your colour theme.
 
 ## Installation <img alt="Cog icon" src="./images/icons/settings.png" width="50"/>
 
@@ -49,10 +52,13 @@
 
 ## Pitaya Smoothie Syntax Colours <img alt="Marker icon" src="./images/icons/highlighter.png" width="50" />
 
-Outrun aesthetics profoundly inspires this theme. The colour choices for the theme were made also taking into consideration accessibility for those users with colourblindness. By default, the theme is suitable for multiple types of colourblindness - no settings tweaking required.
+Outrun aesthetics profoundly inspires this theme.
+The colour choices for the theme were made also taking into consideration accessibility for those users with colourblindness.
+By default, the theme is suitable for multiple types of colourblindness - no settings tweaking required.
 
 The theme consists of a reasonably dark background and popping contrast colours.
-I also made decisions to allow for meaningful contrast for reading comprehension and optimal colour-popping ✨.
+I also made decisions to allow for meaningful contrast for reading comprehension
+and optimal colour-popping ✨.
 
 | USAGE          | COLOUR HEX CODE                                                      |
 | -------------- | -------------------------------------------------------------------- |
@@ -115,7 +121,8 @@ I also made decisions to allow for meaningful contrast for reading comprehension
 
 ### Colourblindness
 
-Accessibility was kept close in mind when designing this theme. The colours were chosen such that they would be accessible to folks with colourblindness.
+Accessibility was kept close in mind when designing this theme.
+The colours were chosen such that they would be accessible to folks with colourblindness.
 <div align="center">
 <img alt="Pitaya Soothie colour palette - simulated for Protanopia, Deuteranopia, and Tritanopia" src="./images/access/Coloring_for_Colorblindness.png" width="300" />
 
@@ -494,20 +501,25 @@ Additionally, all the colours used in the theme are compliant with [WCAG 2.1 sta
 
 ## Contributing <img alt="Hands meeting icon" src="./images/icons/teamwork.png" width="50" />
 
-🚧 This project is always a work in progress, and everyone is welcome and encouraged to collaborate in it. 🚧
+🚧 This project is always a work in progress,
+and everyone is welcome and encouraged to collaborate in it. 🚧
 
-Everyone should follow our [code of conduct](./CODE_OF_CONDUCT.md) and to check out our [contributing guidelines](CONTRIBUTING.md) for more information on how to get started.
+Everyone should follow our [code of conduct](./CODE_OF_CONDUCT.md)
+and to check out our [contributing guidelines](CONTRIBUTING.md) for more information on how to get started.
 
 ## Preferences shown in the previews <img alt="Cog with pencil icon" src="./images/icons/design.png" width="50" />
 
-The font in the previews is Fira Code. Editor settings to activate font ligatures:
+The font in the previews is Fira Code.
+Editor settings to activate font ligatures:
 
 ```json
 "editor.fontFamily": "Fira Code",
 "editor.fontLigatures": true,
 ```
 
-The preview image for the Python syntax is using [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer&WT.mc_id=academic-0000-taallard), a cool extension that highlights matching brackets. Using this extension can help reduce unwanted errors.
+The preview image for the Python syntax is using [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer&WT.mc_id=academic-0000-taallard),
+a cool extension that highlights matching brackets.
+Using this extension can help reduce unwanted errors.
 
 I defined the following colours in my `settings.json`:
 
@@ -526,17 +538,21 @@ You can find `Pitaya Smoothie` in the following places:
 
 - ✨ Iterm theme [https://github.com/trallard/pitaya-smoothie-iterm/tree/main](https://github.com/trallard/pitaya-smoothie-iterm/tree/main)
 
-- ✨ Slack theme - if you want to match your VS Code theme and your Slack theme head to `preferences` -> `themes` in Slack and paste the following colours:
+- ✨ Slack theme - if you want to match your VS Code theme
+  and your Slack theme head to `preferences` -> `themes` in Slack and paste the following colours:
  `#181036,#27264D,#251954,#66E9EC,#27264D,#ABA9DB,#AD70FC,#FF6E9C`
   </br>
   - The colours included are: ![#181036](https://via.placeholder.com/10/181036/000000?text=%20) `#181036` ![#27264d](https://via.placeholder.com/10/27264d/000000?text=%20) `#27264d` ![#251954](https://via.placeholder.com/10/251954/000000?text=%20) `#251954` ![#66e9ec](https://via.placeholder.com/10/66e9ec/000000?text=%20) `#66e9ec` ![#ABA9DB](https://via.placeholder.com/10/ABA9DB/000000?text=%20) `#ABA9DB` ![#ad70fc](https://via.placeholder.com/10/ad70fc/000000?text=%20) `#ad70fc` ![#ff6e9c](https://via.placeholder.com/10/ff6e9c/000000?text=%20) `#ff6e9c`
 
-- ✨ Matplotlib theme - now your plots can have a Pitaya Smoothie look (dark and light themes included). Developed by [@dhaitz](https://github.com/dhaitz) - check it out at [https://github.com/dhaitz/matplotlib-stylesheets](https://github.com/dhaitz/matplotlib-stylesheets).
+- ✨ Matplotlib theme - now your plots can have a Pitaya Smoothie look
+  (dark and light themes included).
+  Developed by [@dhaitz](https://github.com/dhaitz) - check it out at [https://github.com/dhaitz/matplotlib-stylesheets](https://github.com/dhaitz/matplotlib-stylesheets).
 
 ![Matplotlib Pitaya Smoothie light demo](https://github.com/dhaitz/matplotlib-stylesheets/raw/master/img/pitayasmoothie_light.png)
 ![Matplotlib Pitaya Smoothie dark demo](https://github.com/dhaitz/matplotlib-stylesheets/raw/master/img/pitayasmoothie_dark.png)
 
-If you want to port Pitaya Smoothie to other places let us know and we'll add a link to your port and add you to our contributors list ✨💜
+If you want to port Pitaya Smoothie to other places let us know
+and we'll add a link to your port and add you to our contributors list ✨💜
 
 ## License <img alt="documents" src="./images/icons/archives.png" width="50" />
 
@@ -544,7 +560,8 @@ If you want to port Pitaya Smoothie to other places let us know and we'll add a 
 
 ## Attributions <img alt="star" src="./images/icons/favorite.png" width="50" />
 
-- Icons made by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a> and adapted to match the theme's colours.
+- Icons made by <a href="https://www.flaticon.com/authors/freepik" title="Freepik">Freepik</a> from <a href="https://www.flaticon.com/" title="Flaticon">www.flaticon.com</a>
+  and adapted to match the theme's colours.
 
 - The logo font is Attractype Reborn from [Garisman Studio](https://befonts.com/designer/garisman-studio).
 
