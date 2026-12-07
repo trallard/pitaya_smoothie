@@ -205,7 +205,7 @@ code --extensionDevelopmentPath="$PWD"
 ### Screenshots
 
 Retake the screenshots after changing a colour.
-They are taken in a container, so you need Docker running:
+The easiest way is to use a container, so you need Docker running:
 
 ```sh
 ./scripts/screenshots/run.sh
@@ -242,7 +242,5 @@ and we'll add a link to your port and add you to our contributors list ✨💜
 
 ## 🙏 Attributions
 
-- The SVG icons in `images/` were made by [Freepik](https://www.flaticon.com/authors/freepik) from [Flaticon](https://www.flaticon.com/)
-  and adapted to match the theme's colours.
 - The logo font is Attractype Reborn from [Garisman Studio](https://befonts.com/designer/garisman-studio).
 - Deeply inspired and guided by Sarah Dresner's Night Owl and [this fantastic guide they wrote](https://css-tricks.com/creating-a-vs-code-theme/).
