@@ -124,12 +124,12 @@ function mockupStyles(variant, id, theme) {
 
 function palette(variant, id) {
   const chip = (name, role, hex) =>
-    `<button type="button" class="chip" data-hex="${hex}" aria-label="Copy ${name} ${hex}">` +
+    `<button type="button" class="chip" data-hex="${hex}"><i class="sr">Copy </i>` +
     `<span class="sw" style="background:${hex}"></span><span class="cn">${name}</span>` +
     `<span class="cr">${role}</span>` +
     `<span class="meta">${hex}<span>${ratio(variant, hex).toFixed(1)}:1</span></span></button>`;
   const small = (name, hex) =>
-    `<button type="button" class="nchip" data-hex="${hex}" aria-label="Copy ${name} ${hex}" title="${name} ${hex}">` +
+    `<button type="button" class="nchip" data-hex="${hex}"><i class="sr">Copy </i>` +
     `<span style="background:${hex}"></span><em>${name}</em><code>${hex}</code></button>`;
   const group = (heading, className, items) =>
     `<div class="pgroup"><h4>${heading}</h4><div class="${className}">\n${items.join("\n")}\n</div></div>`;
