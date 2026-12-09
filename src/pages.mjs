@@ -136,7 +136,7 @@ function palette(variant, id) {
   return [
     `<div class="pal v-${id}" data-for="${id}"${id === "vibrant" ? "" : " hidden"}>`,
     group("Syntax", "chips", Object.entries(ROLES).map(([k, role]) => chip(title(k), role, variant.accents[k]))),
-    group("Diagnostics", "chips", Object.entries(SEMANTIC_ROLES).map(([k, role]) => chip(NAMES[k], role, variant.semantic[k]))),
+    group("Semantic", "chips", Object.entries(SEMANTIC_ROLES).map(([k, role]) => chip(NAMES[k], role, variant.semantic[k]))),
     group("Terminal", "ansi", ANSI_KEYS.map((k) => small(words(k).toLowerCase(), variant.ansi[k]))),
     group("Neutrals", "neu", Object.entries(variant.neutrals).map(([k, hex]) => small(title(k), hex))),
     "</div>",
@@ -153,10 +153,11 @@ export function site(html, variants, themes) {
   const shown = SITE_VARIANTS.map(([key, id, name]) => {
     const variant = variants.find((v) => v.id === key);
     const colours = Object.values({ ...variant.accents, ...variant.semantic });
+    const { comments, parameters } = resolve(variant, { comments: "comments", parameters: "parameters" });
     const range = (values, digits) => [Math.min(...values), Math.max(...values)].map((n) => n.toFixed(digits));
     return {
       variant, id, name,
-      contrast: range(colours.map((hex) => ratio(variant, hex)), 1),
+      contrast: range([...colours, comments, parameters].map((hex) => ratio(variant, hex)), 1),
       lightness: range(colours.map((hex) => oklch(hex).lightness), 2),
     };
   });
