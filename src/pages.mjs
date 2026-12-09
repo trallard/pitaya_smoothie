@@ -132,7 +132,7 @@ function palette(variant, id) {
     `<button type="button" class="nchip" data-hex="${hex}"><i class="sr">Copy </i>` +
     `<span style="background:${hex}"></span><em>${name}</em><code>${hex}</code></button>`;
   const group = (heading, className, items) =>
-    `<div class="pgroup"><h4>${heading}</h4><div class="${className}">\n${items.join("\n")}\n</div></div>`;
+    `<div class="pgroup"><h3>${heading}</h3><div class="${className}">\n${items.join("\n")}\n</div></div>`;
   return [
     `<div class="pal v-${id}" data-for="${id}"${id === "vibrant" ? "" : " hidden"}>`,
     group("Syntax", "chips", Object.entries(ROLES).map(([k, role]) => chip(title(k), role, variant.accents[k]))),
