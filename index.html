@@ -205,6 +205,7 @@ footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
 .port .apps{color:var(--muted);font-size:14px}
 .port code{font:500 13px var(--mono);background:var(--night);padding:2px 7px;border-radius:5px;box-shadow:inset 0 0 0 1px var(--line2);color:var(--ink);overflow-wrap:anywhere}
 .port .go{margin-top:auto;padding-top:6px;font-weight:600}
+caption{caption-side:top;text-align:left;color:var(--soft);font-size:14px;padding-bottom:10px}
 </style>
 </head>
 <body>
@@ -268,7 +269,7 @@ footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
       <p>Code and comments clear at least 4.5:1 against their background, the WCAG AA level for text. Neon, the high contrast variant, clears 7:1, the AAA level, and adds borders around panels, tabs and the current line. This is checked every time the themes are built. The one exception is comments inside selected text.</p>
       <p>Errors, warnings and info each have a colour kept for them. The blues for info and functions are close, so look for the icon or underline too.</p>
     </div>
-    <div class="tbl" tabindex="0" role="region" aria-label="Contrast of each variant"><table><thead><tr><th scope="col">Variant</th><th scope="col">Base</th><th scope="col">Lowest</th><th scope="col">Highest</th><th scope="col">Lightness</th></tr></thead><tbody><!-- build:contrast-table -->
+    <div class="tbl" tabindex="0" role="region" aria-labelledby="contrast-caption"><table><caption id="contrast-caption">The lowest and highest contrast of the code and comment colours against each variant's Base, and the range of OKLCH lightness of its accent and semantic colours, from 0 (black) to 1 (white).</caption><thead><tr><th scope="col">Variant</th><th scope="col">Base</th><th scope="col">Lowest</th><th scope="col">Highest</th><th scope="col">Lightness</th></tr></thead><tbody><!-- build:contrast-table -->
 <tr><th scope="row">Sorbet</th><td>#201744</td><td>5.1:1</td><td>10.3:1</td><td>0.73 to 0.83</td></tr>
 <tr><th scope="row">Smoothie</th><td>#181036</td><td>5.2:1</td><td>10.4:1</td><td>0.70 to 0.82</td></tr>
 <tr><th scope="row">Neon</th><td>#050214</td><td>7.0:1</td><td>11.8:1</td><td>0.70 to 0.82</td></tr>
