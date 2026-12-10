@@ -15,10 +15,16 @@ const ANSI = ["Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "Whi
 const source = JSON.parse(readFileSync(new URL("src/palette.json", import.meta.url), "utf8"));
 
 // Palette: apply "extends", then turn references such as "subtext0" into hex values.
+// A variant can extend one that itself extends another.
+function lineage(id) {
+  const own = source.variants[id];
+  return own.extends ? [...lineage(own.extends), id] : [id];
+}
+
 function resolveVariant(id) {
   const own = source.variants[id];
-  const parent = source.variants[own.extends] ?? {};
-  const groups = Object.fromEntries(GROUPS.map((g) => [g, { ...parent[g], ...own[g] }]));
+  const chain = lineage(id).map((name) => source.variants[name]);
+  const groups = Object.fromEntries(GROUPS.map((g) => [g, Object.assign({}, ...chain.map((v) => v[g]))]));
   const names = Object.assign({}, ...Object.values(groups));
   const hex = (name) => {
     const value = names[name];
@@ -26,9 +32,10 @@ function resolveVariant(id) {
     return value.startsWith("#") ? value : hex(value);
   };
   const resolve = (group) => Object.fromEntries(Object.keys(group).map((k) => [k, hex(k)]));
-  const terminal = { ...source.terminal, ...own.terminal };
+  const terminal = Object.assign({}, source.terminal, ...chain.map((v) => v.terminal));
   return {
     id,
+    lineage: lineage(id),
     label: own.label,
     uiTheme: own.uiTheme,
     file: own.file,
@@ -63,7 +70,7 @@ function terminalColours({ ansi }) {
 }
 
 function buildTheme(variant, italics) {
-  const settings = { ...ui, ...exceptions[variant.id] };
+  const settings = Object.assign({}, ui, ...variant.lineage.map((id) => exceptions[id]));
   return {
     name: italics ? variant.label : noItalicsLabel(variant.label),
     type: { vs: "light", "vs-dark": "dark", "hc-black": "hcDark" }[variant.uiTheme],
@@ -124,7 +131,7 @@ const problems = [];
 // Plain palette for other ports (terminals, JupyterLab, Pygments)
 files["palette.generated.json"] =
   JSON.stringify({ $comment: NOTE, variants: Object.fromEntries(variants.map((v) => [v.id, v])) },
-    (key, value) => (key === "id" || key === "file" ? undefined : value), 2) + "\n";
+    (key, value) => (["id", "file", "lineage"].includes(key) ? undefined : value), 2) + "\n";
 
 for (const variant of variants) {
   for (const italics of [true, false]) {
