@@ -128,9 +128,9 @@ The exact values for each variant are in [`COLOURS.md`](./COLOURS.md), under "Te
 - In Light, white and bright white are dark,
   as is usual for light terminal themes.
 
-Ready-made themes for iTerm2, Windows Terminal,
-Ghostty and Alacritty are generated from `palette.generated.json` with `build_terminal_themes.py`
-and live in the `trallard/pitaya-smoothie-iterm` repository.
+Ready-made themes for iTerm2, Ghostty, Warp, Windows Terminal and Alacritty
+are generated from `palette.generated.json` with `build_terminal_themes.py`
+and live in the [`trallard/pitaya-smoothie-terminals`](https://github.com/trallard/pitaya-smoothie-terminals) repository.
 
 ## Code editors
 

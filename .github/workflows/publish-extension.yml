@@ -10,7 +10,12 @@ permissions:
 
 jobs:
   publish:
+    environment:
+      name: release
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - name: Checkout repo 🛎
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -39,9 +44,7 @@ jobs:
       # Both stores get the same file. --skip-duplicate makes it safe to re-run
       # this job if only one of them failed.
       - name: Publish to the VS Code Marketplace 📰
-        env:
-          VSCE_PAT: ${{ secrets.VSCE_TOKEN }}
-        run: npx --yes @vscode/vsce@4.1.1 publish --packagePath pitaya-smoothie.vsix --skip-duplicate
+        run: npx --yes @vscode/vsce@4.1.1 publish --packagePath pitaya-smoothie.vsix --skip-duplicate --oidc
 
       - name: Publish to Open VSX 📰
         if: ${{ !cancelled() && hashFiles('pitaya-smoothie.vsix') != '' }}
