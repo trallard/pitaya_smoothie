@@ -196,6 +196,15 @@ footer{margin-top:88px;border-top:1px solid var(--line);padding-block:28px 56px;
 footer a{display:inline-block;padding-block:4px}
 footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.ports{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
+@media(max-width:980px){.ports{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ports{grid-template-columns:minmax(0,1fr)}}
+.port{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:14px;background:var(--deep);box-shadow:inset 0 0 0 1px var(--line);min-width:0}
+.port h3{font-weight:400;font-size:20px;line-height:1.2}
+.port p{margin:0;color:var(--soft);font-size:15px}
+.port .apps{color:var(--muted);font-size:14px}
+.port code{font:500 13px var(--mono);background:var(--night);padding:2px 7px;border-radius:5px;box-shadow:inset 0 0 0 1px var(--line2);color:var(--ink);overflow-wrap:anywhere}
+.port .go{margin-top:auto;padding-top:6px;font-weight:600}
 </style>
 </head>
 <body>
@@ -293,6 +302,39 @@ footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
       <li><span>Select <b>Install</b>.</span></li>
       <li><span>Open <span class="k2">Preferences: Color Theme</span> and choose <b>Pitaya smoothie</b>, <b>Pitaya sorbet (Soft dark)</b>, <b>Pitaya milkshake (Light)</b> or <b>Pitaya neon (High contrast)</b>.</span></li>
     </ol>
+  </div>
+</section>
+
+<section id="ports">
+  <div class="wrap">
+    <h2 style="margin:0 0 18px">Pitaya Smoothie everywhere</h2>
+    <p class="lead">Take the same colours beyond VS Code: to your terminal, your editor, your notebooks and your docs.</p>
+    <ul class="ports">
+      <li class="port">
+        <h3>Terminals</h3>
+        <p class="apps">iTerm2, Ghostty, Warp, Windows Terminal and Alacritty</p>
+        <p>All four variants, ready to import. Each terminal has its own folder and install steps.</p>
+        <a class="go" href="https://github.com/trallard/pitaya-smoothie-terminals" target="_blank" rel="noopener">Get the terminal themes</a>
+      </li>
+      <li class="port">
+        <h3>Zed</h3>
+        <p class="apps">Zed editor</p>
+        <p>All four variants, with and without italics. Install it as a dev extension with <code>zed: install dev extension</code>.</p>
+        <a class="go" href="https://github.com/trallard/pitaya-smoothie-zed" target="_blank" rel="noopener">Get the Zed themes</a>
+      </li>
+      <li class="port">
+        <h3>JupyterLab</h3>
+        <p class="apps">Part of JupyterLab Accessible Themes</p>
+        <p>Install with <code>pip install jupyterlab-accessible-themes</code>, then pick Pitaya Smoothie under Settings, Theme.</p>
+        <a class="go" href="https://github.com/Quansight-Labs/jupyterlab-accessible-themes" target="_blank" rel="noopener">Get the JupyterLab theme</a>
+      </li>
+      <li class="port">
+        <h3>Pygments</h3>
+        <p class="apps">Code blocks in Sphinx, MkDocs and other docs sites</p>
+        <p>Install with <code>pip install accessible-pygments</code> and use the <code>pitaya-smoothie</code> style.</p>
+        <a class="go" href="https://github.com/Quansight-Labs/accessible-pygments" target="_blank" rel="noopener">Get the Pygments style</a>
+      </li>
+    </ul>
   </div>
 </section>
 
