@@ -212,6 +212,16 @@
       "brights": {
         "brightRed": "#FE98A5"
       }
+    },
+    "hcSpring": {
+      "label": "Pitaya neon spring (High contrast)",
+      "uiTheme": "hc-black",
+      "file": "Pitaya-neon-spring",
+      "extends": "hc",
+      "editor": {
+        "accent": "spring",
+        "keywords": "mediumPurple"
+      }
     }
   }
 }

@@ -294,6 +294,81 @@
         "selectionBackground": "#2A1F5C",
         "selectionForeground": "#FFFFFF"
       }
+    },
+    "hcSpring": {
+      "label": "Pitaya neon spring (High contrast)",
+      "uiTheme": "hc-black",
+      "neutrals": {
+        "text": "#FFFFFF",
+        "subtext1": "#E9E8FB",
+        "subtext0": "#CFCCF6",
+        "overlay2": "#ABA4E9",
+        "overlay1": "#9A92E0",
+        "overlay0": "#887CD4",
+        "surface2": "#4C3C8F",
+        "surface1": "#2A1F5C",
+        "surface0": "#1A123D",
+        "base": "#050214",
+        "mantle": "#000000",
+        "crust": "#000000"
+      },
+      "accents": {
+        "mediumPurple": "#B585FE",
+        "periwinkle": "#83A3FE",
+        "spring": "#60DC7A",
+        "yellow": "#DEC448",
+        "hotPink": "#F770BB",
+        "lilacLavender": "#C598E7",
+        "salmon": "#ED9C8D",
+        "orchid": "#E06FF1"
+      },
+      "semantic": {
+        "error": "#FE6D86",
+        "warning": "#FB9607",
+        "success": "#21C4C7",
+        "info": "#5D9EFE"
+      },
+      "editor": {
+        "comments": "#9594BA",
+        "lineNumbers": "#9594BA",
+        "parameters": "#A7BFFF",
+        "accent": "#60DC7A",
+        "keywords": "#B585FE",
+        "contrastBorder": "#887CD4",
+        "contrastActiveBorder": "#60DC7A"
+      },
+      "brights": {
+        "brightRed": "#FE98A5",
+        "brightGreen": "#79F490",
+        "brightYellow": "#FEB772",
+        "brightBlue": "#A2BCFE",
+        "brightMagenta": "#C6A5FF",
+        "brightCyan": "#47DBDE"
+      },
+      "ansi": {
+        "black": "#2A1F5C",
+        "red": "#FE6D86",
+        "green": "#60DC7A",
+        "yellow": "#FB9607",
+        "blue": "#83A3FE",
+        "magenta": "#B585FE",
+        "cyan": "#21C4C7",
+        "white": "#E9E8FB",
+        "brightBlack": "#9594BA",
+        "brightRed": "#FE98A5",
+        "brightGreen": "#79F490",
+        "brightYellow": "#FEB772",
+        "brightBlue": "#A2BCFE",
+        "brightMagenta": "#C6A5FF",
+        "brightCyan": "#47DBDE",
+        "brightWhite": "#FFFFFF",
+        "foreground": "#FFFFFF",
+        "background": "#050214",
+        "cursor": "#60DC7A",
+        "cursorText": "#050214",
+        "selectionBackground": "#2A1F5C",
+        "selectionForeground": "#FFFFFF"
+      }
     }
   }
 }

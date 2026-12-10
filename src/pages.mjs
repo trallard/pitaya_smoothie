@@ -3,7 +3,7 @@
 import { channels, contrast, oklch } from "./colour.mjs";
 
 const NAMES = { error: "Crimson", warning: "Marigold", success: "Topaz", info: "Sapphire" };
-const STYLE_GUIDE_NAMES = { vibrant: "Vibrant", blend: "Blend", light: "Light", hc: "High Contrast" };
+const STYLE_GUIDE_NAMES = { vibrant: "Vibrant", blend: "Blend", light: "Light", hc: "High Contrast", hcSpring: "High Contrast Spring" };
 
 // "lilacLavender" -> "Lilac Lavender", "surface0" -> "Surface 0"
 const words = (key) => key.replace(/([A-Z]|\d)/g, " $1");
@@ -14,7 +14,7 @@ const sentence = (key) => title(key).replace(/ [A-Z]/g, (c) => c.toLowerCase());
 
 const INTRO = `# Pitaya Smoothie colour reference
 
-Every colour in the four variants, in hex, RGB and OKLCH.
+Every colour in the five variants, in hex, RGB and OKLCH.
 The [style guide](./style-guide.md) says which colour goes where.
 
 - **Hex** works almost everywhere (VS Code, terminals, design tools).

@@ -79,6 +79,16 @@
         "label": "Pitaya neon (High contrast, no italics)",
         "uiTheme": "hc-black",
         "path": "./themes/Pitaya-neon-color-theme-noitalic.json"
+      },
+      {
+        "label": "Pitaya neon spring (High contrast)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-spring-color-theme.json"
+      },
+      {
+        "label": "Pitaya neon spring (High contrast, no italics)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-spring-color-theme-noitalic.json"
       }
     ]
   }
