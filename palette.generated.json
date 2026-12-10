@@ -37,7 +37,9 @@
       "editor": {
         "comments": "#8786AC",
         "lineNumbers": "#8786AC",
-        "parameters": "#ACC3FF"
+        "parameters": "#ACC3FF",
+        "accent": "#F770BB",
+        "keywords": "#F770BB"
       },
       "brights": {
         "brightRed": "#FE8E9D",
@@ -108,7 +110,9 @@
       "editor": {
         "comments": "#8C8BB7",
         "lineNumbers": "#8C8BB7",
-        "parameters": "#B9CAF7"
+        "parameters": "#B9CAF7",
+        "accent": "#F488C1",
+        "keywords": "#F488C1"
       },
       "brights": {
         "brightRed": "#FF9EAB",
@@ -179,7 +183,9 @@
       "editor": {
         "comments": "#4D3C90",
         "lineNumbers": "#6E5EBD",
-        "parameters": "#2D3E79"
+        "parameters": "#2D3E79",
+        "accent": "#962B6A",
+        "keywords": "#962B6A"
       },
       "brights": {
         "brightRed": "#9B0239",
@@ -251,6 +257,8 @@
         "comments": "#9594BA",
         "lineNumbers": "#9594BA",
         "parameters": "#A7BFFF",
+        "accent": "#F770BB",
+        "keywords": "#F770BB",
         "contrastBorder": "#887CD4",
         "contrastActiveBorder": "#F770BB"
       },

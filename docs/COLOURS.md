@@ -48,6 +48,8 @@ The same values, machine-readable, are in [`palette.generated.json`](../palette.
 | Comments | `#8786AC` | `rgb(135 134 172)` | `oklch(63.47% 0.0566 285.87)` |
 | Line numbers | `#8786AC` | `rgb(135 134 172)` | `oklch(63.47% 0.0566 285.87)` |
 | Parameters | `#ACC3FF` | `rgb(172 195 255)` | `oklch(82.14% 0.0886 268.18)` |
+| Accent | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
+| Keywords | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
 
 ### Neutrals
 
@@ -145,6 +147,8 @@ VS Code values, in hex with alpha:
 | Comments | `#8C8BB7` | `rgb(140 139 183)` | `oklch(65.37% 0.0651 285.49)` |
 | Line numbers | `#8C8BB7` | `rgb(140 139 183)` | `oklch(65.37% 0.0651 285.49)` |
 | Parameters | `#B9CAF7` | `rgb(185 202 247)` | `oklch(84.13% 0.0659 268.75)` |
+| Accent | `#F488C1` | `rgb(244 136 193)` | `oklch(76.01% 0.1465 348.25)` |
+| Keywords | `#F488C1` | `rgb(244 136 193)` | `oklch(76.01% 0.1465 348.25)` |
 
 ### Neutrals
 
@@ -242,6 +246,8 @@ VS Code values, in hex with alpha:
 | Comments | `#4D3C90` | `rgb(77 60 144)` | `oklch(42.08% 0.1331 288.66)` |
 | Line numbers | `#6E5EBD` | `rgb(110 94 189)` | `oklch(54.33% 0.1436 288.41)` |
 | Parameters | `#2D3E79` | `rgb(45 62 121)` | `oklch(38.23% 0.1024 269.05)` |
+| Accent | `#962B6A` | `rgb(150 43 106)` | `oklch(47.29% 0.1558 348.49)` |
+| Keywords | `#962B6A` | `rgb(150 43 106)` | `oklch(47.29% 0.1558 348.49)` |
 
 ### Neutrals
 
@@ -339,6 +345,8 @@ VS Code values, in hex with alpha:
 | Comments | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
 | Line numbers | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
 | Parameters | `#A7BFFF` | `rgb(167 191 255)` | `oklch(81.00% 0.0947 268.38)` |
+| Accent | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
+| Keywords | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
 | Contrast border | `#887CD4` | `rgb(136 124 212)` | `oklch(63.48% 0.1298 288.39)` |
 | Contrast active border | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
 
