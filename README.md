@@ -8,8 +8,8 @@
 </div>
 <br>
 
-![License badge - BSD-3 clause](https://img.shields.io/badge/License-BSD%203--Clause-gray.svg?colorA=2D2A56&colorB=7A76C2&style=flat.svg)
-[![Version on Open VSX](https://img.shields.io/open-vsx/v/trallard/pitaya-smoothie?labelColor=2D2A56&color=7A76C2)](https://open-vsx.org/extension/trallard/pitaya-smoothie)
+![License badge - BSD-3 clause](https://img.shields.io/badge/License-BSD%203--Clause-gray.svg?colorA=261C50&colorB=7364C2&style=flat.svg)
+[![Version on Open VSX](https://img.shields.io/open-vsx/v/trallard/pitaya-smoothie?labelColor=261C50&color=7364C2)](https://open-vsx.org/extension/trallard/pitaya-smoothie)
 
 ![Publish release badge](https://github.com/trallard/pitaya_smoothie/actions/workflows/publish-extension.yml/badge.svg)
 
@@ -28,7 +28,7 @@
  </td>
  <td align='center'>
  <a target="_blank" href='https://bitsandchips.me/'>
- <img src='https://img.shields.io/badge/%E2%86%92-TANIA%20ALLARD-gray.svg?colorA=2D2A56&colorB=7A76C2&style=flat' width='100' />
+ <img src='https://img.shields.io/badge/%E2%86%92-TANIA%20ALLARD-gray.svg?colorA=261C50&colorB=7364C2&style=flat' width='100' />
  </a>
  </td>
  </tr>
