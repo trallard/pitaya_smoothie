@@ -223,7 +223,9 @@ and check out our [contributing guidelines](./CONTRIBUTING.md) for more informat
 
 ## 🌍 Pitaya Smoothie in other places
 
-- **iTerm2:** [pitaya-smoothie-iterm](https://github.com/trallard/pitaya-smoothie-iterm).
+- **Terminals:** iTerm2, Ghostty, Warp, Windows Terminal and Alacritty themes in
+  [pitaya-smoothie-terminals](https://github.com/trallard/pitaya-smoothie-terminals).
+- **Zed:** [pitaya-smoothie-zed](https://github.com/trallard/pitaya-smoothie-zed).
 - **Matplotlib:** [light and dark styles for your plots](https://github.com/dhaitz/matplotlib-stylesheets),
   developed by [@dhaitz](https://github.com/dhaitz).
 - **Slack:** go to **Preferences**, then **Themes**, and paste these colours.
