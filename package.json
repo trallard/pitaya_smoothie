@@ -1,7 +1,7 @@
 {
   "name": "pitaya-smoothie",
   "displayName": "Pitaya smoothie",
-  "description": "Dark, light and high contrast editor themes with handpicked colours, heavily inspired by the ultraviolet colour (colour of the year 2018) and Outrun aesthetics. Designed with contrast and accessibility for colourblindness in mind.",
+  "description": "Dark, light and high contrast editor themes (one with green accents instead of pink) with handpicked colours, heavily inspired by the ultraviolet colour (colour of the year 2018) and Outrun aesthetics. Designed with contrast and accessibility for colourblindness in mind.",
   "version": "3.0.0",
   "publisher": "trallard",
   "author": {
@@ -79,6 +79,16 @@
         "label": "Pitaya neon (High contrast, no italics)",
         "uiTheme": "hc-black",
         "path": "./themes/Pitaya-neon-color-theme-noitalic.json"
+      },
+      {
+        "label": "Pitaya neon spring (High contrast)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-spring-color-theme.json"
+      },
+      {
+        "label": "Pitaya neon spring (High contrast, no italics)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-spring-color-theme-noitalic.json"
       }
     ]
   }

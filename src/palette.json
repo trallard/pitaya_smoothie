@@ -18,7 +18,7 @@
     "brightWhite": "text",
     "foreground": "text",
     "background": "base",
-    "cursor": "hotPink",
+    "cursor": "accent",
     "cursorText": "base",
     "selectionBackground": "surface1",
     "selectionForeground": "text"
@@ -61,7 +61,9 @@
       "editor": {
         "comments": "#8786AC",
         "lineNumbers": "comments",
-        "parameters": "#ACC3FF"
+        "parameters": "#ACC3FF",
+        "accent": "hotPink",
+        "keywords": "hotPink"
       },
       "brights": {
         "brightRed": "#FE8E9D",
@@ -109,7 +111,9 @@
       "editor": {
         "comments": "#8C8BB7",
         "lineNumbers": "comments",
-        "parameters": "#B9CAF7"
+        "parameters": "#B9CAF7",
+        "accent": "hotPink",
+        "keywords": "hotPink"
       },
       "brights": {
         "brightRed": "#FF9EAB",
@@ -157,7 +161,9 @@
       "editor": {
         "comments": "subtext0",
         "lineNumbers": "overlay2",
-        "parameters": "#2D3E79"
+        "parameters": "#2D3E79",
+        "accent": "hotPink",
+        "keywords": "hotPink"
       },
       "brights": {
         "brightRed": "#9B0239",
@@ -201,10 +207,20 @@
         "comments": "#9594BA",
         "parameters": "#A7BFFF",
         "contrastBorder": "overlay0",
-        "contrastActiveBorder": "hotPink"
+        "contrastActiveBorder": "accent"
       },
       "brights": {
         "brightRed": "#FE98A5"
+      }
+    },
+    "hcSpring": {
+      "label": "Pitaya neon spring (High contrast)",
+      "uiTheme": "hc-black",
+      "file": "Pitaya-neon-spring",
+      "extends": "hc",
+      "editor": {
+        "accent": "spring",
+        "keywords": "mediumPurple"
       }
     }
   }

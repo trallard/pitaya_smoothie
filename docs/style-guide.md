@@ -34,10 +34,12 @@ This guide says which colour goes where.
 | Blend | Dark | Softer neon, halfway to pastel, on a slightly lighter ultraviolet |
 | Vibrant | Dark | The original theme: neon on deep ultraviolet |
 | High Contrast | Dark (VS Code `hc-black`) | Everything at 7:1 or more, with borders around every region |
+| High Contrast Spring | Dark (VS Code `hc-black`) | High Contrast with a green accent instead of pink |
 | Light | Light | Deep inks on a pale lilac page |
 
 Published names: Pitaya smoothie (unchanged), Pitaya sorbet (Soft dark),
-Pitaya milkshake (Light), Pitaya neon (High contrast).
+Pitaya milkshake (Light), Pitaya neon (High contrast),
+Pitaya neon spring (High contrast).
 
 ## Palette
 
@@ -241,6 +243,14 @@ High Contrast has no tints here: the gutter arrow marks the line.
   the active tab and focus use Hot Pink (`contrastActiveBorder`).
   Selected text is Text on Surface 2 (8.9:1), as VS Code cannot outline a selection.
   Orchid and Crimson are lightened so they reach 7.5:1.
+- **High Contrast Spring:** High Contrast for people who would rather not have pink.
+  Spring (11.7:1) takes every UI job Hot Pink has elsewhere:
+  cursor, focus and active borders (`contrastActiveBorder`), search matches,
+  matching brackets, the dragged scrollbar and Markdown list markers.
+  Control keywords use Medium Purple, italic, so they stay apart from declarations by style.
+  Strings stay Topaz, so Spring is not used for any other syntax.
+  In `palette.json` these come from the `accent` and `keywords` names,
+  which are Hot Pink in every other variant.
 - **Light:** comments use Subtext 0 and line numbers Overlay 2.
   Yellow is a dark olive and Marigold an ochre brown here;
   they are far enough apart (ΔE 0.065).

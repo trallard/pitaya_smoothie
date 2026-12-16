@@ -3,7 +3,7 @@
 import { channels, contrast, oklch } from "./colour.mjs";
 
 const NAMES = { error: "Crimson", warning: "Marigold", success: "Topaz", info: "Sapphire" };
-const STYLE_GUIDE_NAMES = { vibrant: "Vibrant", blend: "Blend", light: "Light", hc: "High Contrast" };
+const STYLE_GUIDE_NAMES = { vibrant: "Vibrant", blend: "Blend", light: "Light", hc: "High Contrast", hcSpring: "High Contrast Spring" };
 
 // "lilacLavender" -> "Lilac Lavender", "surface0" -> "Surface 0"
 const words = (key) => key.replace(/([A-Z]|\d)/g, " $1");
@@ -14,7 +14,7 @@ const sentence = (key) => title(key).replace(/ [A-Z]/g, (c) => c.toLowerCase());
 
 const INTRO = `# Pitaya Smoothie colour reference
 
-Every colour in the four variants, in hex, RGB and OKLCH.
+Every colour in the five variants, in hex, RGB and OKLCH.
 The [style guide](./style-guide.md) says which colour goes where.
 
 - **Hex** works almost everywhere (VS Code, terminals, design tools).
@@ -70,6 +70,7 @@ const SITE_VARIANTS = [
   ["blend", "blend", "Sorbet"],
   ["vibrant", "vibrant", "Smoothie"],
   ["hc", "high-contrast", "Neon"],
+  ["hcSpring", "neon-spring", "Neon spring"],
   ["light", "light", "Milkshake"],
 ];
 
@@ -84,12 +85,12 @@ const PAGE = {
 // Two are historical: "op" is the string colour and "st" the operator colour.
 const MOCKUP = {
   kw: "mediumPurple", fn: "periwinkle", op: "success", st: "mediumPurple", ty: "yellow",
-  pa: "hotPink", at: "lilacLavender", nu: "salmon", de: "orchid", err: "error", warn: "warning",
+  pa: "keywords", at: "lilacLavender", nu: "salmon", de: "orchid", err: "error", warn: "warning",
   ok: "success", info: "info", cm: "comments", gt: "lineNumbers", param: "parameters",
 };
 
 const ROLES = {
-  hotPink: "keywords",
+  hotPink: "",
   mediumPurple: "declarations, operators",
   spring: "terminal green",
   periwinkle: "functions, built-ins",
@@ -122,6 +123,16 @@ function mockupStyles(variant, id, theme) {
   return `.v-${id}{${css(values)}}`;
 }
 
+// Keywords and the accent (cursor, focus) are Hot Pink, except in Pitaya neon spring
+function roles(variant, key, role) {
+  const { editor, accents } = variant;
+  const extra = [
+    accents[key] === editor.keywords && "keywords",
+    accents[key] === editor.accent && "cursor, focus",
+  ].filter(Boolean);
+  return [...extra, role].filter(Boolean).join(", ") || "not used";
+}
+
 function palette(variant, id) {
   const chip = (name, role, hex) =>
     `<button type="button" class="chip" data-hex="${hex}"><i class="sr">Copy </i>` +
@@ -135,7 +146,7 @@ function palette(variant, id) {
     `<div class="pgroup"><h3>${heading}</h3><div class="${className}">\n${items.join("\n")}\n</div></div>`;
   return [
     `<div class="pal v-${id}" data-for="${id}"${id === "vibrant" ? "" : " hidden"}>`,
-    group("Syntax", "chips", Object.entries(ROLES).map(([k, role]) => chip(title(k), role, variant.accents[k]))),
+    group("Syntax", "chips", Object.entries(ROLES).map(([k, role]) => chip(title(k), roles(variant, k, role), variant.accents[k]))),
     group("Semantic", "chips", Object.entries(SEMANTIC_ROLES).map(([k, role]) => chip(NAMES[k], role, variant.semantic[k]))),
     group("Terminal", "ansi", ANSI_KEYS.map((k) => small(words(k).toLowerCase(), variant.ansi[k]))),
     group("Neutrals", "neu", Object.entries(variant.neutrals).map(([k, hex]) => small(title(k), hex))),

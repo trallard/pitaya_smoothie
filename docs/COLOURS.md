@@ -2,7 +2,7 @@
 
 # Pitaya Smoothie colour reference
 
-Every colour in the four variants, in hex, RGB and OKLCH.
+Every colour in the five variants, in hex, RGB and OKLCH.
 The [style guide](./style-guide.md) says which colour goes where.
 
 - **Hex** works almost everywhere (VS Code, terminals, design tools).
@@ -48,6 +48,8 @@ The same values, machine-readable, are in [`palette.generated.json`](../palette.
 | Comments | `#8786AC` | `rgb(135 134 172)` | `oklch(63.47% 0.0566 285.87)` |
 | Line numbers | `#8786AC` | `rgb(135 134 172)` | `oklch(63.47% 0.0566 285.87)` |
 | Parameters | `#ACC3FF` | `rgb(172 195 255)` | `oklch(82.14% 0.0886 268.18)` |
+| Accent | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
+| Keywords | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
 
 ### Neutrals
 
@@ -145,6 +147,8 @@ VS Code values, in hex with alpha:
 | Comments | `#8C8BB7` | `rgb(140 139 183)` | `oklch(65.37% 0.0651 285.49)` |
 | Line numbers | `#8C8BB7` | `rgb(140 139 183)` | `oklch(65.37% 0.0651 285.49)` |
 | Parameters | `#B9CAF7` | `rgb(185 202 247)` | `oklch(84.13% 0.0659 268.75)` |
+| Accent | `#F488C1` | `rgb(244 136 193)` | `oklch(76.01% 0.1465 348.25)` |
+| Keywords | `#F488C1` | `rgb(244 136 193)` | `oklch(76.01% 0.1465 348.25)` |
 
 ### Neutrals
 
@@ -242,6 +246,8 @@ VS Code values, in hex with alpha:
 | Comments | `#4D3C90` | `rgb(77 60 144)` | `oklch(42.08% 0.1331 288.66)` |
 | Line numbers | `#6E5EBD` | `rgb(110 94 189)` | `oklch(54.33% 0.1436 288.41)` |
 | Parameters | `#2D3E79` | `rgb(45 62 121)` | `oklch(38.23% 0.1024 269.05)` |
+| Accent | `#962B6A` | `rgb(150 43 106)` | `oklch(47.29% 0.1558 348.49)` |
+| Keywords | `#962B6A` | `rgb(150 43 106)` | `oklch(47.29% 0.1558 348.49)` |
 
 ### Neutrals
 
@@ -339,6 +345,8 @@ VS Code values, in hex with alpha:
 | Comments | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
 | Line numbers | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
 | Parameters | `#A7BFFF` | `rgb(167 191 255)` | `oklch(81.00% 0.0947 268.38)` |
+| Accent | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
+| Keywords | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
 | Contrast border | `#887CD4` | `rgb(136 124 212)` | `oklch(63.48% 0.1298 288.39)` |
 | Contrast active border | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
 
@@ -401,6 +409,107 @@ VS Code values, in hex with alpha:
 | foreground | `#FFFFFF` | `rgb(255 255 255)` | `oklch(100.00% 0.0000 0.00)` |
 | background | `#050214` | `rgb(5 2 20)` | `oklch(11.29% 0.0459 288.93)` |
 | cursor | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
+| cursorText | `#050214` | `rgb(5 2 20)` | `oklch(11.29% 0.0459 288.93)` |
+| selectionBackground | `#2A1F5C` | `rgb(42 31 92)` | `oklch(29.19% 0.1043 286.28)` |
+| selectionForeground | `#FFFFFF` | `rgb(255 255 255)` | `oklch(100.00% 0.0000 0.00)` |
+
+## High Contrast Spring · Pitaya neon spring (High contrast)
+
+`uiTheme: hc-black` · Base `#050214`
+
+### Accents
+
+| Name | Hex | RGB | OKLCH |
+|---|---|---|---|
+| Medium Purple | `#B585FE` | `rgb(181 133 254)` | `oklch(71.37% 0.1751 300.33)` |
+| Periwinkle | `#83A3FE` | `rgb(131 163 254)` | `oklch(72.99% 0.1373 268.21)` |
+| Spring | `#60DC7A` | `rgb(96 220 122)` | `oklch(80.09% 0.1759 148.09)` |
+| Yellow | `#DEC448` | `rgb(222 196 72)` | `oklch(82.02% 0.1427 97.22)` |
+| Hot Pink | `#F770BB` | `rgb(247 112 187)` | `oklch(72.84% 0.1836 348.14)` |
+| Lilac Lavender | `#C598E7` | `rgb(197 152 231)` | `oklch(74.98% 0.1203 309.79)` |
+| Salmon | `#ED9C8D` | `rgb(237 156 141)` | `oklch(76.97% 0.1002 30.98)` |
+| Orchid | `#E06FF1` | `rgb(224 111 241)` | `oklch(72.11% 0.2106 322.25)` |
+
+### Semantic
+
+| Name | Hex | RGB | OKLCH |
+|---|---|---|---|
+| Crimson (error) | `#FE6D86` | `rgb(254 109 134)` | `oklch(71.84% 0.1773 12.12)` |
+| Marigold (warning) | `#FB9607` | `rgb(251 150 7)` | `oklch(76.20% 0.1711 64.01)` |
+| Topaz (success) | `#21C4C7` | `rgb(33 196 199)` | `oklch(74.62% 0.1221 196.88)` |
+| Sapphire (info) | `#5D9EFE` | `rgb(93 158 254)` | `oklch(69.97% 0.1566 258.06)` |
+
+### Editor
+
+| Name | Hex | RGB | OKLCH |
+|---|---|---|---|
+| Comments | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
+| Line numbers | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
+| Parameters | `#A7BFFF` | `rgb(167 191 255)` | `oklch(81.00% 0.0947 268.38)` |
+| Accent | `#60DC7A` | `rgb(96 220 122)` | `oklch(80.09% 0.1759 148.09)` |
+| Keywords | `#B585FE` | `rgb(181 133 254)` | `oklch(71.37% 0.1751 300.33)` |
+| Contrast border | `#887CD4` | `rgb(136 124 212)` | `oklch(63.48% 0.1298 288.39)` |
+| Contrast active border | `#60DC7A` | `rgb(96 220 122)` | `oklch(80.09% 0.1759 148.09)` |
+
+### Neutrals
+
+| Name | Hex | RGB | OKLCH |
+|---|---|---|---|
+| Text | `#FFFFFF` | `rgb(255 255 255)` | `oklch(100.00% 0.0000 0.00)` |
+| Subtext 1 | `#E9E8FB` | `rgb(233 232 251)` | `oklch(93.74% 0.0255 288.32)` |
+| Subtext 0 | `#CFCCF6` | `rgb(207 204 246)` | `oklch(86.12% 0.0579 288.39)` |
+| Overlay 2 | `#ABA4E9` | `rgb(171 164 233)` | `oklch(75.01% 0.0985 288.43)` |
+| Overlay 1 | `#9A92E0` | `rgb(154 146 224)` | `oklch(69.76% 0.1131 287.79)` |
+| Overlay 0 | `#887CD4` | `rgb(136 124 212)` | `oklch(63.48% 0.1298 288.39)` |
+| Surface 2 | `#4C3C8F` | `rgb(76 60 143)` | `oklch(41.91% 0.1317 288.23)` |
+| Surface 1 | `#2A1F5C` | `rgb(42 31 92)` | `oklch(29.19% 0.1043 286.28)` |
+| Surface 0 | `#1A123D` | `rgb(26 18 61)` | `oklch(22.21% 0.0788 286.65)` |
+| Base | `#050214` | `rgb(5 2 20)` | `oklch(11.29% 0.0459 288.93)` |
+| Mantle | `#000000` | `rgb(0 0 0)` | `oklch(0.00% 0.0000 0.00)` |
+| Crust | `#000000` | `rgb(0 0 0)` | `oklch(0.00% 0.0000 0.00)` |
+
+### Diff
+
+VS Code values, in hex with alpha:
+
+| Key | Value |
+|---|---|
+| `editorGutter.addedBackground` | `#21C4C7A6` |
+| `editorGutter.deletedBackground` | `#FE6D8699` |
+| `editorGutter.modifiedBackground` | `#FB960799` |
+| `minimapGutter.addedBackground` | `#21C4C799` |
+| `minimapGutter.deletedBackground` | `#FE6D8699` |
+| `minimapGutter.modifiedBackground` | `#FB960799` |
+| `diffEditor.insertedLineBackground` | `#05021400` |
+| `diffEditor.removedLineBackground` | `#05021400` |
+| `diffEditor.insertedTextBackground` | `#21C4C700` |
+| `diffEditor.removedTextBackground` | `#FE6D8600` |
+| `diffEditor.insertedTextBorder` | `#21C4C7A6` |
+| `diffEditor.removedTextBorder` | `#FE6D86A6` |
+
+### Terminal (ANSI)
+
+| Name | Hex | RGB | OKLCH |
+|---|---|---|---|
+| black | `#2A1F5C` | `rgb(42 31 92)` | `oklch(29.19% 0.1043 286.28)` |
+| red | `#FE6D86` | `rgb(254 109 134)` | `oklch(71.84% 0.1773 12.12)` |
+| green | `#60DC7A` | `rgb(96 220 122)` | `oklch(80.09% 0.1759 148.09)` |
+| yellow | `#FB9607` | `rgb(251 150 7)` | `oklch(76.20% 0.1711 64.01)` |
+| blue | `#83A3FE` | `rgb(131 163 254)` | `oklch(72.99% 0.1373 268.21)` |
+| magenta | `#B585FE` | `rgb(181 133 254)` | `oklch(71.37% 0.1751 300.33)` |
+| cyan | `#21C4C7` | `rgb(33 196 199)` | `oklch(74.62% 0.1221 196.88)` |
+| white | `#E9E8FB` | `rgb(233 232 251)` | `oklch(93.74% 0.0255 288.32)` |
+| brightBlack | `#9594BA` | `rgb(149 148 186)` | `oklch(68.08% 0.0556 286.03)` |
+| brightRed | `#FE98A5` | `rgb(254 152 165)` | `oklch(78.86% 0.1228 12.06)` |
+| brightGreen | `#79F490` | `rgb(121 244 144)` | `oklch(87.22% 0.1764 147.98)` |
+| brightYellow | `#FEB772` | `rgb(254 183 114)` | `oklch(83.19% 0.1190 64.13)` |
+| brightBlue | `#A2BCFE` | `rgb(162 188 254)` | `oklch(80.02% 0.0984 267.59)` |
+| brightMagenta | `#C6A5FF` | `rgb(198 165 255)` | `oklch(78.45% 0.1293 300.31)` |
+| brightCyan | `#47DBDE` | `rgb(71 219 222)` | `oklch(81.65% 0.1219 197.02)` |
+| brightWhite | `#FFFFFF` | `rgb(255 255 255)` | `oklch(100.00% 0.0000 0.00)` |
+| foreground | `#FFFFFF` | `rgb(255 255 255)` | `oklch(100.00% 0.0000 0.00)` |
+| background | `#050214` | `rgb(5 2 20)` | `oklch(11.29% 0.0459 288.93)` |
+| cursor | `#60DC7A` | `rgb(96 220 122)` | `oklch(80.09% 0.1759 148.09)` |
 | cursorText | `#050214` | `rgb(5 2 20)` | `oklch(11.29% 0.0459 288.93)` |
 | selectionBackground | `#2A1F5C` | `rgb(42 31 92)` | `oklch(29.19% 0.1043 286.28)` |
 | selectionForeground | `#FFFFFF` | `rgb(255 255 255)` | `oklch(100.00% 0.0000 0.00)` |

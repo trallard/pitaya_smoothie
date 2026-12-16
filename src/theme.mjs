@@ -7,7 +7,7 @@ const NONE = "base 0%"; // Fully transparent. A missing key would get VS Code's 
 
 export const ui = {
   // General
-  focusBorder: "hotPink",
+  focusBorder: "accent",
   foreground: "text",
   descriptionForeground: "subtext1",
   errorForeground: "error",
@@ -15,7 +15,7 @@ export const ui = {
   "selection.background": "surface1",
   "widget.shadow": "crust 60%",
   "scrollbar.shadow": "crust 60%",
-  "progressBar.background": "hotPink",
+  "progressBar.background": "accent",
   "badge.background": "success",
   "badge.foreground": "base",
 
@@ -152,7 +152,7 @@ export const ui = {
   // Editor
   "editor.background": "base",
   "editor.foreground": "text",
-  "editorCursor.foreground": "hotPink",
+  "editorCursor.foreground": "accent",
   "editorLineNumber.foreground": "lineNumbers",
   "editorLineNumber.activeForeground": "success",
   "editor.lineHighlightBackground": "surface0 50%",
@@ -166,8 +166,8 @@ export const ui = {
   "editor.wordHighlightBorder": "overlay1",
   "editor.wordHighlightStrongBackground": NONE,
   "editor.wordHighlightStrongBorder": "overlay2",
-  "editor.findMatchBackground": "hotPink 7%",
-  "editor.findMatchBorder": "hotPink",
+  "editor.findMatchBackground": "accent 7%",
+  "editor.findMatchBorder": "accent",
   "editor.findMatchHighlightBackground": "mediumPurple 7%",
   "editor.findMatchHighlightBorder": "mediumPurple",
   "editor.findRangeHighlightBackground": "surface0 50%",
@@ -189,7 +189,7 @@ export const ui = {
   "editorLightBulb.foreground": "success",
   "editorLightBulbAutoFix.foreground": "salmon",
   "editorBracketMatch.background": NONE,
-  "editorBracketMatch.border": "hotPink 65%",
+  "editorBracketMatch.border": "accent 65%",
   "editorBracketHighlight.foreground1": "mediumPurple",
   "editorBracketHighlight.foreground2": "yellow",
   "editorBracketHighlight.foreground3": "orchid",
@@ -215,7 +215,7 @@ export const ui = {
   "editorGutter.addedBackground": "success 65%",
   "editorGutter.deletedBackground": "error 60%",
   "editorGutter.modifiedBackground": "warning 60%",
-  "editorGutter.foldingControlForeground": "hotPink",
+  "editorGutter.foldingControlForeground": "accent",
   "minimap.findMatchHighlight": "mediumPurple",
   "minimap.selectionHighlight": "overlay2",
   "minimap.errorHighlight": "error 60%",
@@ -236,7 +236,7 @@ export const ui = {
   "editorOverviewRuler.commonContentForeground": "subtext0 60%",
   "scrollbarSlider.background": "overlay2 80%",
   "scrollbarSlider.hoverBackground": "overlay2",
-  "scrollbarSlider.activeBackground": "hotPink",
+  "scrollbarSlider.activeBackground": "accent",
 
   // Widgets over the editor
   "editorWidget.background": "mantle",
@@ -247,7 +247,7 @@ export const ui = {
   "editorSuggestWidget.background": "mantle",
   "editorSuggestWidget.border": "overlay1",
   "editorSuggestWidget.foreground": "text",
-  "editorSuggestWidget.highlightForeground": "hotPink",
+  "editorSuggestWidget.highlightForeground": "accent",
   "editorSuggestWidget.selectedBackground": "surface0",
 
   // Diffs, merges, git
@@ -336,7 +336,7 @@ export const exceptions = {
       "settings.dropdownBorder", "settings.numberInputBorder", "settings.textInputBorder",
       "sideBarSectionHeader.border", "statusBar.border", "tab.border",
     ]),
-    ...all("hotPink", [
+    ...all("accent", [
       "activityBar.activeBorder", "inputOption.activeBorder",
       "modernActivityBarItem.activeForeground", "notebook.focusedCellBorder",
       "notebook.selectedCellBorder", "panelTitle.activeBorder", "tab.activeBorderTop",
@@ -376,7 +376,7 @@ export const syntax = [
   ["Numbers, constants and escapes", "salmon", "", [
     "constant", "support.constant", "keyword.other.unit", "variable.other.enummember",
   ]],
-  ["Control keywords", "hotPink", "italic", [
+  ["Control keywords", "keywords", "italic", [
     "keyword", "storage.modifier", "punctuation.definition.keyword",
     // Operators that are words, such as new, typeof and Python's not
     "keyword.operator.new", "keyword.operator.expression", "keyword.operator.word",
@@ -420,7 +420,7 @@ export const syntax = [
   ["Headings", "periwinkle", "bold", ["markup.heading", "entity.name.section"]],
   ["Bold", "yellow", "bold", ["markup.bold"]],
   ["Italic", "mediumPurple", "italic", ["markup.italic"]],
-  ["List markers", "hotPink", "", ["punctuation.definition.list"]],
+  ["List markers", "accent", "", ["punctuation.definition.list"]],
   ["Quotes", "subtext0", "italic", ["markup.quote"]],
   ["Inline code and link targets", "subtext0", "", [
     "markup.inline.raw", "markup.raw", "markup.underline.link",
