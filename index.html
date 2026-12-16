@@ -198,6 +198,16 @@ footer{margin-top:88px;border-top:1px solid var(--line);padding-block:28px 56px;
 footer a{display:inline-block;padding-block:4px}
 footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.ports{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px;padding:0;list-style:none}
+@media(max-width:980px){.ports{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.ports{grid-template-columns:minmax(0,1fr)}}
+.port{display:flex;flex-direction:column;gap:10px;padding:20px;border-radius:14px;background:var(--deep);box-shadow:inset 0 0 0 1px var(--line);min-width:0}
+.port h3{font-weight:400;font-size:20px;line-height:1.2}
+.port p{margin:0;color:var(--soft);font-size:15px}
+.port .apps{color:var(--muted);font-size:14px}
+.port code{font:500 13px var(--mono);background:var(--night);padding:2px 7px;border-radius:5px;box-shadow:inset 0 0 0 1px var(--line2);color:var(--ink);overflow-wrap:anywhere}
+.port .go{margin-top:auto;padding-top:6px;font-weight:600}
+caption{caption-side:top;text-align:left;color:var(--soft);font-size:14px;padding-bottom:10px}
 </style>
 </head>
 <body>
@@ -256,12 +266,15 @@ footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
 <section>
   <div class="wrap two">
     <div>
-      <h2 style="margin:0 0 18px">Even brightness, real contrast</h2>
+      <h2 style="margin:0 0 18px">Even brightness, accessible contrast</h2>
       <p>The accent and semantic colours sit in a narrow band of perceptual lightness, measured in OKLCH, so none of them jumps out of the page and your eyes don't have to keep adjusting. Comments and parameters sit outside that band, to set them apart.</p>
       <p>Code and comments clear at least 4.5:1 against their background, the WCAG AA level for text. Neon and Neon spring, the high contrast variants, clear 7:1, the AAA level, and add borders around panels, tabs and the current line. This is checked every time the themes are built. The one exception is comments inside selected text.</p>
       <p>Errors, warnings and info each have a colour kept for them. The blues for info and functions are close, so look for the icon or underline too.</p>
+      <p>Code and comments clear at least 4.5:1 against their background, the WCAG AA level for text. Neon, the high contrast variant, clears 7:1, the AAA level, and adds borders around panels, tabs and the current line. This is checked every time the themes are built. The one exception is comments inside selected text.</p>
+      <p>Errors, warnings and info each have a semantic colour kept for them. 
+        The blues for info and functions are close, so look for the icon or underline too.</p>
     </div>
-    <div class="tbl" tabindex="0" role="region" aria-label="Contrast of each variant"><table><thead><tr><th scope="col">Variant</th><th scope="col">Base</th><th scope="col">Lowest</th><th scope="col">Highest</th><th scope="col">Lightness</th></tr></thead><tbody><!-- build:contrast-table -->
+    <div class="tbl" tabindex="0" role="region" aria-labelledby="contrast-caption"><table><caption id="contrast-caption">The lowest and highest contrast of the code and comment colours against each variant's Base, and the range of OKLCH lightness of its accent and semantic colours, from 0 (black) to 1 (white).</caption><thead><tr><th scope="col">Variant</th><th scope="col">Base</th><th scope="col">Lowest</th><th scope="col">Highest</th><th scope="col">Lightness</th></tr></thead><tbody><!-- build:contrast-table -->
 <tr><th scope="row">Sorbet</th><td>#201744</td><td>5.1:1</td><td>10.3:1</td><td>0.73 to 0.83</td></tr>
 <tr><th scope="row">Smoothie</th><td>#181036</td><td>5.2:1</td><td>10.4:1</td><td>0.70 to 0.82</td></tr>
 <tr><th scope="row">Neon</th><td>#050214</td><td>7.0:1</td><td>11.8:1</td><td>0.70 to 0.82</td></tr>
@@ -296,6 +309,39 @@ footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
       <li><span>Select <b>Install</b>.</span></li>
       <li><span>Open <span class="k2">Preferences: Color Theme</span> and choose <b>Pitaya smoothie</b>, <b>Pitaya sorbet (Soft dark)</b>, <b>Pitaya milkshake (Light)</b>, <b>Pitaya neon (High contrast)</b> or <b>Pitaya neon spring (High contrast)</b>.</span></li>
     </ol>
+  </div>
+</section>
+
+<section id="ports">
+  <div class="wrap">
+    <h2 style="margin:0 0 18px">Pitaya Smoothie everywhere</h2>
+    <p class="lead">Take the same colours beyond VS Code: to your terminal, your editor, your notebooks and your docs.</p>
+    <ul class="ports">
+      <li class="port">
+        <h3>Terminals</h3>
+        <p class="apps">iTerm2, Ghostty, Warp, Windows Terminal and Alacritty</p>
+        <p>All four variants, ready to import. Each terminal has its own folder and install steps.</p>
+        <a class="go" href="https://github.com/trallard/pitaya-smoothie-terminals" target="_blank" rel="noopener">Get the terminal themes</a>
+      </li>
+      <li class="port">
+        <h3>Zed</h3>
+        <p class="apps">Zed editor</p>
+        <p>All four variants, with and without italics. Install it as a dev extension with <code>zed: install dev extension</code>.</p>
+        <a class="go" href="https://github.com/trallard/pitaya-smoothie-zed" target="_blank" rel="noopener">Get the Zed themes</a>
+      </li>
+      <li class="port">
+        <h3>JupyterLab</h3>
+        <p class="apps">Part of JupyterLab Accessible Themes</p>
+        <p>Install with <code>pip install jupyterlab-accessible-themes</code>, then pick Pitaya Smoothie under Settings, Theme.</p>
+        <a class="go" href="https://github.com/Quansight-Labs/jupyterlab-accessible-themes" target="_blank" rel="noopener">Get the JupyterLab theme</a>
+      </li>
+      <li class="port">
+        <h3>Pygments</h3>
+        <p class="apps">Code blocks in Sphinx, MkDocs and other docs sites</p>
+        <p>Install with <code>pip install accessible-pygments</code> and use the <code>pitaya-smoothie</code> style.</p>
+        <a class="go" href="https://github.com/Quansight-Labs/accessible-pygments" target="_blank" rel="noopener">Get the Pygments style</a>
+      </li>
+    </ul>
   </div>
 </section>
 
@@ -560,7 +606,7 @@ footer .wrap{display:flex;align-items:baseline;justify-content:space-between;gap
 </section>
 </main>
 
-<footer><div class="wrap"><span>Pitaya Smoothie by Tania Allard</span><span><a href="https://github.com/trallard/pitaya_smoothie" target="_blank" rel="noopener">GitHub</a> · <a href="https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie" target="_blank" rel="noopener">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/trallard/pitaya-smoothie" target="_blank" rel="noopener">Open VSX</a></span></div></footer>
+<footer><div class="wrap"><span>Pitaya Smoothie by Tania Allard</span><span><a href="https://github.com/trallard/pitaya_smoothie" target="_blank" rel="noopener">GitHub</a> · <a href="https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie" target="_blank" rel="noopener">VS Code Marketplace</a> · <a href="https://open-vsx.org/extension/trallard/pitaya-smoothie" target="_blank" rel="noopener">Open VSX</a> · <a href="#ports">Other apps</a></span></div></footer>
 
 <p class="toast" role="status"></p>
 
