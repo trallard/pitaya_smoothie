@@ -37,7 +37,7 @@
 
 ## 🍧 Themes
 
-There are four themes, and each one also comes without italics.
+There are five themes, and each one also comes without italics.
 
 | Theme | Best for |
 |---|---|
@@ -45,6 +45,7 @@ There are four themes, and each one also comes without italics.
 | **Pitaya sorbet** (Soft dark) | A lighter background and softer colours |
 | **Pitaya milkshake** (Light) | Bright rooms, or if you prefer light themes |
 | **Pitaya neon** (High contrast) | Maximum contrast, with borders around each area |
+| **Pitaya neon spring** (High contrast) | Pitaya neon with a green accent instead of pink |
 
 ### Pitaya smoothie
 
@@ -129,7 +130,7 @@ To use it, install the font and add this to your `settings.json`:
 ### Colour contrast
 
 Code and comments meet the [WCAG AA contrast level](https://www.w3.org/TR/WCAG22/#contrast-minimum) (4.5:1) in every theme,
-and the [AAA level](https://www.w3.org/TR/WCAG22/#contrast-enhanced) (7:1) in Pitaya neon.
+and the [AAA level](https://www.w3.org/TR/WCAG22/#contrast-enhanced) (7:1) in Pitaya neon and Pitaya neon spring.
 This is checked every time the themes are built.
 The one exception is comments inside selected text.
 
