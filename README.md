@@ -66,6 +66,10 @@ There are five themes, and each one also comes without italics.
 
 ![Python code in Pitaya neon, the high contrast theme](./images/demos/neon.png)
 
+### Pitaya neon spring
+
+![Python code in Pitaya neon spring, the high contrast theme with green accents](./images/demos/neon-spring.png)
+
 ## 📦 Installation
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard).
