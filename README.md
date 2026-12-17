@@ -9,6 +9,7 @@
 <br>
 
 ![License badge - BSD-3 clause](https://img.shields.io/badge/License-BSD%203--Clause-gray.svg?colorA=261C50&colorB=7364C2&style=flat.svg)
+[![Version on the VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/trallard.pitaya-smoothie?labelColor=261C50&color=7364C2&label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
 [![Version on Open VSX](https://img.shields.io/open-vsx/v/trallard/pitaya-smoothie?labelColor=261C50&color=7364C2)](https://open-vsx.org/extension/trallard/pitaya-smoothie)
 
 ![Publish release badge](https://github.com/trallard/pitaya_smoothie/actions/workflows/publish-extension.yml/badge.svg)
@@ -34,6 +35,8 @@
  </tr>
  <tr><td><sup> Follow Tania's #FOSS work on GitHub <a href='https://github.com/trallard'>@trallard</a> — Say Hi on Twitter <a href="https://twitter.com/ixek/">@ixek</a></sup></td><td align='center'> <a target="_blank" href='https://bitsandchips.me/'>👋 </a></td></tr>
 </table>
+
+See every theme and its colours on [the website](https://trallard.github.io/pitaya_smoothie/).
 
 ## 🍧 Themes
 
@@ -67,6 +70,8 @@ There are five themes, and each one also comes without italics.
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard).
 1. Open the Extensions side bar and search for `Pitaya Smoothie`.
+   It is on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
+   and on [Open VSX](https://open-vsx.org/extension/trallard/pitaya-smoothie), for editors such as VSCodium.
 1. Click **Install**.
 1. Open the Command Palette, run **Preferences: Color Theme** and choose one of the Pitaya themes.
    The ones without italics say "no italics" in their name.
@@ -227,6 +232,11 @@ and check out our [contributing guidelines](./CONTRIBUTING.md) for more informat
 - **Terminals:** iTerm2, Ghostty, Warp, Windows Terminal and Alacritty themes in
   [pitaya-smoothie-terminals](https://github.com/trallard/pitaya-smoothie-terminals).
 - **Zed:** [pitaya-smoothie-zed](https://github.com/trallard/pitaya-smoothie-zed).
+- **JupyterLab:** part of [JupyterLab Accessible Themes](https://github.com/Quansight-Labs/jupyterlab-accessible-themes).
+  Install it with `pip install jupyterlab-accessible-themes`, then pick Pitaya Smoothie under **Settings**, **Theme**.
+- **Pygments:** for code blocks in Sphinx, MkDocs and other docs sites, in
+  [accessible-pygments](https://github.com/Quansight-Labs/accessible-pygments).
+  Install it with `pip install accessible-pygments` and use the `pitaya-smoothie` style.
 - **Matplotlib:** [light and dark styles for your plots](https://github.com/dhaitz/matplotlib-stylesheets),
   developed by [@dhaitz](https://github.com/dhaitz).
 - **Slack:** go to **Preferences**, then **Themes**, and paste these colours.
@@ -246,4 +256,4 @@ and we'll add a link to your port and add you to our contributors list ✨💜
 ## 🙏 Attributions
 
 - The logo font is Attractype Reborn from [Garisman Studio](https://befonts.com/designer/garisman-studio).
-- Deeply inspired and guided by Sarah Dresner's Night Owl and [this fantastic guide they wrote](https://css-tricks.com/creating-a-vs-code-theme/).
+- Deeply inspired and guided by Sarah Drasner's [Night Owl](https://github.com/sdras/night-owl-vscode-theme) and [this fantastic guide they wrote](https://css-tricks.com/creating-a-vs-code-theme/).

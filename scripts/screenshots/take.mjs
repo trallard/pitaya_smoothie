@@ -13,6 +13,7 @@ const themes = {
   sorbet: "Pitaya sorbet (Soft dark)",
   milkshake: "Pitaya milkshake (Light)",
   neon: "Pitaya neon (High contrast)",
+  "neon-spring": "Pitaya neon spring (High contrast)",
 };
 
 // [image name, theme, file, simulated colour blindness]
