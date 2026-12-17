@@ -246,4 +246,4 @@ and we'll add a link to your port and add you to our contributors list ✨💜
 ## 🙏 Attributions
 
 - The logo font is Attractype Reborn from [Garisman Studio](https://befonts.com/designer/garisman-studio).
-- Deeply inspired and guided by Sarah Dresner's Night Owl and [this fantastic guide they wrote](https://css-tricks.com/creating-a-vs-code-theme/).
+- Deeply inspired and guided by Sarah Drasner's [Night Owl](https://github.com/sdras/night-owl-vscode-theme) and [this fantastic guide they wrote](https://css-tricks.com/creating-a-vs-code-theme/).
