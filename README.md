@@ -232,6 +232,11 @@ and check out our [contributing guidelines](./CONTRIBUTING.md) for more informat
 - **Terminals:** iTerm2, Ghostty, Warp, Windows Terminal and Alacritty themes in
   [pitaya-smoothie-terminals](https://github.com/trallard/pitaya-smoothie-terminals).
 - **Zed:** [pitaya-smoothie-zed](https://github.com/trallard/pitaya-smoothie-zed).
+- **JupyterLab:** part of [JupyterLab Accessible Themes](https://github.com/Quansight-Labs/jupyterlab-accessible-themes).
+  Install it with `pip install jupyterlab-accessible-themes`, then pick Pitaya Smoothie under **Settings**, **Theme**.
+- **Pygments:** for code blocks in Sphinx, MkDocs and other docs sites, in
+  [accessible-pygments](https://github.com/Quansight-Labs/accessible-pygments).
+  Install it with `pip install accessible-pygments` and use the `pitaya-smoothie` style.
 - **Matplotlib:** [light and dark styles for your plots](https://github.com/dhaitz/matplotlib-stylesheets),
   developed by [@dhaitz](https://github.com/dhaitz).
 - **Slack:** go to **Preferences**, then **Themes**, and paste these colours.
