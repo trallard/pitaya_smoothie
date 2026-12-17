@@ -9,6 +9,7 @@
 <br>
 
 ![License badge - BSD-3 clause](https://img.shields.io/badge/License-BSD%203--Clause-gray.svg?colorA=261C50&colorB=7364C2&style=flat.svg)
+[![Version on the VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/trallard.pitaya-smoothie?labelColor=261C50&color=7364C2&label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
 [![Version on Open VSX](https://img.shields.io/open-vsx/v/trallard/pitaya-smoothie?labelColor=261C50&color=7364C2)](https://open-vsx.org/extension/trallard/pitaya-smoothie)
 
 ![Publish release badge](https://github.com/trallard/pitaya_smoothie/actions/workflows/publish-extension.yml/badge.svg)
@@ -34,6 +35,8 @@
  </tr>
  <tr><td><sup> Follow Tania's #FOSS work on GitHub <a href='https://github.com/trallard'>@trallard</a> — Say Hi on Twitter <a href="https://twitter.com/ixek/">@ixek</a></sup></td><td align='center'> <a target="_blank" href='https://bitsandchips.me/'>👋 </a></td></tr>
 </table>
+
+See every theme and its colours on [the website](https://trallard.github.io/pitaya_smoothie/).
 
 ## 🍧 Themes
 
@@ -67,6 +70,8 @@ There are five themes, and each one also comes without italics.
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard).
 1. Open the Extensions side bar and search for `Pitaya Smoothie`.
+   It is on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
+   and on [Open VSX](https://open-vsx.org/extension/trallard/pitaya-smoothie), for editors such as VSCodium.
 1. Click **Install**.
 1. Open the Command Palette, run **Preferences: Color Theme** and choose one of the Pitaya themes.
    The ones without italics say "no italics" in their name.
