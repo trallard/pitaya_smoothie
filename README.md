@@ -215,13 +215,17 @@ code --extensionDevelopmentPath="$PWD"
 ### Screenshots
 
 Retake the screenshots after changing a colour.
-The easiest way is to use a container, so you need Docker running:
+They are taken in a Docker container, so you need Docker Desktop or Colima running,
+but nothing else installed. Build the themes first, then run the script:
 
 ```sh
+node build.mjs
 ./scripts/screenshots/run.sh
 ```
 
-The [screenshots guide](./scripts/screenshots/README.md) explains how to add or change one.
+The new images replace the ones in `images/demos/`.
+The [screenshots guide](./scripts/screenshots/README.md) explains each step,
+what to do when something fails, and how to add or change a screenshot.
 
 ## 💜 Contributing
 
