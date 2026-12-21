@@ -45,8 +45,8 @@ jobs:
       # Both stores get the same file. --skip-duplicate makes it safe to re-run
       # this job if only one of them failed.
       - name: Publish to the VS Code Marketplace 📰
-        run: npx @vscode/vsce publish --oidc --packagePath pitaya-smoothie.vsix --skip-duplicate --oidc
+        run: npx --yes @vscode/vsce@4.1.1 publish --oidc --packagePath pitaya-smoothie.vsix --skip-duplicate
 
       - name: Publish to Open VSX 📰
         if: ${{ !cancelled() && hashFiles('pitaya-smoothie.vsix') != '' }}
-        run: npx ovsx publish --trusted-publishing --packagePath pitaya-smoothie.vsix --skip-duplicate
+        run: npx --yes ovsx@1.5.0 publish --trusted-publishing --packagePath pitaya-smoothie.vsix --skip-duplicate

@@ -40,11 +40,12 @@ Contrast is checked every time the themes are built, so it is a tested property 
 
 ## Capabilities and Constraints
 
-- Four themes, each with and without italics:
+- Five themes, each with and without italics:
   Pitaya smoothie (the original), Pitaya sorbet (Soft dark),
-  Pitaya milkshake (Light) and Pitaya neon (High contrast).
+  Pitaya milkshake (Light), Pitaya neon (High contrast)
+  and Pitaya neon spring (High contrast, with a green accent instead of pink).
 - `src/palette.json` is the only place where colours are written.
-- The style guide calls the variants Vibrant, Blend, Light and High Contrast.
+- The style guide calls the variants Vibrant, Blend, Light, High Contrast and High Contrast Spring.
   Public pages use the Pitaya names.
 - The build uses Node.js with no dependencies.
 - Semantic highlighting is off for now.

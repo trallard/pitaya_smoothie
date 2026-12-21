@@ -26,7 +26,7 @@ All notable changes to the "pitaya-smoothie" extension will be documented in thi
   It keeps its background and its name, so you do not need to change your settings.
   The new palette is smaller and more balanced, so no colour stands out more than the rest,
   and each colour means the same thing in every language.
-- ♿️ Code and comments have a contrast of at least 4.5:1 in every theme, and 7:1 in Pitaya neon.
+- ♿️ Code and comments have a contrast of at least 4.5:1 in every theme, and 7:1 in Pitaya neon and Pitaya neon spring.
   The only exception is comments inside selected text.
 - ♿️ Added and removed lines in diffs have lighter backgrounds, so the code on them is easier to read.
 
