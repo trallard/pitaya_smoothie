@@ -80,15 +80,15 @@ Inside the container, `take.mjs`:
 
 ## The screenshots
 
-| Image | Theme | Demo file |
-|---|---|---|
-| `smoothie.png` | Pitaya smoothie | `python.py` |
-| `sorbet.png` | Pitaya sorbet (Soft dark) | `python.py` |
-| `milkshake.png` | Pitaya milkshake (Light) | `python.py` |
-| `neon.png` | Pitaya neon (High contrast) | `python.py` |
-| `neon-spring.png` | Pitaya neon spring (High contrast) | `python.py` |
-| `react.png`, `R.png`, `cpp.png`, `html.png`, `rust.png`, `markdown.png` | Pitaya smoothie | one file per language |
-| `python-protanopia.png`, `python-deuteranopia.png`, `python-tritanopia.png` | Pitaya smoothie, with simulated colour blindness | `python.py` |
+| Image                                                                       | Theme                                            | Demo file             |
+|-----------------------------------------------------------------------------|--------------------------------------------------|-----------------------|
+| `smoothie.png`                                                              | Pitaya smoothie                                  | `python.py`           |
+| `sorbet.png`                                                                | Pitaya sorbet (Soft dark)                        | `python.py`           |
+| `milkshake.png`                                                             | Pitaya milkshake (Light)                         | `python.py`           |
+| `neon.png`                                                                  | Pitaya neon (High contrast)                      | `python.py`           |
+| `neon-spring.png`                                                           | Pitaya neon spring (High contrast)               | `python.py`           |
+| `react.png`, `R.png`, `cpp.png`, `html.png`, `rust.png`, `markdown.png`     | Pitaya smoothie                                  | one file per language |
+| `python-protanopia.png`, `python-deuteranopia.png`, `python-tritanopia.png` | Pitaya smoothie, with simulated colour blindness | `python.py`           |
 
 ## Add or change a screenshot
 
