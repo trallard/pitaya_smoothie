@@ -1,15 +1,69 @@
-node_modules
-*.vsix
+# Node
+node_modules/
+.npm/
+.eslintcache
+.yarn/
+.pnp.*
+.pnpm-store/
+*.tsbuildinfo
+coverage/
+*.tgz
 
-__pycache__
-*.pyc
+# VS Code extension
+*.vsix
+.vscode/
+.vscode-test/
+.vscode-test-web/
+
+# Python
+__pycache__/
+*.py[cod]
 build/
 dist/
-*.egg-info
-\.vscode/
+*.egg-info/
+.eggs/
+*.whl
+.venv/
+venv/
+.pixi/
+.python-version
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
 
-# Mac
-.DS_Store/
+# Agents: personal settings and local state only.
+# Shared files, such as AGENTS.md, CLAUDE.md and .claude/settings.json, can be committed.
+CLAUDE.local.md
+AGENTS.local.md
+AGENTS.override.md
+.claude/settings.local.json
+.claude/worktrees/
+.claude/agent-memory-local/
+.aider*
+.playwright-mcp/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+
+# Logs
+*.log
+!demo-scripts/log.log
+
+# Operating systems and editors
 .DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
 
+# This project
 demo-scripts/reference.md

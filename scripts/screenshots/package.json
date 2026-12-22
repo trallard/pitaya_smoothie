@@ -1,0 +1,9 @@
+{
+  "name": "pitaya-screenshots",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@vscode/test-web": "0.0.81",
+    "playwright": "1.65.2"
+  }
+}

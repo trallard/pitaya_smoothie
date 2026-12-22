@@ -1,52 +1,95 @@
 {
-    "name": "pitaya-smoothie",
-    "displayName": "Pitaya smoothie",
-    "description": "A dark editor theme with handpicked colours and heavily inspired by the ultraviolet colour (colour of the year 2018) and Outrun aesthetics. A theme with contrast and accessibility for colourblindess in mind.",
-    "version": "2.0.2",
-    "publisher": "trallard",
-    "author": {
-        "name": "Tania Allard"
-    },
-    "license": "SEE LICENSE IN LICENSE.md",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/trallard/pitaya_smoothie"
-    },
-    "keywords": [
-        "Theme",
-        "Dark Theme",
-        "Night Theme",
-        "Pitaya",
-        "Ultraviolet",
-        "Accessible Theme"
-    ],
-    "engines": {
-        "vscode": "^1.30.0"
-    },
-    "categories": [
-        "Themes"
-    ],
-    "icon": "images/logos/logo_full.png",
-    "galleryBanner": {
-        "color": "#181e44",
-        "theme": "dark"
-    },
-    "bugs": {
-        "url": "https://github.com/trallard/pitaya_smoothie/issues"
-    },
-    "homepage": "https://trallard.github.io/pitaya_smoothie/",
-    "contributes": {
-        "themes": [
-            {
-                "label": "Pitaya smoothie",
-                "uiTheme": "vs-dark",
-                "path": "./themes/Pitaya-smoothie-color-theme.json"
-            },
-            {
-                "label": "Pitaya smoothie (No italics)",
-                "uiTheme": "vs-dark",
-                "path": "./themes/Pitaya-smoothie-color-theme-noitalic.json"
-            }
-        ]
-    }
+  "name": "pitaya-smoothie",
+  "displayName": "Pitaya smoothie",
+  "description": "Dark, light and high contrast editor themes (one with green accents instead of pink) with handpicked colours, heavily inspired by the ultraviolet colour (colour of the year 2018) and Outrun aesthetics. Designed with contrast and accessibility for colourblindness in mind.",
+  "version": "3.0.0",
+  "publisher": "trallard",
+  "author": {
+    "name": "Tania Allard"
+  },
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/trallard/pitaya_smoothie"
+  },
+  "keywords": [
+    "Theme",
+    "Dark Theme",
+    "Light Theme",
+    "High contrast Theme",
+    "Night Theme",
+    "Pitaya",
+    "Ultraviolet",
+    "Accessible Theme",
+    "Colorblind friendly"
+  ],
+  "engines": {
+    "vscode": "^1.30.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "icon": "images/logos/logo_full.png",
+  "galleryBanner": {
+    "color": "#181e44",
+    "theme": "dark"
+  },
+  "bugs": {
+    "url": "https://github.com/trallard/pitaya_smoothie/issues"
+  },
+  "homepage": "https://trallard.github.io/pitaya_smoothie/",
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pitaya smoothie",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pitaya-smoothie-color-theme.json"
+      },
+      {
+        "label": "Pitaya smoothie (No italics)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pitaya-smoothie-color-theme-noitalic.json"
+      },
+      {
+        "label": "Pitaya sorbet (Soft dark)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pitaya-sorbet-color-theme.json"
+      },
+      {
+        "label": "Pitaya sorbet (Soft dark, no italics)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pitaya-sorbet-color-theme-noitalic.json"
+      },
+      {
+        "label": "Pitaya milkshake (Light)",
+        "uiTheme": "vs",
+        "path": "./themes/Pitaya-milkshake-color-theme.json"
+      },
+      {
+        "label": "Pitaya milkshake (Light, no italics)",
+        "uiTheme": "vs",
+        "path": "./themes/Pitaya-milkshake-color-theme-noitalic.json"
+      },
+      {
+        "label": "Pitaya neon (High contrast)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-color-theme.json"
+      },
+      {
+        "label": "Pitaya neon (High contrast, no italics)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-color-theme-noitalic.json"
+      },
+      {
+        "label": "Pitaya neon spring (High contrast)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-spring-color-theme.json"
+      },
+      {
+        "label": "Pitaya neon spring (High contrast, no italics)",
+        "uiTheme": "hc-black",
+        "path": "./themes/Pitaya-neon-spring-color-theme-noitalic.json"
+      }
+    ]
+  }
 }

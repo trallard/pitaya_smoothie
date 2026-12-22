@@ -1,4 +1,9 @@
-.vscode/**
-.vscode-test/**
-.gitignore
-vsc-extension-quickstart.md
+# Leave everything out of the extension, except the files listed here.
+# The README loads its images from GitHub, so only the icon has to ship.
+**
+!package.json
+!README.md
+!CHANGELOG.md
+!LICENSE
+!themes/*.json
+!images/logos/logo_full.png

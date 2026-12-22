@@ -5,56 +5,50 @@ on:
     types:
       - published
 
+permissions:
+  contents: read
+
+cache-mode: none
+
 jobs:
-  deploy:
+  publish:
+    environment:
+      name: release
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: read
+      # needed for trusted publishing
+      id-token: write
     steps:
-      - uses: actions/checkout@v3
-        name: Checkout repo 🛎
-
-      - uses: actions/setup-node@v3
-        name: Install node 🧶
+      - name: Checkout repo 🛎
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          node-version: 16
-          cache: "npm"
+          persist-credentials: false
 
-      - run: npm install
-        name: Install npm dependencies 📦
+      - name: Install node 🧶
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
 
-      - name: Get project version 🏷
-        id: get_version
+      - name: Check the tag matches package.json 🏷
         run: |
-          echo "VERSION=${GITHUB_REF/refs\/tags\//}" >> $GITHUB_ENV
-          echo "$VERSION"
+          version=$(node -p "require('./package.json').version")
+          if [ "${GITHUB_REF_NAME#v}" != "$version" ]; then
+            echo "::error::Tag $GITHUB_REF_NAME does not match version $version in package.json"
+            exit 1
+          fi
 
-      - uses: lannonbr/vsce-action@master
-        name: Publish extension 📰
-        env:
-          VERSION: ${{ env.VERSION }}
-          VSCE_TOKEN: ${{ secrets.VSCE_TOKEN }}
-        with:
-          args: "publish $VERSION -p $VSCE_TOKEN"
+      - name: Check generated files and contrast 🎨
+        run: node build.mjs --check
 
-  publish_to_openvsx:
-    runs-on: ubuntu-latest
-    name: Publish to ovsx
-    steps:
-      - uses: actions/checkout@v3
-        name: Checkout repo 🛎
+      - name: Package the extension 📦
+        run: npx --yes @vscode/vsce@4.1.1 package --out pitaya-smoothie.vsix
 
-      - uses: actions/setup-node@v3
-        name: Install node 🧶
-        with:
-          node-version: 16
-          cache: "npm"
+      # Both stores get the same file. --skip-duplicate makes it safe to re-run
+      # this job if only one of them failed.
+      - name: Publish to the VS Code Marketplace 📰
+        run: npx --yes @vscode/vsce@4.1.1 publish --oidc --packagePath pitaya-smoothie.vsix --skip-duplicate
 
-      - name: Install dependencies 📦
-        run: |
-          npm install ovsx
-          npm install
-
-      - name: Publish to ovsx 📰
-        env:
-          OSVX_PAT: ${{ secrets.OVSX_PAT }}
-        run: npx ovsx publish -p ${{ secrets.OVSX_PAT }}
+      - name: Publish to Open VSX 📰
+        if: ${{ !cancelled() && hashFiles('pitaya-smoothie.vsix') != '' }}
+        run: npx --yes ovsx@1.5.0 publish --trusted-publishing --packagePath pitaya-smoothie.vsix --skip-duplicate

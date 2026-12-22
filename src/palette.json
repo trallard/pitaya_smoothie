@@ -1,0 +1,227 @@
+{
+  "terminal": {
+    "black": "surface1",
+    "red": "error",
+    "green": "spring",
+    "yellow": "warning",
+    "blue": "periwinkle",
+    "magenta": "mediumPurple",
+    "cyan": "success",
+    "white": "subtext1",
+    "brightBlack": "comments",
+    "brightRed": "brightRed",
+    "brightGreen": "brightGreen",
+    "brightYellow": "brightYellow",
+    "brightBlue": "brightBlue",
+    "brightMagenta": "brightMagenta",
+    "brightCyan": "brightCyan",
+    "brightWhite": "text",
+    "foreground": "text",
+    "background": "base",
+    "cursor": "accent",
+    "cursorText": "base",
+    "selectionBackground": "surface1",
+    "selectionForeground": "text"
+  },
+  "variants": {
+    "vibrant": {
+      "label": "Pitaya smoothie",
+      "uiTheme": "vs-dark",
+      "file": "Pitaya-smoothie",
+      "neutrals": {
+        "text": "#F6F6FD",
+        "subtext1": "#CFCCF6",
+        "subtext0": "#ABA4E9",
+        "overlay2": "#887CD4",
+        "overlay1": "#7364C2",
+        "overlay0": "#5F4DAC",
+        "surface2": "#4C3C8F",
+        "surface1": "#392B70",
+        "surface0": "#261C50",
+        "base": "#181036",
+        "mantle": "#0D0725",
+        "crust": "#050214"
+      },
+      "accents": {
+        "mediumPurple": "#B585FE",
+        "periwinkle": "#83A3FE",
+        "spring": "#60DC7A",
+        "yellow": "#DEC448",
+        "hotPink": "#F770BB",
+        "lilacLavender": "#C598E7",
+        "salmon": "#ED9C8D",
+        "orchid": "#DB6AEC"
+      },
+      "semantic": {
+        "error": "#FD617F",
+        "warning": "#FB9607",
+        "success": "#21C4C7",
+        "info": "#5D9EFE"
+      },
+      "editor": {
+        "comments": "#8786AC",
+        "lineNumbers": "comments",
+        "parameters": "#ACC3FF",
+        "accent": "hotPink",
+        "keywords": "hotPink"
+      },
+      "brights": {
+        "brightRed": "#FE8E9D",
+        "brightGreen": "#79F490",
+        "brightYellow": "#FEB772",
+        "brightBlue": "#A2BCFE",
+        "brightMagenta": "#C6A5FF",
+        "brightCyan": "#47DBDE"
+      }
+    },
+    "blend": {
+      "label": "Pitaya sorbet (Soft dark)",
+      "uiTheme": "vs-dark",
+      "file": "Pitaya-sorbet",
+      "neutrals": {
+        "text": "#EBEBF3",
+        "subtext1": "#CAC6F6",
+        "subtext0": "#ABA2F2",
+        "overlay2": "#8E7EE5",
+        "overlay1": "#7A67D5",
+        "overlay0": "#6751C0",
+        "surface2": "#5540A2",
+        "surface1": "#423183",
+        "surface0": "#2F2361",
+        "base": "#201744",
+        "mantle": "#160F33",
+        "crust": "#0D0822"
+      },
+      "accents": {
+        "mediumPurple": "#BD96FD",
+        "periwinkle": "#94AFF8",
+        "spring": "#80E190",
+        "yellow": "#DBC66B",
+        "hotPink": "#F488C1",
+        "lilacLavender": "#CAA7E6",
+        "salmon": "#E9A89B",
+        "orchid": "#DD84EA"
+      },
+      "semantic": {
+        "error": "#FA798E",
+        "warning": "#FAA64E",
+        "success": "#5EC9CB",
+        "info": "#74ACFE"
+      },
+      "editor": {
+        "comments": "#8C8BB7",
+        "lineNumbers": "comments",
+        "parameters": "#B9CAF7",
+        "accent": "hotPink",
+        "keywords": "hotPink"
+      },
+      "brights": {
+        "brightRed": "#FF9EAB",
+        "brightGreen": "#97F8A6",
+        "brightYellow": "#FFC58E",
+        "brightBlue": "#B1C7FE",
+        "brightMagenta": "#CFB4FF",
+        "brightCyan": "#76E0E2"
+      }
+    },
+    "light": {
+      "label": "Pitaya milkshake (Light)",
+      "uiTheme": "vs",
+      "file": "Pitaya-milkshake",
+      "neutrals": {
+        "text": "#181036",
+        "subtext1": "#352769",
+        "subtext0": "#4D3C90",
+        "overlay2": "#6E5EBD",
+        "overlay1": "#7668C5",
+        "overlay0": "#7F72CC",
+        "surface2": "#ADA7EA",
+        "surface1": "#BEB9F0",
+        "surface0": "#CECBF5",
+        "base": "#F0EFFC",
+        "mantle": "#E8E7FC",
+        "crust": "#DEDDFA"
+      },
+      "accents": {
+        "mediumPurple": "#6A3AA7",
+        "periwinkle": "#41569D",
+        "spring": "#016325",
+        "yellow": "#61551A",
+        "hotPink": "#962B6A",
+        "lilacLavender": "#6D4584",
+        "salmon": "#9E2B1C",
+        "orchid": "#9011A1"
+      },
+      "semantic": {
+        "error": "#B51346",
+        "warning": "#854D01",
+        "success": "#006364",
+        "info": "#1554AB"
+      },
+      "editor": {
+        "comments": "subtext0",
+        "lineNumbers": "overlay2",
+        "parameters": "#2D3E79",
+        "accent": "hotPink",
+        "keywords": "hotPink"
+      },
+      "brights": {
+        "brightRed": "#9B0239",
+        "brightGreen": "#02501D",
+        "brightYellow": "#6E3F02",
+        "brightBlue": "#32458A",
+        "brightMagenta": "#592794",
+        "brightCyan": "#015152"
+      },
+      "terminal": {
+        "brightBlack": "overlay2",
+        "brightWhite": "subtext0",
+        "selectionBackground": "surface0"
+      }
+    },
+    "hc": {
+      "label": "Pitaya neon (High contrast)",
+      "uiTheme": "hc-black",
+      "file": "Pitaya-neon",
+      "extends": "vibrant",
+      "neutrals": {
+        "text": "#FFFFFF",
+        "subtext1": "#E9E8FB",
+        "subtext0": "#CFCCF6",
+        "overlay2": "#ABA4E9",
+        "overlay1": "#9A92E0",
+        "overlay0": "#887CD4",
+        "surface1": "#2A1F5C",
+        "surface0": "#1A123D",
+        "base": "#050214",
+        "mantle": "#000000",
+        "crust": "#000000"
+      },
+      "accents": {
+        "orchid": "#E06FF1"
+      },
+      "semantic": {
+        "error": "#FE6D86"
+      },
+      "editor": {
+        "comments": "#9594BA",
+        "parameters": "#A7BFFF",
+        "contrastBorder": "overlay0",
+        "contrastActiveBorder": "accent"
+      },
+      "brights": {
+        "brightRed": "#FE98A5"
+      }
+    },
+    "hcSpring": {
+      "label": "Pitaya neon spring (High contrast)",
+      "uiTheme": "hc-black",
+      "file": "Pitaya-neon-spring",
+      "extends": "hc",
+      "editor": {
+        "accent": "spring",
+        "keywords": "mediumPurple"
+      }
+    }
+  }
+}

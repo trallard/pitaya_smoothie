@@ -8,6 +8,28 @@
 
 All notable changes to the "pitaya-smoothie" extension will be documented in this file.
 
+## Release 3.0.0
+
+![NEW](https://img.shields.io/badge/-NEW-gray.svg?colorB=12CBC4)
+
+- 🍧 Four new themes, each one comes in _italics_ and `no_italics` variants:
+  - **Pitaya sorbet** (Soft dark): a lighter background and softer colours
+  - **Pitaya milkshake** (Light)
+  - **Pitaya neon** (High contrast)
+  - **Pitaya neon spring** (High contrast): Pitaya neon with a green accent instead of pink
+- 📝 A [colour reference](./docs/COLOURS.md) and a [style guide](./docs/style-guide.md), for making your own port
+- 💻 A [new website](https://trallard.github.io/pitaya_smoothie/) with previews of every theme
+
+![CHANGED](https://img.shields.io/badge/-CHANGED-gray.svg?colorB=7A76C2)
+
+- 🎨 **Pitaya smoothie has new colours.**
+  It keeps its background and its name, so you do not need to change your settings.
+  The new palette is smaller and more balanced, so no colour stands out more than the rest,
+  and each colour means the same thing in every language.
+- ♿️ Code and comments have a contrast of at least 4.5:1 in every theme, and 7:1 in Pitaya neon and Pitaya neon spring.
+  The only exception is comments inside selected text.
+- ♿️ Added and removed lines in diffs have lighter backgrounds, so the code on them is easier to read.
+
 ## Release 2.0.2
 
 ![FIX](https://img.shields.io/badge/-FIX-gray.svg?colorB=FC427B)
@@ -35,7 +57,7 @@ All notable changes to the "pitaya-smoothie" extension will be documented in thi
 > ✨ Improve highlight colours for better visibility [e717e8](https://github.com/trallard/pitaya_smoothie/commit/e717e8)
 > ✨ Rearrange the themes to have groups of tokens [3fb5c0f](https://github.com/trallard/pitaya_smoothie/commit/3fb5c0f8a2e5e53e48fc62f12efdb2f08e3b8f31)
 > ✨ Fix merge colours - now AAA compliance [3e9716](https://github.com/trallard/pitaya_smoothie/commit/3e9716bc0b2ef0673763315b373ddb1b7fe93899)
-> ✨ Reduce number of highlight colours [cf12b0](cf12b0c37b1eeb90cf032f0b1e822d121c3f8f24)
+> ✨ Reduce number of highlight colours [cf12b0](https://github.com/trallard/pitaya_smoothie/commit/cf12b0c37b1eeb90cf032f0b1e822d121c3f8f24)
 
 ## RELEASE: 1.0.5
 
@@ -95,5 +117,5 @@ All notable changes to the "pitaya-smoothie" extension will be documented in thi
 
 > 📖 Code of conduct [`6531884`](https://github.com/trallard/pitaya_smoothie/commit/65318841a5049d451d98200bc19c5c02748f1500) <br>
 > 📖 Contributing guidelines [`5f718d2`](https://github.com/trallard/pitaya_smoothie/commit/5f718d2c089de25421ad8e5f8e68a263813aff3f) <br>
-> 📖 Changelog [`f2d1e2f`](https://github.com/trallard/pitaya_smoothie/commit/f2d1e2f00cfe81df9b0a423e3c873b6f845ad971) <br>
+> 📖 Changelog `f2d1e2f` <br>
 
