@@ -236,11 +236,25 @@ and check out our [contributing guidelines](./CONTRIBUTING.md) for more informat
   Install it with `pip install accessible-pygments` and use the `pitaya-smoothie` style.
 - **Matplotlib:** [light and dark styles for your plots](https://github.com/dhaitz/matplotlib-stylesheets),
   developed by [@dhaitz](https://github.com/dhaitz).
-- **Slack:** go to **Preferences**, then **Themes**, and paste these colours.
-  They are from the original version of the theme.
+- **Slack:** go to **Preferences**, then **Themes**, and paste the colours for your theme.
+  Each line lists the colours for system navigation, selected items, the presence indicator and notifications.
+
+  Pitaya smoothie:
 
   ```text
-  #181036,#27264D,#251954,#66E9EC,#27264D,#ABA9DB,#AD70FC,#FF6E9C
+  #181036, #261C50, #21C4C7, #B585FE
+  ```
+
+  Pitaya sorbet:
+
+  ```text
+  #201744, #2F2361, #5EC9CB, #BD96FD
+  ```
+
+  Pitaya neon:
+
+  ```text
+  #050214, #1A123D, #21C4C7, #B585FE
   ```
 
 If you want to port Pitaya Smoothie to other places let us know, and we'll add a link to your port and add you to our contributors list ✨💜
