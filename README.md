@@ -8,39 +8,42 @@
 </div>
 <br>
 
-![License badge - BSD-3 clause](https://img.shields.io/badge/License-BSD%203--Clause-gray.svg?colorA=261C50&colorB=7364C2&style=flat.svg)
-[![Version on the VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/trallard.pitaya-smoothie?labelColor=261C50&color=7364C2&label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
-[![Version on Open VSX](https://img.shields.io/open-vsx/v/trallard/pitaya-smoothie?labelColor=261C50&color=7364C2)](https://open-vsx.org/extension/trallard/pitaya-smoothie)
+Pitaya Smoothie is a family of colour themes for VS Code
+with the bold neon Outrun aesthetic while keeping code readable and accessible.
+Their contrast is checked every time the themes are built,
+so accessibility is tested and preserved, not just intended.
 
-![Publish release badge](https://github.com/trallard/pitaya_smoothie/actions/workflows/publish-extension.yml/badge.svg)
+- **Readable.** Code and comments meet the WCAG AA contrast level (4.5:1) in every theme,
+  and AAA (7:1) in the two neon (high-contrast)themes.
+- **Balanced.** The themes have been completely redesigned to use perceptually uniform colour spaces,
+  so no colour jumps out of the page.
+- **Colourblind aware.** The colours were chosen with colourblindness in mind,
+  [with simulations to show it](#colourblindness).
+- **Five themes.** Dark, soft dark, light and two high contrast, each with and without italics.
+- **Editor and terminal.** The integrated terminal gets its own colours too.
+- **Free and open source.** BSD-3 licensed, on the VS Code Marketplace and Open VSX.
 
-<table width='100%' align="center">
- <tr>
- <td align='left' width='100%' colspan='2'>
- A family of themes with hand-picked & bold colours for your <a href="https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard" target="_blank"> VS Code </a> editor and terminal.
- The themes are heavily inspired by the <a href="https://www.pantone.com/articles/color-of-the-year/color-of-the-year-2018">Pantone colour of the year 2018</a> and the Outrun aesthetics.
- However, colours are on the pastel side to help provide contrast and highlight what is essential.
- Colour choices have taken into consideration what is accessible to people with colourblindness and in low-light circumstances.
- </td>
- </tr>
- <tr>
- <td>
- A FOSS (Free & Open Source Software) project developed by <a href='https://github.com/trallard' target="_blank">Tania Allard</a>.
- </td>
- <td align='center'>
- <a target="_blank" href='https://bitsandchips.me/'>
- <img src='https://img.shields.io/badge/%E2%86%92-TANIA%20ALLARD-gray.svg?colorA=261C50&colorB=7364C2&style=flat' width='100' />
- </a>
- </td>
- </tr>
- <tr><td><sup> Follow Tania's #FOSS work on GitHub <a href='https://github.com/trallard'>@trallard</a> — Say Hi on Twitter <a href="https://twitter.com/ixek/">@ixek</a></sup></td><td align='center'> <a target="_blank" href='https://bitsandchips.me/'>👋 </a></td></tr>
-</table>
+![Python code in Pitaya smoothie](./images/demos/smoothie.png)
 
-See every theme and its colours on [the website](https://trallard.github.io/pitaya_smoothie/).
+See every theme and its colours on [the Pitaya smoothie website](https://trallard.github.io/pitaya_smoothie/).
+
+---
+
+## 📦 Installation
+
+1. Install [Visual Studio Code](https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard).
+1. Open the Extensions side bar and search for `Pitaya Smoothie`.
+   It is on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
+   and on [Open VSX](https://open-vsx.org/extension/trallard/pitaya-smoothie), for editors such as VSCodium.
+1. Click **Install**.
+1. Open the Command Palette, run **Preferences: Color Theme** and choose one of the Pitaya themes.
+   The ones without italics say "no italics" in their name.
 
 ## 🍧 Themes
 
-There are five themes, and each one also comes without italics.
+The themes are inspired by Ultraviolet, [Pantone's colour of the year 2018](https://www.pantone.com/articles/color-of-the-year/color-of-the-year-2018),
+and the Outrun aesthetic.
+There are five, and each one also comes without italics.
 
 | Theme | Best for |
 |---|---|
@@ -49,10 +52,6 @@ There are five themes, and each one also comes without italics.
 | **Pitaya milkshake** (Light) | Bright rooms, or if you prefer light themes |
 | **Pitaya neon** (High contrast) | Maximum contrast, with borders around each area |
 | **Pitaya neon spring** (High contrast) | Pitaya neon with a green accent instead of pink |
-
-### Pitaya smoothie
-
-![Python code in Pitaya smoothie](./images/demos/smoothie.png)
 
 ### Pitaya sorbet
 
@@ -69,16 +68,6 @@ There are five themes, and each one also comes without italics.
 ### Pitaya neon spring
 
 ![Python code in Pitaya neon spring, the high contrast theme with green accents](./images/demos/neon-spring.png)
-
-## 📦 Installation
-
-1. Install [Visual Studio Code](https://code.visualstudio.com/?WT.mc_id=academic-0000-taallard).
-1. Open the Extensions side bar and search for `Pitaya Smoothie`.
-   It is on the [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=trallard.pitaya-smoothie)
-   and on [Open VSX](https://open-vsx.org/extension/trallard/pitaya-smoothie), for editors such as VSCodium.
-1. Click **Install**.
-1. Open the Command Palette, run **Preferences: Color Theme** and choose one of the Pitaya themes.
-   The ones without italics say "no italics" in their name.
 
 ## 📸 More languages
 
@@ -254,12 +243,14 @@ and check out our [contributing guidelines](./CONTRIBUTING.md) for more informat
   #181036,#27264D,#251954,#66E9EC,#27264D,#ABA9DB,#AD70FC,#FF6E9C
   ```
 
-If you want to port Pitaya Smoothie to other places let us know
-and we'll add a link to your port and add you to our contributors list ✨💜
+If you want to port Pitaya Smoothie to other places let us know, and we'll add a link to your port and add you to our contributors list ✨💜
 
 ## 📄 License
 
-**Licensed** as BSD-3 ⓒ [Tania Allard](https://bitsandchips.me/).
+**Licensed** as BSD-3 ⓒ Tania Allard.
+
+Pitaya Smoothie is made by Tania Allard.
+Follow their open source work on GitHub at [@trallard](https://github.com/trallard).
 
 ## 🙏 Attributions
 
