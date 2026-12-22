@@ -1,0 +1,22 @@
+name: GitHub Actions Security Analysis with zizmor 🌈
+
+on:
+    pull_request:
+    push:
+        branches: ["main"]
+
+permissions: {}
+
+jobs:
+    zizmor:
+        runs-on: ubuntu-slim
+        permissions:
+            security-events: write
+        steps:
+            - name: Checkout repo 🛎
+              uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+              with:
+                  persist-credentials: false
+
+            - name: Run zizmor 🌈
+              uses: zizmorcore/zizmor-action@bd12b495c90993a4301c73398142281a61499af3 # v0.9.0
