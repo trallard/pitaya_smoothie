@@ -2,7 +2,7 @@
   "name": "pitaya-smoothie",
   "displayName": "Pitaya smoothie",
   "description": "Dark, light and high contrast editor themes (one with green accents instead of pink) with handpicked colours, heavily inspired by the ultraviolet colour (colour of the year 2018) and Outrun aesthetics. Designed with contrast and accessibility for colourblindness in mind.",
-  "version": "3.0.0",
+  "version": "3.0.1",
   "publisher": "trallard",
   "author": {
     "name": "Tania Allard"
@@ -29,7 +29,7 @@
   "categories": [
     "Themes"
   ],
-  "icon": "images/logos/logo_full.png",
+  "icon": "images/logos/icon.png",
   "galleryBanner": {
     "color": "#181e44",
     "theme": "dark"

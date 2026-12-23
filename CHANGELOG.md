@@ -8,6 +8,12 @@
 
 All notable changes to the "pitaya-smoothie" extension will be documented in this file.
 
+## Release 3.0.1
+
+![FIX](https://img.shields.io/badge/-FIX-gray.svg?colorB=FC427B)
+
+- 🐛 A smaller icon, so the extension can be published on the VS Code Marketplace.
+
 ## Release 3.0.0
 
 ![NEW](https://img.shields.io/badge/-NEW-gray.svg?colorB=12CBC4)
